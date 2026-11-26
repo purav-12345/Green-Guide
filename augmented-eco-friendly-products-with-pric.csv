@@ -1,0 +1,551 @@
+product_id,product_name,raw_materials,raw_materials_score,manufacturing_score,transportation_score,usage_score,disposal_score,total_impact_score,carbon_footprint,water_footprint,category,brand_name,price
+GEEAR229,Bamboo Toothbrush,"bamboo, hemp",9.150000000000000,6.6,9.9,8.4,6.8,36.5,1.303820141308180,81.66272325073220,General Household,EarthWise,212.77
+GEGRE979,Bamboo Toothbrush,"hemp, natural_rubber, organic_cotton",8.900000000000000,6.9,8.1,7.7,7.3,35.3,4.409287796157320,91.32976713671920,General Household,GreenLife,167.94
+GEECO686,Bamboo Toothbrush,"bamboo, hemp",9.150000000000000,9.0,7.5,8.1,7.5,36.8,1.4881260276960900,13.1207916310975,General Household,EcoVibe,179.26
+GESUS461,Bamboo Toothbrush,"natural_rubber, hemp",8.900000000000000,7.9,9.2,9.4,7.8,37.9,4.828415134610880,10.581532166311000,General Household,Sustainify,189.59
+GENAT763,Bamboo Toothbrush,"hemp, bamboo, organic_cotton",9.066666666666670,6.7,9.0,8.4,7.7,36.5,2.3447478433543800,33.221938709570200,General Household,NatureCraft,167.16
+GEPUR548,Bamboo Toothbrush,"natural_rubber, bamboo, hemp",9.0,9.5,10.0,8.4,9.5,39.8,0.8114116937654150,45.88763362442970,General Household,PureEarth,194.78
+GEECO721,Bamboo Toothbrush,"hemp, natural_rubber, bamboo",9.000000000000000,7.1,10.2,7.6,6.8,36.4,4.867018269375310,11.9972368934773,General Household,EcoLogic,196.37
+GETER848,Bamboo Toothbrush,"hemp, bamboo, organic_cotton",9.066666666666670,9.5,7.8,8.5,8.0,37.7,4.2946766362873400,88.37214534797360,General Household,TerraPro,167.15
+GEBIO939,Bamboo Toothbrush,"hemp, natural_rubber, organic_cotton",8.900000000000000,8.0,8.5,8.0,7.3,36.4,0.561720239986952,22.103791635721300,General Household,BioPure,158.32
+GEGRE900,Bamboo Toothbrush,"hemp, bamboo",9.150000000000000,9.5,9.6,8.8,9.1,39.7,2.3974987584807300,21.531364904920000,General Household,GreenWave,195.62
+GEEAR878,Reusable Produce Bags,"organic_cotton, bamboo, hemp",9.066666666666670,8.3,8.5,9.2,8.2,38.0,1.5723896684568100,61.25365093811770,General Household,EarthWise,212.05
+GEGRE824,Reusable Produce Bags,"organic_cotton, hemp",9.0,6.5,9.3,8.5,8.3,37.0,4.581234512688750,61.33702641043410,General Household,GreenLife,166.63
+GEECO264,Reusable Produce Bags,"bamboo, hemp, natural_rubber",9.000000000000000,8.2,9.0,7.5,7.7,36.8,2.035174582496830,83.68098919429610,General Household,EcoVibe,170.24
+GESUS369,Reusable Produce Bags,"natural_rubber, hemp, organic_cotton",8.900000000000000,7.8,10.3,9.1,9.5,39.4,3.2203906459254300,88.40093862816240,General Household,Sustainify,194.79
+GENAT522,Reusable Produce Bags,"bamboo, hemp",9.150000000000000,9.1,10.1,8.0,7.3,38.2,3.9529571586029000,97.57665202585110,General Household,NatureCraft,177.59
+GEPUR457,Reusable Produce Bags,"bamboo, organic_cotton, hemp",9.066666666666670,8.8,8.1,9.4,9.5,38.9,3.4902117811766400,97.71064159780230,General Household,PureEarth,189.47
+GEECO657,Reusable Produce Bags,"organic_cotton, natural_rubber",8.8,8.2,8.0,9.3,7.4,37.0,2.092053982771780,32.298216205068300,General Household,EcoLogic,211.12
+GETER740,Reusable Produce Bags,"hemp, bamboo",9.150000000000000,7.0,8.2,9.1,7.5,36.6,3.0694415661258900,47.38199596684910,General Household,TerraPro,169.31
+GEBIO740,Reusable Produce Bags,"hemp, organic_cotton, bamboo",9.066666666666670,7.3,8.1,9.0,8.8,37.4,1.8695184376517600,59.42245061346190,General Household,BioPure,170.83
+GEGRE177,Reusable Produce Bags,"hemp, organic_cotton, bamboo",9.066666666666670,8.5,9.1,7.9,9.1,38.2,2.2252745955712100,5.023275870494560,General Household,GreenWave,187.69
+GEEAR790,Compostable Bin Bags,"bamboo, natural_rubber",8.95,6.7,8.1,8.5,8.4,36.4,1.0511768870294800,99.53932583449120,General Household,EarthWise,186.32
+GEGRE607,Compostable Bin Bags,"bamboo, organic_cotton, natural_rubber",8.933333333333330,7.2,9.0,8.1,9.2,37.5,2.7669511387075200,8.424080486360370,General Household,GreenLife,193.99
+GEECO250,Compostable Bin Bags,"bamboo, natural_rubber",8.95,6.6,7.9,8.5,6.8,35.2,2.0141145425333100,16.744170707589500,General Household,EcoVibe,171.74
+GESUS236,Compostable Bin Bags,"natural_rubber, bamboo, hemp",9.0,7.5,10.0,7.7,8.7,37.7,2.9327826194547600,84.79565585948930,General Household,Sustainify,186.25
+GENAT470,Compostable Bin Bags,"bamboo, natural_rubber",8.95,7.6,9.1,9.1,7.1,37.1,1.9009532326966900,63.305938364056200,General Household,NatureCraft,156.64
+GEPUR781,Compostable Bin Bags,"organic_cotton, hemp",9.0,7.8,9.0,9.3,8.5,38.2,3.8815451330599600,58.132911577367500,General Household,PureEarth,195.08
+GEECO324,Compostable Bin Bags,"natural_rubber, hemp",8.900000000000000,7.7,10.0,9.0,7.9,38.1,2.4239289030865700,18.085128990441300,General Household,EcoLogic,182.59
+GETER968,Compostable Bin Bags,"natural_rubber, organic_cotton",8.8,9.0,9.3,9.4,8.3,38.9,4.400164939829500,50.76717293246870,General Household,TerraPro,182.6
+GEBIO769,Compostable Bin Bags,"hemp, bamboo, natural_rubber",9.000000000000000,9.0,7.9,8.3,7.3,36.9,3.6642370617098500,21.1538254850555,General Household,BioPure,152.83
+GEGRE778,Compostable Bin Bags,"organic_cotton, natural_rubber, hemp",8.9,8.7,9.0,8.2,7.3,37.3,4.013477040418920,18.070037810575200,General Household,GreenWave,187.45
+HOEAR465,Natural Loofah Sponge,"bamboo, recycled_plastic",8.75,7.6,7.8,8.8,9.4,37.4,1.8571719741765700,20.263641438924400,Home Maintenance,EarthWise,177.81
+HOGRE394,Natural Loofah Sponge,"recycled_plastic, natural_rubber",8.5,7.0,8.2,8.7,9.5,37.1,2.3968677460565000,32.842978373023,Home Maintenance,GreenLife,173.06
+HOECO597,Natural Loofah Sponge,"recycled_plastic, coconut_fiber",8.75,8.2,9.5,8.1,7.6,37.3,2.5062383826093800,74.39944341246370,Home Maintenance,EcoVibe,189.83
+HOSUS367,Natural Loofah Sponge,"natural_rubber, coconut_fiber",8.95,8.4,10.1,7.9,8.8,38.5,3.118028515959020,57.71690794121980,Home Maintenance,Sustainify,203.46
+HONAT541,Natural Loofah Sponge,"bamboo, natural_rubber, coconut_fiber",9.033333333333330,7.7,7.9,7.6,7.1,35.6,2.7795253752540700,60.04336340270890,Home Maintenance,NatureCraft,148.66
+HOPUR986,Natural Loofah Sponge,"natural_rubber, bamboo",8.95,7.0,9.3,8.5,8.2,37.2,2.632278056804470,67.49933490539620,Home Maintenance,PureEarth,228.66
+HOECO431,Natural Loofah Sponge,"coconut_fiber, recycled_plastic",8.75,7.6,9.8,9.4,9.6,39.1,3.6362421227076600,44.699816708324300,Home Maintenance,EcoLogic,178.05
+HOTER594,Natural Loofah Sponge,"recycled_plastic, coconut_fiber",8.75,8.1,8.9,9.1,6.7,36.9,4.7062834235331500,34.573440873674600,Home Maintenance,TerraPro,181.36
+HOBIO845,Natural Loofah Sponge,"bamboo, recycled_plastic",8.75,9.3,9.9,8.9,6.5,38.0,3.34520424915228,20.408781962951300,Home Maintenance,BioPure,157.43
+HOGRE489,Natural Loofah Sponge,"coconut_fiber, natural_rubber, bamboo",9.033333333333330,7.7,9.2,9.5,8.5,38.4,0.952656071621292,54.789334516970900,Home Maintenance,GreenWave,189.03
+STEAR312,Recycled Paper Notebook,"wood_sustainably_harvested, recycled_paper",8.9,8.1,8.9,7.9,9.6,38.0,0.9021979856357140,72.45968364791600,Stationery,EarthWise,69.29
+STGRE271,Recycled Paper Notebook,"wood_sustainably_harvested, bamboo, recycled_paper",9.0,8.8,9.5,8.4,8.2,38.3,4.356272653890010,99.64865489084890,Stationery,GreenLife,59.09
+STECO293,Recycled Paper Notebook,"bamboo, recycled_paper",9.0,8.0,7.5,8.8,6.5,35.9,1.5548717900231400,68.2144797211595,Stationery,EcoVibe,65.7
+STSUS191,Recycled Paper Notebook,"recycled_paper, wood_sustainably_harvested, bamboo",9.0,8.5,8.7,8.5,8.1,37.7,0.5383136780283370,93.87020120198040,Stationery,Sustainify,68.61
+STNAT915,Recycled Paper Notebook,"bamboo, recycled_paper, wood_sustainably_harvested",9.0,8.4,8.7,8.1,9.4,38.2,2.677687136281880,39.23198146049600,Stationery,NatureCraft,54.89
+STPUR615,Recycled Paper Notebook,"recycled_paper, bamboo",9.0,6.7,9.7,9.5,6.8,37.0,1.9868544935499500,32.49220383253760,Stationery,PureEarth,66.86
+STECO847,Recycled Paper Notebook,"bamboo, recycled_paper",9.0,7.5,7.7,8.7,7.6,36.3,2.449353977882520,57.27180086061100,Stationery,EcoLogic,67.34
+STTER191,Recycled Paper Notebook,"wood_sustainably_harvested, bamboo, recycled_paper",9.0,6.8,7.8,7.6,6.8,34.8,1.901879111157750,57.777505152909400,Stationery,TerraPro,63.44
+STBIO296,Recycled Paper Notebook,"wood_sustainably_harvested, bamboo, recycled_paper",9.0,8.3,8.8,9.1,8.5,38.2,2.7751898509983300,14.246336276129900,Stationery,BioPure,51.63
+STGRE675,Recycled Paper Notebook,"bamboo, wood_sustainably_harvested",9.1,8.5,9.2,8.6,9.1,38.7,4.8373373462771000,16.451830420379700,Stationery,GreenWave,58.14
+STEAR722,Wooden Pencils,"bamboo, recycled_paper, wood_sustainably_harvested",9.0,8.5,8.6,9.4,7.5,37.8,4.666275047909530,82.70036011384700,Stationery,EarthWise,69.91
+STGRE854,Wooden Pencils,"wood_sustainably_harvested, recycled_paper, bamboo",9.0,8.4,8.6,8.0,6.9,36.5,1.2628494869637900,55.23633791589860,Stationery,GreenLife,63.13
+STECO163,Wooden Pencils,"wood_sustainably_harvested, recycled_paper",8.9,9.1,9.1,9.4,7.9,38.6,2.8410787719332300,97.65048722942340,Stationery,EcoVibe,65.79
+STSUS256,Wooden Pencils,"recycled_paper, wood_sustainably_harvested, bamboo",9.0,8.2,10.5,9.1,8.3,39.1,1.68132872067177,15.256484046731000,Stationery,Sustainify,60.36
+STNAT629,Wooden Pencils,"wood_sustainably_harvested, bamboo, recycled_paper",9.0,8.5,9.8,7.5,7.4,37.3,1.3469292713764600,70.25544783719480,Stationery,NatureCraft,51.35
+STPUR453,Wooden Pencils,"recycled_paper, bamboo",9.0,8.4,8.3,8.6,8.7,37.8,3.454578412840970,18.38635146985520,Stationery,PureEarth,67.92
+STECO201,Wooden Pencils,"wood_sustainably_harvested, recycled_paper, bamboo",9.0,9.1,9.1,8.7,8.7,38.8,4.455720655092600,67.94160626537160,Stationery,EcoLogic,68.71
+STTER971,Wooden Pencils,"recycled_paper, wood_sustainably_harvested",8.9,6.5,9.1,8.7,8.6,37.1,4.858897772137660,45.94968976514730,Stationery,TerraPro,63.43
+STBIO891,Wooden Pencils,"wood_sustainably_harvested, recycled_paper, bamboo",9.0,8.1,9.7,8.6,6.5,37.1,2.334851741577850,24.410401027978700,Stationery,BioPure,57.68
+STGRE688,Wooden Pencils,"bamboo, recycled_paper, wood_sustainably_harvested",9.0,9.3,9.1,8.0,7.2,37.6,0.759538170598423,96.53246011841560,Stationery,GreenWave,65.13
+STEAR267,Hemp Fiber Folders,"recycled_paper, wood_sustainably_harvested, bamboo",9.0,7.1,8.4,8.5,8.9,37.1,3.545564746153590,47.14110961545430,Stationery,EarthWise,67.13
+STGRE237,Hemp Fiber Folders,"recycled_paper, wood_sustainably_harvested",8.9,9.1,10.2,9.0,7.4,38.8,1.226915499781110,38.34601195218680,Stationery,GreenLife,64.71
+STECO780,Hemp Fiber Folders,"recycled_paper, bamboo",9.0,7.0,10.5,8.6,6.8,37.1,1.5001693410574800,54.759041916398500,Stationery,EcoVibe,57.67
+STSUS256,Hemp Fiber Folders,"recycled_paper, wood_sustainably_harvested, bamboo",9.0,6.6,8.6,8.6,6.7,35.7,1.635000724118020,84.30474909969780,Stationery,Sustainify,59.27
+STNAT165,Hemp Fiber Folders,"recycled_paper, bamboo, wood_sustainably_harvested",9.0,6.5,8.2,8.3,6.8,35.3,0.6108952247706080,98.45285778070720,Stationery,NatureCraft,57.55
+STPUR710,Hemp Fiber Folders,"wood_sustainably_harvested, recycled_paper",8.9,8.3,7.8,9.4,7.5,37.1,1.81231218164388,99.09972789484660,Stationery,PureEarth,65.56
+STECO129,Hemp Fiber Folders,"recycled_paper, wood_sustainably_harvested",8.9,9.2,9.2,7.8,8.5,38.2,1.7972318354622600,79.18460687963560,Stationery,EcoLogic,64.9
+STTER376,Hemp Fiber Folders,"recycled_paper, bamboo",9.0,8.6,8.2,9.3,7.0,37.3,4.904240730209850,22.36769598616920,Stationery,TerraPro,61.84
+STBIO264,Hemp Fiber Folders,"bamboo, wood_sustainably_harvested, recycled_paper",9.0,6.7,9.9,9.4,6.8,37.1,4.63587920319723,23.24711933215530,Stationery,BioPure,54.33
+STGRE433,Hemp Fiber Folders,"bamboo, wood_sustainably_harvested",9.1,8.4,8.0,7.7,8.6,37.1,3.748735233659340,55.80177880827730,Stationery,GreenWave,59.03
+CLEAR669,Organic Cotton T-shirt,"hemp, organic_wool, recycled_cotton",8.966666666666670,8.4,10.3,7.5,7.4,37.5,0.6931620789618810,68.38250413708030,Clothing,EarthWise,274.48
+CLGRE859,Organic Cotton T-shirt,"hemp, organic_wool, recycled_cotton",8.966666666666670,7.0,9.7,8.3,9.5,38.1,3.3123930439754800,40.79811250744340,Clothing,GreenLife,223.55
+CLECO119,Organic Cotton T-shirt,"hemp, recycled_cotton, organic_wool",8.966666666666670,6.8,8.1,7.7,8.6,36.1,1.5495558275447100,61.9921735473022,Clothing,EcoVibe,231.2
+CLSUS413,Organic Cotton T-shirt,"organic_wool, recycled_cotton, hemp",8.966666666666670,6.5,8.5,8.8,6.6,35.6,2.193165862687800,52.718606463320900,Clothing,Sustainify,269.52
+CLNAT502,Organic Cotton T-shirt,"hemp, organic_linen",9.1,7.2,8.4,9.0,7.3,36.6,3.903848790161820,79.88622259741230,Clothing,NatureCraft,205.39
+CLPUR616,Organic Cotton T-shirt,"organic_wool, organic_linen",8.95,7.5,10.2,8.9,9.1,38.8,1.64647146762354,83.57646507227110,Clothing,PureEarth,291.86
+CLECO122,Organic Cotton T-shirt,"organic_wool, hemp, recycled_cotton",8.966666666666670,9.2,8.8,7.7,8.7,38.0,4.539335018183140,11.434430161078700,Clothing,EcoLogic,259.36
+CLTER446,Organic Cotton T-shirt,"hemp, organic_cotton",9.0,7.1,8.8,8.5,9.0,37.4,2.646242619858670,12.855758323563300,Clothing,TerraPro,219.72
+CLBIO602,Organic Cotton T-shirt,"organic_cotton, organic_wool",8.850000000000000,9.3,10.0,9.2,9.3,40.0,4.074313616448020,13.387363403128300,Clothing,BioPure,233.78
+CLGRE504,Organic Cotton T-shirt,"organic_linen, organic_wool",8.95,6.5,8.7,7.8,9.1,36.6,3.54002067346507,94.37738347214430,Clothing,GreenWave,228.74
+CLEAR891,Hemp Jeans,"organic_linen, hemp",9.1,7.9,10.2,9.4,8.7,39.2,1.5705265588695900,82.0651815954029,Clothing,EarthWise,269.7
+CLGRE193,Hemp Jeans,"organic_linen, recycled_cotton, organic_cotton",9.0,8.5,9.7,9.0,7.7,38.3,2.915669186792270,34.21936127422910,Clothing,GreenLife,234.2
+CLECO661,Hemp Jeans,"hemp, organic_linen",9.1,7.1,7.7,8.1,7.7,35.8,1.907468190939510,9.625504105089460,Clothing,EcoVibe,225.05
+CLSUS599,Hemp Jeans,"organic_cotton, organic_linen, recycled_cotton",9.0,7.2,9.1,8.3,7.5,36.7,1.8331395313289800,71.39315345323510,Clothing,Sustainify,284.99
+CLNAT489,Hemp Jeans,"recycled_cotton, organic_linen, organic_wool",8.966666666666670,8.4,8.2,7.9,8.7,37.3,2.7334986243055100,14.626352409761500,Clothing,NatureCraft,214.19
+CLPUR672,Hemp Jeans,"organic_linen, hemp, organic_wool",9.0,7.1,9.9,8.0,6.7,36.4,2.558548578132860,7.267773911925260,Clothing,PureEarth,263.81
+CLECO647,Hemp Jeans,"hemp, organic_wool",8.95,9.5,8.4,9.4,6.8,37.8,1.9595026116830000,43.4840328941975,Clothing,EcoLogic,255.73
+CLTER392,Hemp Jeans,"organic_cotton, recycled_cotton",8.95,9.0,7.8,7.8,7.7,36.8,1.5205174829577600,78.46692923086100,Clothing,TerraPro,228.5
+CLBIO869,Hemp Jeans,"organic_wool, organic_linen",8.95,9.3,8.8,8.7,7.6,38.0,1.723005302785330,79.32966588331700,Clothing,BioPure,227.53
+CLGRE732,Hemp Jeans,"hemp, organic_linen",9.1,7.3,9.5,8.2,6.9,36.6,0.6521899372788030,42.36900297543640,Clothing,GreenWave,240.92
+CLEAR886,Recycled Polyester Jacket,"recycled_cotton, organic_cotton, organic_linen",9.0,9.0,8.8,7.6,9.2,38.2,2.829310829578820,94.46520226122840,Clothing,EarthWise,267.88
+CLGRE156,Recycled Polyester Jacket,"organic_linen, hemp",9.1,7.7,8.7,8.1,9.5,37.9,4.455136687571780,52.743799209327600,Clothing,GreenLife,225.12
+CLECO790,Recycled Polyester Jacket,"recycled_cotton, organic_wool",8.9,7.5,10.5,8.1,8.4,38.0,1.8850397461545600,29.896896380510200,Clothing,EcoVibe,261.79
+CLSUS759,Recycled Polyester Jacket,"organic_wool, organic_cotton",8.850000000000000,7.0,10.2,7.9,8.8,37.6,1.2732353768356000,31.980565020588100,Clothing,Sustainify,258.08
+CLNAT863,Recycled Polyester Jacket,"organic_wool, recycled_cotton",8.9,8.1,8.3,7.6,8.2,36.7,1.4859158257119300,33.33883532759150,Clothing,NatureCraft,236.44
+CLPUR369,Recycled Polyester Jacket,"organic_wool, organic_cotton",8.850000000000000,8.0,9.7,9.5,6.8,37.7,4.825210332026210,48.664989680623200,Clothing,PureEarth,278.87
+CLECO803,Recycled Polyester Jacket,"recycled_cotton, hemp, organic_cotton",9.0,6.9,8.9,9.1,9.3,37.9,2.8769515659360800,75.91193170235560,Clothing,EcoLogic,242.83
+CLTER366,Recycled Polyester Jacket,"organic_linen, organic_wool",8.95,7.1,9.1,9.3,6.5,36.6,2.215279247251320,53.659296833575900,Clothing,TerraPro,261.05
+CLBIO324,Recycled Polyester Jacket,"hemp, organic_wool",8.95,7.7,7.7,8.4,9.1,37.1,3.873288198323710,55.49592501635710,Clothing,BioPure,204.26
+CLGRE522,Recycled Polyester Jacket,"organic_wool, hemp, recycled_cotton",8.966666666666670,7.0,8.9,8.8,7.3,36.6,4.243831046765710,79.3078981625914,Clothing,GreenWave,240.81
+CLEAR915,Bamboo Socks,"organic_wool, organic_cotton",8.850000000000000,6.6,9.8,7.5,7.0,35.9,4.931539344660410,49.971746853895900,Clothing,EarthWise,243.23
+CLGRE279,Bamboo Socks,"organic_wool, organic_cotton",8.850000000000000,6.8,10.0,8.1,8.5,37.4,1.8978299961490900,10.043060275149400,Clothing,GreenLife,222.09
+CLECO137,Bamboo Socks,"hemp, organic_wool",8.95,6.5,8.9,7.6,7.3,35.5,1.282430090148090,42.648370821067200,Clothing,EcoVibe,236.88
+CLSUS385,Bamboo Socks,"organic_wool, organic_linen, hemp",9.0,9.2,10.4,8.8,7.1,38.7,1.5654658916821700,13.052613271587800,Clothing,Sustainify,236.2
+CLNAT577,Bamboo Socks,"organic_wool, hemp, organic_linen",9.0,7.9,9.9,9.4,6.6,37.7,1.8250233570888200,97.64501657160160,Clothing,NatureCraft,236.82
+CLPUR154,Bamboo Socks,"organic_wool, recycled_cotton, organic_cotton",8.9,7.0,10.2,7.7,6.8,36.4,1.2459560111542100,11.771683302734200,Clothing,PureEarth,305.87
+CLECO938,Bamboo Socks,"recycled_cotton, hemp",9.05,8.7,8.7,7.6,9.4,38.1,1.4240726484690500,62.456167656586300,Clothing,EcoLogic,281.53
+CLTER287,Bamboo Socks,"hemp, organic_wool",8.95,9.0,7.9,8.3,9.0,37.9,0.8804684970867450,10.746695447735900,Clothing,TerraPro,254.53
+CLBIO649,Bamboo Socks,"recycled_cotton, organic_cotton",8.95,7.0,9.4,8.5,8.7,37.5,2.1982345583471800,24.74033581246190,Clothing,BioPure,220.33
+CLGRE154,Bamboo Socks,"organic_cotton, hemp",9.0,6.5,9.6,7.7,9.1,37.1,3.8057879483992400,95.12779001937540,Clothing,GreenWave,248.89
+CLEAR296,Linen Summer Dress,"hemp, organic_wool",8.95,8.0,8.6,9.2,8.2,37.8,3.4772838523109900,8.222958877651880,Clothing,EarthWise,285.38
+CLGRE297,Linen Summer Dress,"recycled_cotton, organic_wool",8.9,7.6,10.0,9.2,6.5,37.3,3.5375092509662200,99.15768538770270,Clothing,GreenLife,223.35
+CLECO254,Linen Summer Dress,"recycled_cotton, organic_cotton, hemp",9.0,7.8,10.2,8.0,8.4,38.0,3.3312030366830900,22.864757547021400,Clothing,EcoVibe,250.28
+CLSUS403,Linen Summer Dress,"organic_linen, hemp",9.1,7.2,7.9,8.2,7.8,36.1,1.7151847007815000,47.4054644328557,Clothing,Sustainify,258.54
+CLNAT389,Linen Summer Dress,"organic_cotton, organic_linen",9.0,8.3,9.2,9.2,8.5,38.5,3.384289899837610,97.09671608050840,Clothing,NatureCraft,210.59
+CLPUR438,Linen Summer Dress,"organic_wool, organic_cotton, hemp",8.933333333333340,7.9,8.8,8.8,8.0,37.5,4.748524782197840,67.78598501910960,Clothing,PureEarth,296.12
+CLECO594,Linen Summer Dress,"organic_cotton, hemp",9.0,7.6,8.0,7.6,9.0,36.7,3.185669333138100,7.650108798094270,Clothing,EcoLogic,277.41
+CLTER615,Linen Summer Dress,"organic_cotton, organic_linen, recycled_cotton",9.0,8.0,9.0,8.5,9.6,38.5,2.9008054461607500,73.79473850195910,Clothing,TerraPro,218.32
+CLBIO757,Linen Summer Dress,"hemp, organic_linen",9.1,8.9,7.8,9.5,9.2,38.7,1.430084717971400,87.16076182793140,Clothing,BioPure,213.93
+CLGRE375,Linen Summer Dress,"recycled_cotton, organic_cotton, hemp",9.0,9.0,9.7,8.8,6.9,38.0,1.2211251696506300,98.48768897488160,Clothing,GreenWave,234.04
+FOEAR246,Steel Lunch Box,"organic_cotton, bamboo",9.05,7.1,8.1,8.9,8.6,37.0,1.5812827968221300,63.16185222963000,Food & Dining,EarthWise,118.79
+FOGRE994,Steel Lunch Box,"organic_cotton, recycled_glass",8.65,8.4,10.1,8.3,6.5,37.2,3.056147460860660,57.87563297227370,Food & Dining,GreenLife,119.95
+FOECO772,Steel Lunch Box,"organic_cotton, bamboo",9.05,8.0,8.0,7.5,9.4,37.2,2.378920130699940,45.510315565875300,Food & Dining,EcoVibe,108.84
+FOSUS803,Steel Lunch Box,"recycled_glass, organic_cotton, bamboo",8.833333333333330,9.5,10.2,8.6,9.4,39.9,2.6331222565390900,60.933937087772900,Food & Dining,Sustainify,123.41
+FONAT377,Steel Lunch Box,"recycled_glass, bamboo",8.8,8.0,9.1,7.9,7.9,37.0,1.8801809727215400,59.68401006578920,Food & Dining,NatureCraft,118.7
+FOPUR959,Steel Lunch Box,"recycled_glass, organic_cotton, organic_wool",8.700000000000000,7.0,8.4,8.8,9.6,37.5,0.5354643112364270,75.91392012217310,Food & Dining,PureEarth,146.92
+FOECO911,Steel Lunch Box,"bamboo, organic_wool",9.0,7.0,7.7,9.3,8.9,37.1,3.797478984002540,36.98855960813210,Food & Dining,EcoLogic,142.8
+FOTER257,Steel Lunch Box,"organic_wool, recycled_glass",8.600000000000000,6.6,8.9,7.7,7.7,35.7,1.937286079557430,34.48683086287550,Food & Dining,TerraPro,130.75
+FOBIO425,Steel Lunch Box,"organic_wool, organic_cotton",8.850000000000000,7.1,7.6,7.6,6.7,34.7,1.791912678492760,21.981824698572100,Food & Dining,BioPure,102.61
+FOGRE921,Steel Lunch Box,"organic_wool, recycled_glass",8.600000000000000,9.5,7.6,9.2,7.3,37.3,4.9478390010484100,84.72937589889720,Food & Dining,GreenWave,126.3
+FOEAR779,Bamboo Cutlery Set,"organic_wool, organic_cotton, recycled_glass",8.700000000000000,9.3,8.2,8.2,7.9,37.4,4.74358191549538,42.79046547595040,Food & Dining,EarthWise,131.5
+FOGRE529,Bamboo Cutlery Set,"recycled_glass, organic_wool, organic_cotton",8.700000000000000,8.1,8.2,8.1,8.7,37.1,1.0452656486489200,76.18948320564430,Food & Dining,GreenLife,116.63
+FOECO638,Bamboo Cutlery Set,"recycled_glass, organic_cotton",8.65,8.8,9.0,9.2,7.0,37.6,4.939576528927370,70.03629971564160,Food & Dining,EcoVibe,112.65
+FOSUS394,Bamboo Cutlery Set,"recycled_glass, bamboo",8.8,9.3,8.7,7.8,6.9,36.9,0.8664433069130500,21.07498113535490,Food & Dining,Sustainify,142.21
+FONAT114,Bamboo Cutlery Set,"organic_wool, organic_cotton",8.850000000000000,7.0,8.9,7.6,8.1,36.3,3.1644742536090100,20.93062019281160,Food & Dining,NatureCraft,109.81
+FOPUR372,Bamboo Cutlery Set,"organic_wool, recycled_glass",8.600000000000000,7.9,8.9,8.0,8.5,37.1,2.430716801894390,91.23687134249590,Food & Dining,PureEarth,133.62
+FOECO619,Bamboo Cutlery Set,"organic_wool, bamboo, organic_cotton",8.966666666666670,6.6,8.1,9.3,7.2,36.1,4.768979963819110,73.53526726153140,Food & Dining,EcoLogic,126.62
+FOTER630,Bamboo Cutlery Set,"recycled_glass, bamboo, organic_cotton",8.833333333333330,9.0,7.7,7.5,9.4,37.5,3.9709822250827900,69.82247998730010,Food & Dining,TerraPro,127.25
+FOBIO313,Bamboo Cutlery Set,"bamboo, organic_wool",9.0,6.7,10.2,8.1,8.5,37.5,2.739336492644590,63.40573377950970,Food & Dining,BioPure,108.31
+FOGRE940,Bamboo Cutlery Set,"bamboo, organic_cotton",9.05,7.4,8.1,8.0,9.6,37.3,1.7353877219275600,44.85137026597780,Food & Dining,GreenWave,117.9
+FOEAR243,Beeswax Food Wraps,"organic_cotton, bamboo",9.05,8.1,9.0,8.8,8.4,38.0,3.0808355245547100,77.69369379711150,Food & Dining,EarthWise,129.77
+FOGRE277,Beeswax Food Wraps,"organic_cotton, recycled_glass, organic_wool",8.700000000000000,6.8,9.5,8.8,7.7,36.9,1.8413047745307300,44.23403805827200,Food & Dining,GreenLife,121.13
+FOECO583,Beeswax Food Wraps,"organic_cotton, organic_wool, bamboo",8.966666666666670,8.3,7.7,8.5,7.1,36.3,4.259413635340890,13.365437232811900,Food & Dining,EcoVibe,123.4
+FOSUS422,Beeswax Food Wraps,"organic_cotton, recycled_glass",8.65,8.9,9.0,8.6,8.3,38.1,2.2455453973682300,56.484216411488000,Food & Dining,Sustainify,121.05
+FONAT328,Beeswax Food Wraps,"organic_wool, recycled_glass",8.600000000000000,6.8,7.5,8.6,9.2,36.4,3.3934915620392300,58.71290784447540,Food & Dining,NatureCraft,115.41
+FOPUR129,Beeswax Food Wraps,"recycled_glass, organic_wool",8.600000000000000,7.4,8.6,9.0,9.3,37.7,2.2205714216269200,71.78985340562260,Food & Dining,PureEarth,137.47
+FOECO459,Beeswax Food Wraps,"bamboo, organic_wool, organic_cotton",8.966666666666670,8.8,9.8,8.4,7.8,38.3,4.023924457971400,39.044039773492500,Food & Dining,EcoLogic,118.48
+FOTER711,Beeswax Food Wraps,"recycled_glass, bamboo",8.8,8.0,10.5,9.2,9.1,39.4,2.2483931657029100,99.33234855868320,Food & Dining,TerraPro,125.22
+FOBIO609,Beeswax Food Wraps,"organic_cotton, bamboo, organic_wool",8.966666666666670,6.7,9.0,8.2,8.4,36.8,3.130102372190360,45.97651352601650,Food & Dining,BioPure,109.63
+FOGRE437,Beeswax Food Wraps,"bamboo, recycled_glass",8.8,7.0,7.9,9.3,7.5,36.3,4.472698985018010,28.683426499692000,Food & Dining,GreenWave,108.57
+GEEAR907,Natural Cleaning Spray,"natural_rubber, organic_cotton",8.8,7.8,9.3,8.7,7.5,37.3,0.6921615355486210,87.12381224162430,General Household,EarthWise,197.65
+GEGRE579,Natural Cleaning Spray,"bamboo, natural_rubber, hemp",9.0,8.4,7.5,9.3,8.9,37.9,1.7819917971399100,30.340347579422400,General Household,GreenLife,172.73
+GEECO877,Natural Cleaning Spray,"bamboo, natural_rubber, hemp",9.0,8.2,8.3,8.3,8.8,37.6,1.158070835851560,37.6330728315137,General Household,EcoVibe,174.98
+GESUS752,Natural Cleaning Spray,"natural_rubber, organic_cotton, bamboo",8.933333333333330,8.9,9.8,8.2,9.4,39.1,0.5601661686213260,41.614284258972500,General Household,Sustainify,202.16
+GENAT227,Natural Cleaning Spray,"hemp, organic_cotton",9.0,7.6,8.8,8.7,7.6,37.0,1.4533347990412600,54.78704248063830,General Household,NatureCraft,177.04
+GEPUR802,Natural Cleaning Spray,"natural_rubber, hemp, bamboo",9.000000000000000,7.2,8.4,9.0,9.1,37.6,4.935646630071790,76.99299379549570,General Household,PureEarth,213.92
+GEECO658,Natural Cleaning Spray,"hemp, natural_rubber, organic_cotton",8.900000000000000,7.2,9.5,8.0,7.0,36.4,2.4628460412192300,78.55584031017970,General Household,EcoLogic,182.35
+GETER207,Natural Cleaning Spray,"natural_rubber, organic_cotton, hemp",8.9,7.9,7.9,8.6,8.7,37.2,4.64570873169661,54.68415408649330,General Household,TerraPro,177.93
+GEBIO844,Natural Cleaning Spray,"natural_rubber, bamboo",8.95,7.8,8.7,8.3,6.8,36.3,1.701173275839490,55.81217129515650,General Household,BioPure,164.92
+GEGRE441,Natural Cleaning Spray,"bamboo, hemp, natural_rubber",9.000000000000000,7.2,10.1,8.0,8.5,37.7,3.4227209162276900,25.156073998976300,General Household,GreenWave,165.58
+HOEAR735,Coconut Scrub Pad,"recycled_plastic, bamboo",8.75,7.7,10.0,8.4,8.9,38.2,4.611312296676700,73.77793809751500,Home Maintenance,EarthWise,193.88
+HOGRE852,Coconut Scrub Pad,"coconut_fiber, bamboo, recycled_plastic",8.9,8.1,9.5,9.4,8.5,38.6,4.1405915698624,37.220727625144600,Home Maintenance,GreenLife,191.09
+HOECO813,Coconut Scrub Pad,"coconut_fiber, bamboo, recycled_plastic",8.9,6.8,9.8,9.4,9.4,38.6,4.197865373916830,23.04857570072930,Home Maintenance,EcoVibe,183.22
+HOSUS933,Coconut Scrub Pad,"bamboo, recycled_plastic",8.75,9.3,9.1,8.7,9.1,39.0,3.822076941486870,68.25937428744510,Home Maintenance,Sustainify,203.13
+HONAT231,Coconut Scrub Pad,"coconut_fiber, recycled_plastic, natural_rubber",8.733333333333330,7.9,8.6,8.0,8.1,36.8,4.526191192584100,26.93472933776350,Home Maintenance,NatureCraft,178.12
+HOPUR238,Coconut Scrub Pad,"recycled_plastic, bamboo, natural_rubber",8.733333333333330,8.2,9.2,9.1,9.5,38.8,4.8074011900280900,32.165032815506300,Home Maintenance,PureEarth,208.94
+HOECO997,Coconut Scrub Pad,"coconut_fiber, bamboo",9.2,8.1,7.6,8.6,6.8,36.2,2.990895054222810,13.569742520682200,Home Maintenance,EcoLogic,205.25
+HOTER432,Coconut Scrub Pad,"bamboo, recycled_plastic, natural_rubber",8.733333333333330,7.7,8.8,9.2,9.1,38.1,1.4738466211628000,74.8392427288432,Home Maintenance,TerraPro,162.81
+HOBIO419,Coconut Scrub Pad,"coconut_fiber, bamboo, natural_rubber",9.033333333333330,7.4,10.0,8.6,7.8,37.7,1.8525954821005700,50.78215167774380,Home Maintenance,BioPure,158.42
+HOGRE218,Coconut Scrub Pad,"natural_rubber, recycled_plastic",8.5,7.9,8.0,7.9,7.0,35.6,2.7114751713390200,92.2126504874495,Home Maintenance,GreenWave,197.76
+GEEAR203,Wool Dryer Balls,"hemp, natural_rubber",8.900000000000000,9.4,9.4,7.9,8.6,38.5,1.8703048768737600,68.19967801083920,General Household,EarthWise,197.75
+GEGRE215,Wool Dryer Balls,"bamboo, hemp",9.150000000000000,6.7,8.0,9.2,9.3,37.4,4.361706957031310,58.87346464761990,General Household,GreenLife,188.1
+GEECO368,Wool Dryer Balls,"natural_rubber, organic_cotton",8.8,8.3,10.5,8.7,9.1,39.2,4.457649770441120,71.02687003537100,General Household,EcoVibe,176.03
+GESUS728,Wool Dryer Balls,"hemp, organic_cotton, bamboo",9.066666666666670,7.1,10.1,9.1,8.6,38.4,2.3703850399576500,84.56002327623430,General Household,Sustainify,193.53
+GENAT356,Wool Dryer Balls,"organic_cotton, bamboo",9.05,6.9,7.5,9.4,6.9,35.9,3.937870364180210,55.16907029617020,General Household,NatureCraft,157.32
+GEPUR208,Wool Dryer Balls,"bamboo, organic_cotton, hemp",9.066666666666670,8.3,9.0,8.3,9.3,38.4,2.9159890040975200,24.651074965576300,General Household,PureEarth,229.72
+GEECO437,Wool Dryer Balls,"bamboo, hemp",9.150000000000000,7.5,7.8,7.8,7.8,36.0,3.10134637678192,22.650862626070600,General Household,EcoLogic,177.46
+GETER764,Wool Dryer Balls,"bamboo, natural_rubber, hemp",9.0,9.1,8.7,8.1,7.8,37.6,2.2510582609534800,10.34857505302810,General Household,TerraPro,180.23
+GEBIO791,Wool Dryer Balls,"hemp, organic_cotton, bamboo",9.066666666666670,7.5,8.5,9.1,7.2,36.8,2.505367099746180,42.34366359782100,General Household,BioPure,166.96
+GEGRE686,Wool Dryer Balls,"bamboo, organic_cotton",9.05,6.7,10.3,8.5,6.8,36.8,4.454817063825010,52.16490595575080,General Household,GreenWave,164.29
+GEEAR621,Bamboo Dish Brush,"hemp, organic_cotton, bamboo",9.066666666666670,8.0,8.7,9.1,9.2,38.4,3.7313025047826500,22.059265987357900,General Household,EarthWise,190.92
+GEGRE605,Bamboo Dish Brush,"bamboo, natural_rubber, hemp",9.0,9.3,7.6,9.2,7.8,37.7,2.5073325585663000,62.755402700468800,General Household,GreenLife,182.73
+GEECO973,Bamboo Dish Brush,"hemp, organic_cotton, bamboo",9.066666666666670,6.9,8.7,8.3,7.2,36.1,3.1939279302081100,13.71789027361040,General Household,EcoVibe,166.92
+GESUS985,Bamboo Dish Brush,"natural_rubber, hemp",8.900000000000000,8.9,9.2,7.6,6.8,36.8,1.776292171169790,49.204502140493500,General Household,Sustainify,176.66
+GENAT955,Bamboo Dish Brush,"organic_cotton, hemp, bamboo",9.066666666666670,9.2,9.8,9.2,6.8,38.4,0.786929346504448,80.8483995600178,General Household,NatureCraft,158.2
+GEPUR747,Bamboo Dish Brush,"natural_rubber, organic_cotton, hemp",8.9,7.9,8.3,8.0,9.0,37.3,4.728110968849080,16.499839095852100,General Household,PureEarth,204.07
+GEECO587,Bamboo Dish Brush,"bamboo, organic_cotton",9.05,7.5,10.4,8.0,6.7,37.0,0.7262151097539530,70.83302719752700,General Household,EcoLogic,212.07
+GETER145,Bamboo Dish Brush,"hemp, organic_cotton, natural_rubber",8.9,7.7,8.3,9.4,8.5,37.7,4.6144049438000200,30.84082242913430,General Household,TerraPro,175.64
+GEBIO490,Bamboo Dish Brush,"bamboo, natural_rubber",8.95,6.5,10.1,7.9,8.5,37.2,2.870019175502620,78.63326395942090,General Household,BioPure,166.97
+GEGRE389,Bamboo Dish Brush,"organic_cotton, bamboo",9.05,7.4,8.8,7.6,7.2,36.0,0.5282766160076010,22.471805805918000,General Household,GreenWave,190.63
+BEEAR840,Shampoo Bar,"bamboo, natural_rubber",8.95,9.3,8.1,9.1,7.2,37.6,3.507031036354140,60.73262794551400,Beauty & Personal Care,EarthWise,140.45
+BEGRE603,Shampoo Bar,"organic_cotton, bamboo, natural_rubber",8.933333333333330,6.8,8.8,8.3,6.8,35.8,0.600670470872535,5.793876508233370,Beauty & Personal Care,GreenLife,128.2
+BEECO385,Shampoo Bar,"organic_beeswax, organic_cotton, natural_rubber",8.933333333333330,6.8,10.0,7.6,6.9,36.1,3.7333369363839500,82.30946069822920,Beauty & Personal Care,EcoVibe,113.79
+BESUS524,Shampoo Bar,"organic_beeswax, bamboo",9.2,9.1,9.9,7.9,8.1,38.5,2.703965310095980,72.24153895817240,Beauty & Personal Care,Sustainify,138.48
+BENAT804,Shampoo Bar,"organic_cotton, bamboo, organic_beeswax",9.1,6.8,9.7,7.9,7.9,36.8,3.6335366061427800,22.589743436794300,Beauty & Personal Care,NatureCraft,110.96
+BEPUR189,Shampoo Bar,"bamboo, organic_cotton",9.05,8.5,9.4,9.3,9.1,39.2,3.0940441323821500,15.267965912228600,Beauty & Personal Care,PureEarth,129.97
+BEECO269,Shampoo Bar,"bamboo, organic_cotton",9.05,9.4,7.6,8.2,7.4,37.0,4.445400922779830,45.83407171099540,Beauty & Personal Care,EcoLogic,136.07
+BETER100,Shampoo Bar,"organic_beeswax, bamboo",9.2,7.3,9.0,8.9,9.2,38.2,0.8641533099237480,12.66037708732300,Beauty & Personal Care,TerraPro,122.45
+BEBIO479,Shampoo Bar,"organic_beeswax, organic_cotton, bamboo",9.1,9.2,8.4,9.4,6.6,37.6,3.893915374317340,14.648989695310100,Beauty & Personal Care,BioPure,116.28
+BEGRE240,Shampoo Bar,"natural_rubber, organic_beeswax",8.95,8.4,10.1,8.9,8.1,38.7,3.888034905542030,37.53238666769350,Beauty & Personal Care,GreenWave,110.79
+BEEAR117,Bamboo Hairbrush,"organic_cotton, natural_rubber",8.8,6.9,8.5,8.6,6.8,35.8,1.413985675834860,93.94201224190640,Beauty & Personal Care,EarthWise,130.32
+BEGRE782,Bamboo Hairbrush,"natural_rubber, organic_cotton",8.8,8.1,9.8,8.0,9.2,38.3,0.9370086980719980,66.78949035684350,Beauty & Personal Care,GreenLife,108.73
+BEECO815,Bamboo Hairbrush,"organic_cotton, natural_rubber, organic_beeswax",8.933333333333330,8.2,9.1,8.2,8.7,37.9,3.2022845536711300,88.04103864897770,Beauty & Personal Care,EcoVibe,109.38
+BESUS684,Bamboo Hairbrush,"organic_beeswax, bamboo",9.2,6.5,10.2,7.9,6.4,36.1,1.228589453424490,35.83420046221810,Beauty & Personal Care,Sustainify,124.28
+BENAT735,Bamboo Hairbrush,"bamboo, organic_cotton, organic_beeswax",9.1,7.2,9.6,8.6,7.2,37.0,2.1295784898332900,68.36343348781450,Beauty & Personal Care,NatureCraft,108.86
+BEPUR165,Bamboo Hairbrush,"bamboo, organic_beeswax",9.2,8.7,7.6,9.4,9.5,38.6,3.019191503541130,68.58911624101310,Beauty & Personal Care,PureEarth,153.09
+BEECO272,Bamboo Hairbrush,"organic_cotton, natural_rubber",8.8,8.3,8.4,8.5,8.3,37.4,3.550366145221770,10.821264014601700,Beauty & Personal Care,EcoLogic,117.32
+BETER670,Bamboo Hairbrush,"bamboo, organic_beeswax, natural_rubber",9.033333333333330,6.9,10.2,8.0,8.1,37.3,1.1196841583443200,32.74151725215330,Beauty & Personal Care,TerraPro,110.67
+BEBIO454,Bamboo Hairbrush,"organic_cotton, natural_rubber, bamboo",8.933333333333330,7.5,8.6,8.5,9.3,37.7,4.482939557111570,86.93427995430690,Beauty & Personal Care,BioPure,107.58
+BEGRE588,Bamboo Hairbrush,"organic_cotton, bamboo, natural_rubber",8.933333333333330,7.6,10.4,8.1,8.0,37.8,1.5707236508573400,31.53177605148470,Beauty & Personal Care,GreenWave,125.83
+BEEAR583,Natural Deodorant,"organic_cotton, organic_beeswax",9.05,7.9,8.4,9.1,8.6,37.8,1.049502609414180,94.1002744989235,Beauty & Personal Care,EarthWise,132.88
+BEGRE217,Natural Deodorant,"natural_rubber, bamboo",8.95,8.9,9.4,9.2,7.0,38.1,0.9897077508926330,58.73343842978900,Beauty & Personal Care,GreenLife,124.22
+BEECO129,Natural Deodorant,"bamboo, organic_cotton, natural_rubber",8.933333333333330,7.7,8.7,7.8,8.4,36.9,1.5000560184592200,33.1359549195006,Beauty & Personal Care,EcoVibe,114.31
+BESUS801,Natural Deodorant,"natural_rubber, organic_cotton",8.8,7.5,10.3,7.9,9.4,38.3,2.823098831924880,61.516753997317200,Beauty & Personal Care,Sustainify,118.16
+BENAT349,Natural Deodorant,"natural_rubber, organic_beeswax, bamboo",9.033333333333330,8.9,7.6,7.5,6.9,36.0,0.7692843980529790,19.07951271824070,Beauty & Personal Care,NatureCraft,99.44
+BEPUR516,Natural Deodorant,"natural_rubber, bamboo, organic_beeswax",9.033333333333330,7.8,7.7,8.6,7.5,36.4,0.6981845158914350,28.90531321488490,Beauty & Personal Care,PureEarth,126.49
+BEECO461,Natural Deodorant,"natural_rubber, organic_beeswax",8.95,7.4,9.9,8.6,8.9,38.2,1.5069805541761300,51.34578171150800,Beauty & Personal Care,EcoLogic,124.52
+BETER302,Natural Deodorant,"organic_cotton, natural_rubber, organic_beeswax",8.933333333333330,8.8,8.7,9.2,7.2,37.7,4.622971944323540,22.677636274713800,Beauty & Personal Care,TerraPro,129.79
+BEBIO294,Natural Deodorant,"organic_beeswax, organic_cotton",9.05,8.5,10.3,8.3,6.7,37.7,1.381815404126780,90.81681636452390,Beauty & Personal Care,BioPure,116.32
+BEGRE151,Natural Deodorant,"natural_rubber, organic_beeswax, organic_cotton",8.933333333333330,7.2,8.0,8.6,8.0,36.4,2.929869920641330,62.365202378508600,Beauty & Personal Care,GreenWave,127.69
+BEEAR931,Wooden Comb,"organic_cotton, bamboo, organic_beeswax",9.1,6.8,10.4,7.6,9.1,37.8,4.7368557188758400,60.028006118509400,Beauty & Personal Care,EarthWise,142.06
+BEGRE768,Wooden Comb,"organic_beeswax, bamboo, organic_cotton",9.1,8.6,10.3,9.2,9.4,40.0,2.3223217965905700,67.45980401222650,Beauty & Personal Care,GreenLife,114.59
+BEECO703,Wooden Comb,"bamboo, organic_beeswax, organic_cotton",9.1,7.5,8.1,8.6,8.1,36.8,2.941804880572890,96.4515624413772,Beauty & Personal Care,EcoVibe,109.52
+BESUS269,Wooden Comb,"organic_beeswax, natural_rubber",8.95,7.6,8.7,8.7,9.5,38.1,2.5006674168059700,78.3855629745382,Beauty & Personal Care,Sustainify,138.21
+BENAT132,Wooden Comb,"natural_rubber, organic_beeswax",8.95,9.0,8.5,8.1,9.1,38.2,2.123584083764230,43.626532442599,Beauty & Personal Care,NatureCraft,117.51
+BEPUR699,Wooden Comb,"organic_beeswax, bamboo",9.2,8.7,10.1,7.6,6.6,37.3,3.506892887554020,65.71272543969900,Beauty & Personal Care,PureEarth,153.29
+BEECO376,Wooden Comb,"organic_cotton, natural_rubber",8.8,9.5,9.5,9.4,7.6,38.9,0.9791334830839220,27.822314035669000,Beauty & Personal Care,EcoLogic,119.69
+BETER899,Wooden Comb,"natural_rubber, organic_beeswax",8.95,7.3,9.1,8.5,7.7,36.9,3.636421920102360,27.461772542347800,Beauty & Personal Care,TerraPro,121.45
+BEBIO347,Wooden Comb,"natural_rubber, bamboo, organic_beeswax",9.033333333333330,7.7,9.4,9.4,9.3,38.9,1.2447796656002700,68.69193337331540,Beauty & Personal Care,BioPure,119.14
+BEGRE522,Wooden Comb,"organic_beeswax, organic_cotton, bamboo",9.1,7.7,9.6,8.6,9.2,38.5,4.8284955550083900,95.74829947607310,Beauty & Personal Care,GreenWave,119.29
+GAEAR375,Natural Fertilizer,"jute, wood_sustainably_harvested, coconut_fiber",9.033333333333330,9.1,8.7,9.4,8.7,39.0,4.397679074609990,23.52380873567850,Gardening,EarthWise,127.5
+GAGRE161,Natural Fertilizer,"bamboo, wood_sustainably_harvested",9.1,6.5,9.6,9.1,7.9,37.3,3.9708708617309100,40.53116185283690,Gardening,GreenLife,122.42
+GAECO923,Natural Fertilizer,"jute, wood_sustainably_harvested",8.95,8.5,7.8,8.7,9.4,38.0,1.9606974868395900,32.758513416624500,Gardening,EcoVibe,114.21
+GASUS472,Natural Fertilizer,"bamboo, coconut_fiber, wood_sustainably_harvested",9.133333333333330,6.5,8.4,8.7,9.3,37.2,2.0590614711186000,16.12351879494040,Gardening,Sustainify,132.33
+GANAT674,Natural Fertilizer,"coconut_fiber, bamboo, wood_sustainably_harvested",9.133333333333330,8.9,9.7,7.9,6.7,37.4,4.126599081763040,10.993383699723700,Gardening,NatureCraft,104.18
+GAPUR315,Natural Fertilizer,"coconut_fiber, bamboo, wood_sustainably_harvested",9.133333333333330,6.6,9.0,8.1,6.9,35.8,2.360151970279620,9.461073989227150,Gardening,PureEarth,132.15
+GAECO641,Natural Fertilizer,"coconut_fiber, bamboo",9.2,8.5,9.5,9.1,7.9,38.5,0.5557349136693960,97.10531324494790,Gardening,EcoLogic,124.63
+GATER350,Natural Fertilizer,"coconut_fiber, jute, wood_sustainably_harvested",9.033333333333330,7.3,9.7,8.5,9.0,38.1,1.927093119356800,48.97525107235610,Gardening,TerraPro,131.48
+GABIO743,Natural Fertilizer,"coconut_fiber, jute, wood_sustainably_harvested",9.033333333333330,9.5,10.4,9.0,7.5,39.3,2.2164164540607800,9.747305815508700,Gardening,BioPure,105.39
+GAGRE148,Natural Fertilizer,"bamboo, wood_sustainably_harvested",9.1,6.5,9.5,8.1,8.4,37.0,4.849658664214860,76.02488061594470,Gardening,GreenWave,129.42
+GAEAR212,Hemp Gardening Gloves,"coconut_fiber, wood_sustainably_harvested, bamboo",9.133333333333330,7.4,9.1,9.5,6.7,37.1,2.30340457972506,7.947870695835590,Gardening,EarthWise,128.52
+GAGRE893,Hemp Gardening Gloves,"wood_sustainably_harvested, bamboo",9.1,7.8,9.3,8.9,8.3,38.0,1.0936665468841800,93.65325399073140,Gardening,GreenLife,115.03
+GAECO297,Hemp Gardening Gloves,"bamboo, wood_sustainably_harvested, coconut_fiber",9.133333333333330,8.6,8.4,8.7,7.7,37.5,3.748992276837870,56.650273020196400,Gardening,EcoVibe,113.04
+GASUS581,Hemp Gardening Gloves,"wood_sustainably_harvested, jute",8.95,7.8,9.2,7.8,7.6,36.8,3.534597979263740,69.91689097553330,Gardening,Sustainify,129.15
+GANAT509,Hemp Gardening Gloves,"bamboo, coconut_fiber",9.2,7.4,10.0,9.3,6.9,37.7,4.945581579552520,94.89995471420820,Gardening,NatureCraft,114.44
+GAPUR360,Hemp Gardening Gloves,"coconut_fiber, wood_sustainably_harvested, jute",9.033333333333330,7.3,9.9,9.4,6.8,37.5,1.9419258815090300,79.93696560864530,Gardening,PureEarth,130.61
+GAECO418,Hemp Gardening Gloves,"wood_sustainably_harvested, bamboo",9.1,9.0,9.3,8.2,6.9,37.5,2.0770247269758600,85.80863327968990,Gardening,EcoLogic,127.61
+GATER755,Hemp Gardening Gloves,"jute, wood_sustainably_harvested",8.95,8.3,8.2,8.6,9.3,38.0,3.921282427509220,49.6694783623738,Gardening,TerraPro,121.87
+GABIO967,Hemp Gardening Gloves,"bamboo, coconut_fiber, jute",9.1,9.3,7.8,8.0,8.0,37.3,1.8844498340937000,18.656681886093400,Gardening,BioPure,117.95
+GAGRE181,Hemp Gardening Gloves,"jute, wood_sustainably_harvested, coconut_fiber",9.033333333333330,6.7,10.1,9.2,7.7,37.6,4.606905209264930,15.034595331482300,Gardening,GreenWave,121.01
+GAEAR503,Coconut Coir Pots,"bamboo, coconut_fiber, wood_sustainably_harvested",9.133333333333330,8.4,9.6,8.7,9.3,39.1,2.2128836311173800,62.873439004889900,Gardening,EarthWise,140.05
+GAGRE733,Coconut Coir Pots,"bamboo, coconut_fiber, jute",9.1,8.0,10.2,7.6,6.4,36.8,0.8647847794763230,79.99981970987540,Gardening,GreenLife,125.24
+GAECO309,Coconut Coir Pots,"wood_sustainably_harvested, bamboo",9.1,7.0,7.7,9.4,6.6,35.9,0.9642843441939700,45.22637513938760,Gardening,EcoVibe,118.22
+GASUS587,Coconut Coir Pots,"jute, bamboo, wood_sustainably_harvested",9.033333333333330,8.4,10.5,8.8,7.9,38.8,0.7399313006935580,63.47793251610590,Gardening,Sustainify,139.56
+GANAT558,Coconut Coir Pots,"coconut_fiber, jute, bamboo",9.1,6.9,9.0,7.6,7.1,35.8,4.2054998889112100,26.89688466104080,Gardening,NatureCraft,111.47
+GAPUR195,Coconut Coir Pots,"jute, bamboo",9.05,7.0,9.0,7.7,9.1,37.1,2.9742822632899600,94.94551793956900,Gardening,PureEarth,137.43
+GAECO205,Coconut Coir Pots,"bamboo, jute",9.05,7.3,8.5,8.7,8.4,37.2,1.8044437083125900,17.11126605264000,Gardening,EcoLogic,124.98
+GATER661,Coconut Coir Pots,"wood_sustainably_harvested, coconut_fiber",9.1,8.1,7.8,7.7,7.0,35.8,2.763838472261460,91.83660234503550,Gardening,TerraPro,125.99
+GABIO703,Coconut Coir Pots,"jute, coconut_fiber",9.05,8.2,7.5,8.4,8.1,36.8,0.6028120275869450,92.44059656916320,Gardening,BioPure,99.92
+GAGRE448,Coconut Coir Pots,"jute, wood_sustainably_harvested, coconut_fiber",9.033333333333330,8.9,9.3,8.4,6.4,37.2,4.330144658623710,39.96667543629710,Gardening,GreenWave,125.57
+GAEAR893,Jute Garden Twine,"coconut_fiber, bamboo, wood_sustainably_harvested",9.133333333333330,8.0,8.2,9.0,7.1,36.9,1.2874207132094900,92.65810186597130,Gardening,EarthWise,125.1
+GAGRE566,Jute Garden Twine,"bamboo, wood_sustainably_harvested, coconut_fiber",9.133333333333330,6.9,8.8,7.6,8.9,36.8,4.27460935432625,27.341219120516900,Gardening,GreenLife,130.89
+GAECO129,Jute Garden Twine,"jute, bamboo",9.05,7.5,9.8,8.9,8.4,38.2,2.7444002883826900,46.92035444268120,Gardening,EcoVibe,127.64
+GASUS535,Jute Garden Twine,"wood_sustainably_harvested, bamboo",9.1,8.2,8.7,7.6,7.4,36.6,2.991027375688550,45.61856894538440,Gardening,Sustainify,123.56
+GANAT125,Jute Garden Twine,"bamboo, wood_sustainably_harvested, coconut_fiber",9.133333333333330,9.4,10.0,8.3,7.7,38.7,1.2059840949601300,55.39184609458850,Gardening,NatureCraft,110.94
+GAPUR559,Jute Garden Twine,"jute, bamboo",9.05,9.4,9.5,8.4,7.4,38.2,3.5901909454891600,91.64012162078800,Gardening,PureEarth,144.15
+GAECO324,Jute Garden Twine,"bamboo, jute",9.05,8.3,8.8,8.3,7.9,37.4,1.563969159852960,23.775942073912800,Gardening,EcoLogic,134.41
+GATER336,Jute Garden Twine,"jute, wood_sustainably_harvested",8.95,7.5,8.8,8.8,8.2,37.4,0.8590933539794320,67.75040098672590,Gardening,TerraPro,111.82
+GABIO387,Jute Garden Twine,"jute, coconut_fiber",9.05,7.4,9.1,9.4,7.9,37.7,0.6182376525577200,73.35125747132980,Gardening,BioPure,108.83
+GAGRE958,Jute Garden Twine,"bamboo, wood_sustainably_harvested",9.1,7.3,9.2,8.1,7.4,36.7,4.198735896423410,91.77082082733670,Gardening,GreenWave,127.3
+PEEAR260,Natural Pet Toys,"natural_rubber, bamboo",8.95,7.4,10.1,7.6,6.6,36.4,3.124262661635130,56.872285033718000,Pet Supplies,EarthWise,203.73
+PEGRE846,Natural Pet Toys,"organic_cotton, hemp, natural_rubber",8.9,7.7,9.4,9.4,8.2,38.2,3.7435016223181100,24.877739891777000,Pet Supplies,GreenLife,178.79
+PEECO522,Natural Pet Toys,"organic_cotton, hemp",9.0,7.3,9.0,8.2,8.5,37.2,3.736320083912390,60.82530783317260,Pet Supplies,EcoVibe,171.16
+PESUS302,Natural Pet Toys,"bamboo, hemp",9.150000000000000,9.3,7.7,7.8,7.3,36.7,4.346653071236190,95.65247202288100,Pet Supplies,Sustainify,183.23
+PENAT989,Natural Pet Toys,"bamboo, natural_rubber, hemp",9.0,7.3,9.0,9.2,8.8,38.0,1.1095303950403500,97.04745506080390,Pet Supplies,NatureCraft,166.61
+PEPUR282,Natural Pet Toys,"bamboo, organic_cotton, natural_rubber",8.933333333333330,6.6,8.8,8.7,7.4,36.3,1.396765150273300,27.6136324433803,Pet Supplies,PureEarth,211.51
+PEECO352,Natural Pet Toys,"natural_rubber, organic_cotton",8.8,8.2,9.0,8.1,8.2,37.4,2.513262291364010,28.126801809529000,Pet Supplies,EcoLogic,210.45
+PETER517,Natural Pet Toys,"bamboo, organic_cotton, hemp",9.066666666666670,8.1,8.6,8.1,7.4,36.8,0.9803890878939670,81.05823358917580,Pet Supplies,TerraPro,186.6
+PEBIO903,Natural Pet Toys,"bamboo, organic_cotton, hemp",9.066666666666670,7.7,8.3,9.2,8.2,37.5,0.6021972867602550,48.536546920256600,Pet Supplies,BioPure,177.95
+PEGRE750,Natural Pet Toys,"hemp, bamboo",9.150000000000000,9.2,10.0,7.9,6.6,37.7,4.74291324404279,92.0445253796161,Pet Supplies,GreenWave,191.14
+PEEAR253,Bamboo Pet Bowl,"natural_rubber, hemp, organic_cotton",8.900000000000000,8.4,9.7,7.8,7.8,37.6,3.3867610576456400,11.923958846800700,Pet Supplies,EarthWise,191.16
+PEGRE351,Bamboo Pet Bowl,"bamboo, organic_cotton",9.05,7.0,7.9,8.7,8.5,36.7,2.755653985914240,27.335553122437200,Pet Supplies,GreenLife,179.88
+PEECO830,Bamboo Pet Bowl,"hemp, organic_cotton, bamboo",9.066666666666670,7.4,7.5,8.0,7.6,35.7,3.8196801771805000,15.09748030070570,Pet Supplies,EcoVibe,194.36
+PESUS897,Bamboo Pet Bowl,"organic_cotton, hemp",9.0,7.8,7.7,9.3,9.6,38.0,1.0159627814842400,38.89971580085780,Pet Supplies,Sustainify,180.42
+PENAT612,Bamboo Pet Bowl,"hemp, natural_rubber",8.900000000000000,7.4,9.2,7.8,8.3,37.0,1.5373384695401500,90.04309686851870,Pet Supplies,NatureCraft,155.96
+PEPUR172,Bamboo Pet Bowl,"hemp, organic_cotton",9.0,7.2,8.8,9.1,7.0,36.7,3.950866011388690,79.5129875270933,Pet Supplies,PureEarth,195.42
+PEECO448,Bamboo Pet Bowl,"hemp, natural_rubber",8.900000000000000,7.8,9.4,8.0,8.6,37.6,1.9572742949123700,37.72858713305320,Pet Supplies,EcoLogic,194.19
+PETER544,Bamboo Pet Bowl,"natural_rubber, bamboo, hemp",9.0,6.8,9.8,9.0,7.8,37.4,2.7251627459078900,43.817349819128500,Pet Supplies,TerraPro,173.83
+PEBIO334,Bamboo Pet Bowl,"organic_cotton, hemp, natural_rubber",8.9,8.4,8.6,8.9,9.3,38.5,2.2861630463440300,85.13489505868200,Pet Supplies,BioPure,161.42
+PEGRE297,Bamboo Pet Bowl,"organic_cotton, hemp",9.0,6.7,10.0,9.2,6.9,37.1,4.6632987937236200,8.953694892841350,Pet Supplies,GreenWave,194.14
+PEEAR671,Hemp Pet Collar,"natural_rubber, hemp, organic_cotton",8.900000000000000,8.9,9.4,8.8,6.5,37.5,3.5282245112422300,64.37293965654920,Pet Supplies,EarthWise,207.57
+PEGRE233,Hemp Pet Collar,"organic_cotton, bamboo",9.05,8.7,9.3,7.8,9.2,38.4,0.6417526575387770,62.491721532071100,Pet Supplies,GreenLife,182.79
+PEECO682,Hemp Pet Collar,"natural_rubber, bamboo, organic_cotton",8.933333333333330,6.6,8.2,9.4,8.2,36.8,2.941878385936150,7.26986845673508,Pet Supplies,EcoVibe,179.0
+PESUS279,Hemp Pet Collar,"hemp, organic_cotton",9.0,7.7,9.0,9.5,6.9,37.3,4.992109640480700,16.961569065097600,Pet Supplies,Sustainify,203.06
+PENAT309,Hemp Pet Collar,"hemp, natural_rubber",8.900000000000000,7.6,7.5,8.2,6.7,35.3,3.0848356936778200,92.03124244814810,Pet Supplies,NatureCraft,152.52
+PEPUR260,Hemp Pet Collar,"bamboo, hemp, natural_rubber",9.000000000000000,7.7,8.5,8.3,9.3,37.7,3.2360705945356900,46.32667805660850,Pet Supplies,PureEarth,217.04
+PEECO223,Hemp Pet Collar,"bamboo, hemp, organic_cotton",9.066666666666670,7.3,10.2,7.5,6.8,36.5,4.990264412901130,20.2147074266493,Pet Supplies,EcoLogic,197.67
+PETER971,Hemp Pet Collar,"bamboo, organic_cotton",9.05,8.2,10.5,8.8,7.8,38.6,2.192971490992370,44.90645603415530,Pet Supplies,TerraPro,181.37
+PEBIO820,Hemp Pet Collar,"bamboo, organic_cotton, natural_rubber",8.933333333333330,6.7,8.0,9.2,9.1,37.2,1.5642152562073600,57.74026082631220,Pet Supplies,BioPure,161.45
+PEGRE469,Hemp Pet Collar,"natural_rubber, organic_cotton, hemp",8.9,8.7,9.1,7.8,6.5,36.6,0.7890068428175300,16.077308886670400,Pet Supplies,GreenWave,162.76
+BEEAR849,Natural Pet Shampoo,"bamboo, organic_cotton, natural_rubber",8.933333333333330,6.6,9.6,7.6,9.3,37.2,4.656888040651230,31.093753402473600,Beauty & Personal Care,EarthWise,128.16
+BEGRE849,Natural Pet Shampoo,"organic_beeswax, natural_rubber, organic_cotton",8.933333333333330,6.8,7.9,9.1,9.5,37.3,1.8273051667242700,56.955580721660700,Beauty & Personal Care,GreenLife,122.37
+BEECO935,Natural Pet Shampoo,"natural_rubber, bamboo, organic_cotton",8.933333333333330,8.7,9.5,7.7,8.3,37.9,4.9484733257336800,96.60428053553940,Beauty & Personal Care,EcoVibe,118.37
+BESUS684,Natural Pet Shampoo,"organic_beeswax, bamboo",9.2,9.5,9.6,8.3,8.5,39.1,3.8194314097081400,36.05008299103090,Beauty & Personal Care,Sustainify,127.48
+BENAT352,Natural Pet Shampoo,"natural_rubber, organic_beeswax, organic_cotton",8.933333333333330,7.2,10.0,9.2,8.2,38.1,1.7523208861528400,25.77095025674190,Beauty & Personal Care,NatureCraft,120.42
+BEPUR850,Natural Pet Shampoo,"bamboo, natural_rubber, organic_cotton",8.933333333333330,8.0,8.0,7.7,9.5,37.3,4.158714611622850,95.92119541689400,Beauty & Personal Care,PureEarth,131.57
+BEECO999,Natural Pet Shampoo,"organic_cotton, bamboo",9.05,9.4,7.6,9.0,9.1,38.5,0.5392751153354000,13.802001813300100,Beauty & Personal Care,EcoLogic,123.53
+BETER810,Natural Pet Shampoo,"organic_cotton, natural_rubber",8.8,8.8,7.5,8.7,9.4,37.9,1.0414125633539600,66.17819237903830,Beauty & Personal Care,TerraPro,125.06
+BEBIO846,Natural Pet Shampoo,"bamboo, organic_beeswax",9.2,8.4,9.4,8.6,6.9,37.5,1.7532376955433500,35.993194786376100,Beauty & Personal Care,BioPure,107.37
+BEGRE346,Natural Pet Shampoo,"natural_rubber, bamboo, organic_cotton",8.933333333333330,9.2,9.4,9.3,9.0,39.5,1.672367740623620,95.61599000226640,Beauty & Personal Care,GreenWave,111.59
+PEEAR403,Wool Pet Bed,"hemp, bamboo",9.150000000000000,6.9,10.3,9.5,7.6,38.1,4.99571434548866,98.74155991788150,Pet Supplies,EarthWise,189.87
+PEGRE854,Wool Pet Bed,"hemp, bamboo",9.150000000000000,8.5,9.5,9.2,8.8,39.1,2.434437463288440,90.98472473269560,Pet Supplies,GreenLife,191.17
+PEECO106,Wool Pet Bed,"organic_cotton, natural_rubber",8.8,8.3,9.2,9.1,7.0,37.4,2.62240060413105,62.38186385451770,Pet Supplies,EcoVibe,187.11
+PESUS990,Wool Pet Bed,"natural_rubber, hemp, bamboo",9.000000000000000,7.4,7.7,8.4,8.7,36.7,4.03920263421578,18.703236336483500,Pet Supplies,Sustainify,189.3
+PENAT348,Wool Pet Bed,"bamboo, natural_rubber, organic_cotton",8.933333333333330,9.3,10.4,7.6,7.9,38.5,0.9404954153314730,34.40448816282580,Pet Supplies,NatureCraft,168.31
+PEPUR882,Wool Pet Bed,"natural_rubber, bamboo, hemp",9.0,8.6,9.2,9.5,8.3,38.8,2.5089659859761700,42.25417188006460,Pet Supplies,PureEarth,189.64
+PEECO546,Wool Pet Bed,"hemp, organic_cotton, natural_rubber",8.9,8.7,9.1,8.6,8.6,38.3,4.3558588051404900,99.82447256065360,Pet Supplies,EcoLogic,178.07
+PETER720,Wool Pet Bed,"organic_cotton, hemp, natural_rubber",8.9,7.2,8.2,9.2,8.8,37.4,3.1852088782930900,86.33516098359540,Pet Supplies,TerraPro,185.29
+PEBIO276,Wool Pet Bed,"hemp, organic_cotton, bamboo",9.066666666666670,7.5,7.5,8.4,6.5,35.4,1.205700053695950,15.672599853758400,Pet Supplies,BioPure,153.45
+PEGRE780,Wool Pet Bed,"organic_cotton, natural_rubber",8.8,8.1,9.6,7.8,9.1,38.0,4.229381124534050,5.7588733847973900,Pet Supplies,GreenWave,180.17
+KIEAR526,Bamboo Cutting Board,"recycled_steel, wood_sustainably_harvested, bamboo",8.9,8.1,8.8,8.8,9.1,38.2,1.3434788407098,10.1273972370637,Kitchen,EarthWise,276.73
+KIGRE802,Bamboo Cutting Board,"wood_sustainably_harvested, recycled_steel, recycled_glass",8.633333333333330,8.3,9.3,9.3,8.1,38.2,0.7304967278727970,63.02755285861120,Kitchen,GreenLife,250.38
+KIECO992,Bamboo Cutting Board,"recycled_steel, wood_sustainably_harvested, bamboo",8.9,8.0,9.6,8.9,7.4,37.7,2.7245180257091000,16.687671763511100,Kitchen,EcoVibe,227.26
+KISUS175,Bamboo Cutting Board,"bamboo, recycled_steel, recycled_glass",8.700000000000000,8.1,9.7,8.4,8.2,37.9,2.0250948609451000,46.126963033699900,Kitchen,Sustainify,270.86
+KINAT233,Bamboo Cutting Board,"wood_sustainably_harvested, recycled_glass, recycled_steel",8.633333333333330,9.1,8.5,7.8,8.2,37.3,1.9627624265469500,65.31612045662470,Kitchen,NatureCraft,211.4
+KIPUR408,Bamboo Cutting Board,"recycled_steel, bamboo, wood_sustainably_harvested",8.9,9.0,7.5,8.9,9.0,38.0,2.570047943857370,17.1304775975604,Kitchen,PureEarth,295.45
+KIECO540,Bamboo Cutting Board,"recycled_steel, bamboo, wood_sustainably_harvested",8.9,7.3,8.9,8.8,9.1,37.8,4.293481040166050,89.34463001449440,Kitchen,EcoLogic,242.65
+KITER303,Bamboo Cutting Board,"wood_sustainably_harvested, bamboo, recycled_glass",8.866666666666670,8.2,9.4,7.8,7.5,37.1,3.8988658712365100,26.44107123467040,Kitchen,TerraPro,261.82
+KIBIO400,Bamboo Cutting Board,"wood_sustainably_harvested, bamboo",9.1,8.7,7.9,8.4,9.4,38.1,4.2130811068342500,61.17913878848740,Kitchen,BioPure,213.14
+KIGRE431,Bamboo Cutting Board,"recycled_steel, recycled_glass",8.45,8.1,8.0,9.1,8.4,37.2,2.7962717669077300,43.33317573111890,Kitchen,GreenWave,245.36
+FOEAR557,Steel Tea Strainer,"bamboo, organic_wool",9.0,7.8,10.3,9.3,8.4,38.9,1.0435587984538100,29.972335802097300,Food & Dining,EarthWise,117.21
+FOGRE595,Steel Tea Strainer,"bamboo, organic_cotton",9.05,9.2,9.9,7.9,8.8,38.9,4.469390765242960,90.26523037940060,Food & Dining,GreenLife,115.25
+FOECO737,Steel Tea Strainer,"recycled_glass, organic_wool, organic_cotton",8.700000000000000,7.5,8.0,8.7,8.2,36.7,2.135142601017340,58.0968351426553,Food & Dining,EcoVibe,119.37
+FOSUS248,Steel Tea Strainer,"organic_wool, organic_cotton, recycled_glass",8.700000000000000,6.8,9.0,8.1,7.3,35.9,0.7274562673331430,67.75136872232300,Food & Dining,Sustainify,142.57
+FONAT285,Steel Tea Strainer,"organic_cotton, bamboo",9.05,8.1,8.8,8.9,8.0,37.7,1.6340694170755800,80.0021728988457,Food & Dining,NatureCraft,118.32
+FOPUR602,Steel Tea Strainer,"organic_cotton, bamboo, organic_wool",8.966666666666670,7.9,9.8,7.8,8.0,37.5,3.8520590633020800,38.72068174322610,Food & Dining,PureEarth,145.24
+FOECO703,Steel Tea Strainer,"bamboo, recycled_glass, organic_cotton",8.833333333333330,8.0,10.1,9.5,9.4,39.5,4.443148396236340,9.620504720865390,Food & Dining,EcoLogic,136.39
+FOTER916,Steel Tea Strainer,"recycled_glass, bamboo",8.8,7.4,9.5,8.8,6.6,36.7,4.591779532161840,78.92982205568910,Food & Dining,TerraPro,122.82
+FOBIO185,Steel Tea Strainer,"recycled_glass, organic_wool, bamboo",8.8,6.9,8.7,9.3,9.0,37.6,3.390462795214220,40.19371119626440,Food & Dining,BioPure,113.86
+FOGRE547,Steel Tea Strainer,"bamboo, recycled_glass, organic_cotton",8.833333333333330,7.0,9.7,8.9,8.0,37.5,4.082854314755010,15.356467191395500,Food & Dining,GreenWave,112.41
+STEAR860,Recycled Paper Clips,"recycled_paper, bamboo",9.0,7.8,8.3,9.0,7.1,36.7,2.6084477869507400,85.32969026466640,Stationery,EarthWise,70.8
+STGRE698,Recycled Paper Clips,"bamboo, wood_sustainably_harvested",9.1,9.3,9.1,7.6,8.4,38.1,2.763380039955850,59.081377456047100,Stationery,GreenLife,62.13
+STECO463,Recycled Paper Clips,"bamboo, recycled_paper, wood_sustainably_harvested",9.0,7.1,9.0,9.0,7.6,37.0,2.1510357428577100,91.45667339377050,Stationery,EcoVibe,55.29
+STSUS192,Recycled Paper Clips,"recycled_paper, bamboo",9.0,8.8,9.7,9.3,8.4,39.1,4.362716086814740,10.960862918947400,Stationery,Sustainify,63.09
+STNAT925,Recycled Paper Clips,"bamboo, wood_sustainably_harvested, recycled_paper",9.0,8.0,9.5,9.2,6.4,37.3,4.2566577484708200,10.039016890031500,Stationery,NatureCraft,59.05
+STPUR234,Recycled Paper Clips,"recycled_paper, wood_sustainably_harvested, bamboo",9.0,8.2,9.7,9.1,7.2,37.9,1.951344631125620,59.278137078007300,Stationery,PureEarth,66.65
+STECO721,Recycled Paper Clips,"wood_sustainably_harvested, recycled_paper",8.9,8.4,9.8,8.6,8.0,38.2,1.8011294072022400,94.46431289500210,Stationery,EcoLogic,69.73
+STTER222,Recycled Paper Clips,"recycled_paper, wood_sustainably_harvested",8.9,8.8,10.4,9.0,9.5,40.0,4.562338342327700,89.10164020516690,Stationery,TerraPro,56.5
+STBIO950,Recycled Paper Clips,"bamboo, recycled_paper, wood_sustainably_harvested",9.0,7.5,9.6,8.2,7.2,36.9,3.5971494043295300,76.3346158853755,Stationery,BioPure,56.6
+STGRE194,Recycled Paper Clips,"wood_sustainably_harvested, recycled_paper",8.9,9.3,9.4,9.4,8.6,39.4,2.9750883820481200,25.843574718078400,Stationery,GreenWave,65.78
+OFEAR595,Bamboo Desk Organizer,"recycled_paper, organic_cotton",8.850000000000000,7.4,9.6,8.6,9.3,38.2,1.2930360127608200,80.86432854440890,Office Supplies,EarthWise,69.12
+OFGRE263,Bamboo Desk Organizer,"organic_cotton, recycled_paper",8.850000000000000,6.8,8.6,9.4,7.7,36.8,3.315902713242280,87.9314075950127,Office Supplies,GreenLife,65.99
+OFECO365,Bamboo Desk Organizer,"bamboo, recycled_plastic, organic_cotton",8.800000000000000,6.7,10.0,8.0,8.7,37.3,2.955253357853970,70.59952730829480,Office Supplies,EcoVibe,56.06
+OFSUS178,Bamboo Desk Organizer,"recycled_paper, bamboo",9.0,6.6,7.7,9.4,7.4,36.1,0.5670277826468600,76.89684139908600,Office Supplies,Sustainify,65.55
+OFNAT647,Bamboo Desk Organizer,"organic_cotton, bamboo, recycled_paper",8.966666666666670,8.9,8.2,9.4,8.0,38.1,1.7956959041614700,31.742513540814700,Office Supplies,NatureCraft,59.19
+OFPUR205,Bamboo Desk Organizer,"recycled_plastic, bamboo, organic_cotton",8.800000000000000,7.8,9.8,8.7,6.9,37.2,4.762388423516030,94.09562289612150,Office Supplies,PureEarth,66.55
+OFECO733,Bamboo Desk Organizer,"organic_cotton, bamboo, recycled_paper",8.966666666666670,8.6,10.0,8.8,6.5,37.7,1.1535112075888000,49.69837355831360,Office Supplies,EcoLogic,62.39
+OFTER141,Bamboo Desk Organizer,"organic_cotton, bamboo, recycled_paper",8.966666666666670,6.5,8.5,8.1,7.8,35.9,1.5709150763199200,15.303664234734900,Office Supplies,TerraPro,64.35
+OFBIO880,Bamboo Desk Organizer,"organic_cotton, recycled_paper, bamboo",8.966666666666670,9.2,8.1,8.2,7.3,37.1,1.140368944608310,38.44913039240120,Office Supplies,BioPure,54.67
+OFGRE226,Bamboo Desk Organizer,"recycled_paper, bamboo",9.0,8.6,9.9,8.0,9.2,38.8,3.458321062407860,12.160671827279400,Office Supplies,GreenWave,56.68
+STEAR365,Hemp File Folders,"wood_sustainably_harvested, bamboo, recycled_paper",9.0,6.9,7.7,7.8,8.0,35.6,4.552297054601420,91.44775717432380,Stationery,EarthWise,62.56
+STGRE951,Hemp File Folders,"wood_sustainably_harvested, bamboo",9.1,9.5,8.8,7.9,8.5,38.3,4.81263338916569,20.06117002416740,Stationery,GreenLife,58.66
+STECO111,Hemp File Folders,"recycled_paper, bamboo",9.0,6.9,9.3,7.9,7.8,36.5,2.4879666209040900,34.01730204285350,Stationery,EcoVibe,64.28
+STSUS130,Hemp File Folders,"recycled_paper, bamboo",9.0,6.8,9.7,9.2,8.5,37.9,1.6372401372471000,74.41927570306400,Stationery,Sustainify,62.74
+STNAT249,Hemp File Folders,"recycled_paper, wood_sustainably_harvested, bamboo",9.0,8.4,9.8,8.0,8.5,38.2,0.7322052885079160,30.867661493473600,Stationery,NatureCraft,50.18
+STPUR490,Hemp File Folders,"bamboo, wood_sustainably_harvested",9.1,7.1,8.5,8.6,8.3,37.0,0.5484622525434480,67.75160708738160,Stationery,PureEarth,73.35
+STECO836,Hemp File Folders,"recycled_paper, bamboo, wood_sustainably_harvested",9.0,6.9,9.3,7.7,7.6,36.3,1.0744520866257400,87.57198844411560,Stationery,EcoLogic,61.03
+STTER446,Hemp File Folders,"wood_sustainably_harvested, recycled_paper, bamboo",9.0,6.9,8.9,7.8,9.1,37.0,1.5300379103546100,54.24895625664630,Stationery,TerraPro,59.44
+STBIO476,Hemp File Folders,"bamboo, wood_sustainably_harvested, recycled_paper",9.0,7.5,9.0,7.6,8.2,36.8,0.6702475069731380,23.0479872851179,Stationery,BioPure,53.68
+STGRE584,Hemp File Folders,"recycled_paper, bamboo, wood_sustainably_harvested",9.0,8.7,10.4,8.8,7.4,38.6,4.175348662167620,51.64148397374990,Stationery,GreenWave,65.82
+CLEAR562,Hemp Backpack,"organic_cotton, organic_linen, recycled_cotton",9.0,8.7,8.2,9.2,8.0,37.9,1.0923207178540500,14.771909032263100,Clothing,EarthWise,260.24
+CLGRE501,Hemp Backpack,"organic_cotton, organic_wool, recycled_cotton",8.9,8.7,7.7,8.3,6.7,36.2,0.7543980981332860,31.109309749446800,Clothing,GreenLife,219.24
+CLECO187,Hemp Backpack,"organic_linen, organic_wool, hemp",9.0,9.2,7.5,7.6,6.8,36.1,1.8486956597266700,58.58446410858360,Clothing,EcoVibe,218.71
+CLSUS975,Hemp Backpack,"organic_cotton, recycled_cotton",8.95,8.1,8.6,8.9,8.9,38.1,1.6823015866297500,46.180740734860400,Clothing,Sustainify,273.2
+CLNAT549,Hemp Backpack,"organic_wool, recycled_cotton, hemp",8.966666666666670,8.9,8.2,8.9,8.1,37.8,3.9582266463173600,55.812364340104800,Clothing,NatureCraft,200.36
+CLPUR867,Hemp Backpack,"recycled_cotton, organic_wool",8.9,7.3,10.0,8.8,8.2,37.9,2.755397142498430,99.68468753025140,Clothing,PureEarth,282.07
+CLECO849,Hemp Backpack,"organic_cotton, organic_wool",8.850000000000000,8.4,9.5,8.8,7.3,37.7,4.746711436295830,35.79438645372090,Clothing,EcoLogic,255.05
+CLTER762,Hemp Backpack,"organic_cotton, organic_linen, hemp",9.033333333333330,9.5,10.3,7.8,6.8,38.1,3.9615234057996800,82.656848752832,Clothing,TerraPro,217.63
+CLBIO444,Hemp Backpack,"recycled_cotton, organic_linen, organic_cotton",9.0,7.7,8.3,9.4,8.1,37.5,0.7911690909112350,76.50274961382550,Clothing,BioPure,235.86
+CLGRE821,Hemp Backpack,"organic_wool, organic_linen",8.95,7.8,10.2,8.2,7.9,37.8,2.6445777529835200,83.31519672768200,Clothing,GreenWave,245.48
+KIEAR149,Glass Water Bottle,"bamboo, recycled_steel, recycled_glass",8.700000000000000,7.1,10.3,8.3,7.5,37.1,2.7038373470469800,56.47534893950870,Kitchen,EarthWise,252.85
+KIGRE501,Glass Water Bottle,"recycled_steel, bamboo, recycled_glass",8.700000000000000,9.1,8.4,9.0,7.3,37.5,1.8624129762462300,7.651835924588850,Kitchen,GreenLife,251.12
+KIECO484,Glass Water Bottle,"recycled_glass, bamboo, wood_sustainably_harvested",8.866666666666670,7.3,8.9,8.1,7.9,36.6,1.2080730252539100,23.441440137361600,Kitchen,EcoVibe,232.66
+KISUS295,Glass Water Bottle,"wood_sustainably_harvested, recycled_steel, recycled_glass",8.633333333333330,9.5,9.5,8.1,7.8,38.1,3.7544549558095600,31.755771512851800,Kitchen,Sustainify,253.4
+KINAT696,Glass Water Bottle,"bamboo, recycled_steel",8.85,6.7,10.2,8.3,9.4,38.1,4.090199981247210,64.79829986733430,Kitchen,NatureCraft,227.28
+KIPUR108,Glass Water Bottle,"bamboo, recycled_steel, recycled_glass",8.700000000000000,6.7,10.1,8.8,8.6,37.7,4.61877017441741,56.32527134532180,Kitchen,PureEarth,293.31
+KIECO290,Glass Water Bottle,"wood_sustainably_harvested, bamboo, recycled_glass",8.866666666666670,9.2,8.5,9.0,8.3,38.3,3.6147572429354400,17.336459677653700,Kitchen,EcoLogic,255.81
+KITER950,Glass Water Bottle,"wood_sustainably_harvested, recycled_steel, recycled_glass",8.633333333333330,6.9,9.1,7.5,9.1,36.7,3.913617011814660,25.748562868086400,Kitchen,TerraPro,249.73
+KIBIO788,Glass Water Bottle,"wood_sustainably_harvested, bamboo",9.1,8.4,8.3,8.1,7.6,36.9,0.7498711709765320,19.166838359089400,Kitchen,BioPure,233.28
+KIGRE848,Glass Water Bottle,"recycled_glass, recycled_steel",8.45,7.2,9.4,8.8,7.8,37.0,3.8421470501757800,81.60884521373140,Kitchen,GreenWave,243.77
+TREAR798,Natural Fiber Lunch Bag,"hemp, organic_cotton, recycled_plastic",8.766666666666670,6.7,8.2,9.0,8.7,36.8,1.483712006402350,23.909049084355400,Travel,EarthWise,614.31
+TRGRE678,Natural Fiber Lunch Bag,"organic_cotton, bamboo, recycled_plastic",8.8,6.8,9.4,8.9,8.5,37.4,3.614034480398640,81.93214585401090,Travel,GreenLife,593.36
+TRECO801,Natural Fiber Lunch Bag,"bamboo, organic_cotton",9.05,8.1,7.5,8.7,8.6,37.2,3.467683289366090,32.85138403578610,Travel,EcoVibe,657.72
+TRSUS348,Natural Fiber Lunch Bag,"hemp, recycled_plastic",8.7,7.1,9.1,8.8,7.2,36.5,3.3950553506588500,68.51604738327770,Travel,Sustainify,653.45
+TRNAT413,Natural Fiber Lunch Bag,"recycled_plastic, organic_cotton",8.600000000000000,7.8,8.5,8.2,7.7,36.5,2.0953402207437500,44.55992828934660,Travel,NatureCraft,583.29
+TRPUR697,Natural Fiber Lunch Bag,"hemp, bamboo, recycled_plastic",8.866666666666670,9.1,7.9,8.7,7.5,37.2,1.3541828418038100,71.87295065263120,Travel,PureEarth,714.15
+TRECO606,Natural Fiber Lunch Bag,"recycled_plastic, hemp",8.7,7.9,10.3,9.0,7.0,37.7,3.435053438914880,10.913408241251500,Travel,EcoLogic,675.18
+TRTER548,Natural Fiber Lunch Bag,"organic_cotton, hemp",9.0,7.2,8.5,9.1,8.5,37.4,2.8741351329785100,25.411137547414800,Travel,TerraPro,631.83
+TRBIO596,Natural Fiber Lunch Bag,"recycled_plastic, organic_cotton, hemp",8.766666666666670,6.7,10.4,8.6,7.1,36.9,2.93378899244449,43.751677925716600,Travel,BioPure,522.9
+TRGRE714,Natural Fiber Lunch Bag,"bamboo, organic_cotton, hemp",9.066666666666670,8.4,9.2,9.5,7.9,38.4,3.7678640105269600,71.3083141437286,Travel,GreenWave,651.23
+KIEAR449,Bamboo Travel Utensils,"bamboo, wood_sustainably_harvested",9.1,7.9,8.2,9.3,9.2,38.2,0.8778447079050610,26.4895453681625,Kitchen,EarthWise,249.32
+KIGRE927,Bamboo Travel Utensils,"wood_sustainably_harvested, bamboo",9.1,8.7,10.2,9.3,9.4,40.0,0.6667500473650290,15.000846243616800,Kitchen,GreenLife,240.37
+KIECO785,Bamboo Travel Utensils,"recycled_steel, wood_sustainably_harvested, recycled_glass",8.633333333333330,9.3,7.5,9.3,8.1,37.7,0.7488599816635140,27.538965587834500,Kitchen,EcoVibe,225.21
+KISUS669,Bamboo Travel Utensils,"recycled_steel, bamboo",8.85,7.8,9.2,8.9,9.2,38.4,2.353854341383290,70.117689802627,Kitchen,Sustainify,253.14
+KINAT143,Bamboo Travel Utensils,"recycled_glass, wood_sustainably_harvested, bamboo",8.866666666666670,6.7,7.5,8.8,6.6,35.1,0.5297453085642580,87.95972969526800,Kitchen,NatureCraft,231.32
+KIPUR115,Bamboo Travel Utensils,"recycled_steel, bamboo",8.85,9.4,9.2,8.3,8.2,38.4,1.3517502952270700,40.504018155017400,Kitchen,PureEarth,296.15
+KIECO745,Bamboo Travel Utensils,"wood_sustainably_harvested, recycled_steel",8.75,7.0,8.8,9.1,9.6,38.0,4.909818990537530,86.55994574083760,Kitchen,EcoLogic,244.58
+KITER160,Bamboo Travel Utensils,"recycled_steel, recycled_glass",8.45,8.8,9.9,9.1,9.5,39.5,3.633130836959430,42.172168830500200,Kitchen,TerraPro,255.54
+KIBIO474,Bamboo Travel Utensils,"bamboo, wood_sustainably_harvested, recycled_steel",8.9,8.2,10.3,9.0,7.0,38.0,4.811385524939970,9.800235655938360,Kitchen,BioPure,241.29
+KIGRE324,Bamboo Travel Utensils,"recycled_steel, bamboo, recycled_glass",8.700000000000000,9.2,8.9,9.2,9.6,39.4,1.5030280592966200,19.71971099264700,Kitchen,GreenWave,221.0
+GEEAR494,Cotton Mesh Produce Bags,"natural_rubber, organic_cotton",8.8,9.4,8.4,8.5,9.0,38.5,4.3736281258711200,39.28872875107680,General Household,EarthWise,196.51
+GEGRE134,Cotton Mesh Produce Bags,"hemp, natural_rubber, organic_cotton",8.900000000000000,7.3,8.2,9.0,8.6,37.2,0.6420892364051890,42.13371900325430,General Household,GreenLife,169.7
+GEECO826,Cotton Mesh Produce Bags,"bamboo, hemp",9.150000000000000,7.4,8.1,9.1,8.8,37.5,2.1450468610669800,36.833538872447800,General Household,EcoVibe,197.8
+GESUS882,Cotton Mesh Produce Bags,"bamboo, organic_cotton",9.05,6.6,9.5,8.8,9.5,38.1,1.3373632684661700,27.045307469778300,General Household,Sustainify,212.54
+GENAT280,Cotton Mesh Produce Bags,"organic_cotton, bamboo, natural_rubber",8.933333333333330,7.4,10.4,9.3,9.4,39.3,3.492384379641530,19.881981666218900,General Household,NatureCraft,173.95
+GEPUR381,Cotton Mesh Produce Bags,"hemp, bamboo",9.150000000000000,7.3,9.7,8.3,7.0,36.9,1.1412998742968100,66.9224107675914,General Household,PureEarth,202.93
+GEECO653,Cotton Mesh Produce Bags,"hemp, organic_cotton, natural_rubber",8.9,7.4,10.4,9.0,7.8,38.1,0.9384106041307260,38.494685294955700,General Household,EcoLogic,195.5
+GETER773,Cotton Mesh Produce Bags,"organic_cotton, bamboo",9.05,9.3,8.2,8.2,7.3,37.2,4.480456776564710,7.899861271057650,General Household,TerraPro,194.79
+GEBIO738,Cotton Mesh Produce Bags,"natural_rubber, bamboo, hemp",9.0,8.9,10.1,8.2,9.5,39.4,2.551760319388410,84.37860316821660,General Household,BioPure,159.53
+GEGRE722,Cotton Mesh Produce Bags,"natural_rubber, organic_cotton",8.8,7.2,8.4,8.7,7.6,36.4,3.1133525252356500,28.09280424116470,General Household,GreenWave,184.5
+SPEAR589,Natural Yoga Mat,"cork, natural_rubber, organic_cotton",8.966666666666670,7.5,9.0,7.5,6.9,35.9,1.9348362787363400,89.05443107360030,Sports,EarthWise,372.29
+SPGRE539,Natural Yoga Mat,"cork, bamboo, natural_rubber",9.066666666666670,8.8,10.3,9.2,9.5,40.1,4.724140723403520,21.68099513851000,Sports,GreenLife,383.46
+SPECO886,Natural Yoga Mat,"cork, natural_rubber, bamboo",9.066666666666670,7.9,7.8,8.6,6.6,36.0,2.4499613005991800,61.43793016266550,Sports,EcoVibe,350.94
+SPSUS734,Natural Yoga Mat,"organic_cotton, cork",9.100000000000000,8.1,7.7,7.6,8.3,36.5,4.348273264497450,17.075249961778800,Sports,Sustainify,356.99
+SPNAT666,Natural Yoga Mat,"cork, organic_cotton",9.100000000000000,8.4,10.1,8.3,8.1,38.4,4.654054004611350,96.21529630242610,Sports,NatureCraft,324.92
+SPPUR766,Natural Yoga Mat,"organic_cotton, bamboo, cork",9.133333333333340,8.9,9.6,7.6,9.1,38.6,1.091901366209810,55.65822841145160,Sports,PureEarth,393.01
+SPECO690,Natural Yoga Mat,"cork, bamboo, organic_cotton",9.133333333333330,8.9,8.5,7.5,8.3,37.4,2.792710531654740,34.790522026192600,Sports,EcoLogic,426.16
+SPTER267,Natural Yoga Mat,"cork, organic_cotton",9.100000000000000,8.5,7.6,8.4,7.2,36.5,1.5375285871476300,95.24522812951930,Sports,TerraPro,377.64
+SPBIO778,Natural Yoga Mat,"bamboo, organic_cotton",9.05,9.4,9.8,7.7,8.1,38.4,4.246066981346370,51.40998137709460,Sports,BioPure,329.57
+SPGRE411,Natural Yoga Mat,"organic_cotton, bamboo, cork",9.133333333333340,8.5,10.5,8.4,8.6,39.1,2.9628220534296100,74.46899012975170,Sports,GreenWave,347.79
+SPEAR570,Hemp Exercise Band,"bamboo, cork",9.25,8.1,7.9,7.8,8.2,36.8,1.727513495358790,36.68542067649130,Sports,EarthWise,392.63
+SPGRE425,Hemp Exercise Band,"organic_cotton, natural_rubber, bamboo",8.933333333333330,7.2,8.3,8.4,9.4,37.3,3.2696413508918300,91.37186985197530,Sports,GreenLife,328.53
+SPECO855,Hemp Exercise Band,"natural_rubber, organic_cotton, bamboo",8.933333333333330,7.3,10.0,8.0,9.1,38.0,1.244259374592840,73.23144575523220,Sports,EcoVibe,341.0
+SPSUS733,Hemp Exercise Band,"cork, bamboo, natural_rubber",9.066666666666670,8.7,9.0,9.0,7.9,38.2,1.436968240372380,42.48668721240870,Sports,Sustainify,403.16
+SPNAT756,Hemp Exercise Band,"bamboo, organic_cotton, natural_rubber",8.933333333333330,6.6,8.8,8.6,9.0,37.2,2.3790660300557,52.56566809094360,Sports,NatureCraft,318.84
+SPPUR270,Hemp Exercise Band,"organic_cotton, bamboo",9.05,7.4,8.1,8.9,7.7,36.7,1.9442302232066500,65.70380598979460,Sports,PureEarth,398.13
+SPECO691,Hemp Exercise Band,"cork, bamboo, organic_cotton",9.133333333333330,7.8,8.3,8.0,7.3,36.3,2.432331732478120,51.870929282777000,Sports,EcoLogic,409.66
+SPTER581,Hemp Exercise Band,"cork, bamboo",9.25,8.1,8.5,8.8,7.0,37.0,2.671747177873780,27.3950526318405,Sports,TerraPro,379.49
+SPBIO478,Hemp Exercise Band,"bamboo, natural_rubber, organic_cotton",8.933333333333330,7.0,7.8,7.8,7.9,35.7,2.9342951929483800,91.43569234751930,Sports,BioPure,339.37
+SPGRE248,Hemp Exercise Band,"bamboo, organic_cotton",9.05,9.5,10.1,8.3,8.3,39.1,1.9380365834270000,98.05415956987660,Sports,GreenWave,341.4
+KIEAR982,Bamboo Water Bottle,"wood_sustainably_harvested, recycled_steel, bamboo",8.9,8.6,8.4,9.3,8.7,38.3,3.3329546154338800,52.70413151486530,Kitchen,EarthWise,284.25
+KIGRE890,Bamboo Water Bottle,"recycled_glass, wood_sustainably_harvested, recycled_steel",8.633333333333330,6.7,7.6,7.6,7.4,34.8,0.8740483505870160,69.48707308501070,Kitchen,GreenLife,252.53
+KIECO525,Bamboo Water Bottle,"wood_sustainably_harvested, bamboo, recycled_glass",8.866666666666670,7.6,10.2,8.7,6.7,37.2,0.9880888474467600,50.4834307437481,Kitchen,EcoVibe,224.62
+KISUS208,Bamboo Water Bottle,"recycled_steel, recycled_glass",8.45,7.1,8.0,8.2,9.3,36.6,1.4323986211404000,56.402724174240600,Kitchen,Sustainify,268.55
+KINAT451,Bamboo Water Bottle,"wood_sustainably_harvested, bamboo",9.1,7.0,8.4,9.4,8.6,37.5,3.8584777582919100,24.156954026916300,Kitchen,NatureCraft,239.46
+KIPUR382,Bamboo Water Bottle,"recycled_steel, recycled_glass, wood_sustainably_harvested",8.633333333333330,7.7,8.5,7.9,7.4,36.1,3.3285008087430400,75.77273994527720,Kitchen,PureEarth,259.35
+KIECO247,Bamboo Water Bottle,"wood_sustainably_harvested, recycled_steel",8.75,8.8,9.1,7.6,8.4,37.6,3.473578425698640,38.589783674713100,Kitchen,EcoLogic,265.79
+KITER531,Bamboo Water Bottle,"bamboo, recycled_glass, wood_sustainably_harvested",8.866666666666670,7.7,9.9,9.1,7.7,38.0,4.804269880842390,79.16783770413120,Kitchen,TerraPro,251.92
+KIBIO358,Bamboo Water Bottle,"recycled_glass, recycled_steel",8.45,9.2,8.4,8.9,7.3,37.3,3.939894840374410,69.40977702609520,Kitchen,BioPure,202.21
+KIGRE736,Bamboo Water Bottle,"recycled_glass, recycled_steel, wood_sustainably_harvested",8.633333333333330,9.1,9.4,9.1,7.7,38.4,1.7145415973062300,52.33880037368680,Kitchen,GreenWave,229.56
+SPEAR902,Natural Fiber Jump Rope,"bamboo, organic_cotton",9.05,7.8,9.8,8.6,7.7,37.8,1.3615170617242000,79.57418368709860,Sports,EarthWise,377.24
+SPGRE381,Natural Fiber Jump Rope,"organic_cotton, cork",9.100000000000000,8.6,10.4,8.7,9.2,39.6,2.104625802077260,47.16882357567040,Sports,GreenLife,346.93
+SPECO718,Natural Fiber Jump Rope,"cork, natural_rubber, bamboo",9.066666666666670,6.6,10.1,8.0,7.6,36.8,2.1050636322618000,5.503225940741620,Sports,EcoVibe,389.59
+SPSUS764,Natural Fiber Jump Rope,"natural_rubber, organic_cotton",8.8,7.0,8.7,9.3,6.7,36.3,0.7422939685007130,87.75545278478190,Sports,Sustainify,354.01
+SPNAT715,Natural Fiber Jump Rope,"natural_rubber, organic_cotton, cork",8.966666666666670,8.5,9.7,9.0,9.5,39.4,3.8345488358782000,72.02376059799250,Sports,NatureCraft,348.59
+SPPUR167,Natural Fiber Jump Rope,"cork, organic_cotton",9.100000000000000,8.1,10.2,7.8,7.6,37.7,3.725631187847870,67.94642488298010,Sports,PureEarth,381.29
+SPECO811,Natural Fiber Jump Rope,"natural_rubber, bamboo",8.95,6.9,10.3,7.6,8.2,37.2,4.214770156041120,7.110644567314780,Sports,EcoLogic,354.53
+SPTER863,Natural Fiber Jump Rope,"organic_cotton, cork",9.100000000000000,8.8,8.9,9.0,8.0,38.3,0.9957267366954300,28.421169677149500,Sports,TerraPro,349.86
+SPBIO711,Natural Fiber Jump Rope,"organic_cotton, natural_rubber",8.8,6.9,10.3,7.8,9.3,37.9,2.9168094370411700,10.613440408715700,Sports,BioPure,299.83
+SPGRE562,Natural Fiber Jump Rope,"cork, bamboo, organic_cotton",9.133333333333330,6.7,8.7,9.2,9.4,37.9,2.7645697386352800,12.870408574902600,Sports,GreenWave,386.49
+CREAR640,Natural Fiber Yarn,"organic_cotton, natural_dyes, hemp",8.933333333333340,8.0,7.7,8.8,8.1,36.9,1.4808395381316000,35.82715575762510,Crafts,EarthWise,128.44
+CRGRE304,Natural Fiber Yarn,"organic_cotton, hemp, wood_sustainably_harvested",9.0,9.1,10.0,7.7,7.6,38.0,2.642814592632880,8.084887482474490,Crafts,GreenLife,110.86
+CRECO551,Natural Fiber Yarn,"natural_dyes, hemp, organic_cotton",8.933333333333330,6.7,9.9,8.4,9.4,38.0,1.1895742020376500,27.099775405860000,Crafts,EcoVibe,114.44
+CRSUS173,Natural Fiber Yarn,"wood_sustainably_harvested, organic_cotton",8.95,7.1,8.8,7.7,6.7,35.5,1.5083254433445200,89.26739512256890,Crafts,Sustainify,127.67
+CRNAT305,Natural Fiber Yarn,"natural_dyes, wood_sustainably_harvested, organic_cotton",8.9,8.0,8.8,8.9,6.9,36.9,1.46395167125245,16.55781388468110,Crafts,NatureCraft,112.2
+CRPUR632,Natural Fiber Yarn,"natural_dyes, hemp, organic_cotton",8.933333333333330,8.8,8.1,8.8,6.4,36.6,2.366866119084830,29.18715464116400,Crafts,PureEarth,134.07
+CRECO474,Natural Fiber Yarn,"natural_dyes, hemp",8.95,9.0,7.5,8.9,8.7,37.8,3.2437646265142100,24.760743242868700,Crafts,EcoLogic,120.8
+CRTER864,Natural Fiber Yarn,"wood_sustainably_harvested, hemp",9.05,8.2,9.3,9.0,9.3,38.9,0.5088310011341400,57.841709472173500,Crafts,TerraPro,119.76
+CRBIO560,Natural Fiber Yarn,"hemp, wood_sustainably_harvested, natural_dyes",8.966666666666670,9.2,10.1,8.7,6.8,38.3,1.7498593954215500,31.404737378186300,Crafts,BioPure,112.92
+CRGRE395,Natural Fiber Yarn,"wood_sustainably_harvested, hemp",9.05,6.6,9.4,8.3,8.0,36.8,3.3204305528530800,19.382603807101100,Crafts,GreenWave,124.26
+CREAR475,Bamboo Knitting Needles,"organic_cotton, hemp",9.0,9.1,9.2,8.0,9.4,38.8,1.6865374692477900,21.78260670856410,Crafts,EarthWise,130.0
+CRGRE688,Bamboo Knitting Needles,"wood_sustainably_harvested, natural_dyes, hemp",8.966666666666670,8.4,8.0,8.3,8.6,37.4,0.9726430403471070,91.10256819522170,Crafts,GreenLife,112.26
+CRECO529,Bamboo Knitting Needles,"wood_sustainably_harvested, hemp",9.05,7.4,9.8,7.5,9.6,38.0,3.574564243786610,31.77856306057390,Crafts,EcoVibe,118.56
+CRSUS552,Bamboo Knitting Needles,"organic_cotton, wood_sustainably_harvested",8.95,7.8,8.2,8.6,9.2,37.6,1.729379485524200,63.793129664224,Crafts,Sustainify,128.46
+CRNAT391,Bamboo Knitting Needles,"hemp, wood_sustainably_harvested, organic_cotton",9.0,7.2,10.1,8.5,9.3,38.5,0.8906514271339670,39.75978670611240,Crafts,NatureCraft,109.86
+CRPUR835,Bamboo Knitting Needles,"wood_sustainably_harvested, natural_dyes",8.9,8.4,8.6,7.6,8.8,37.4,3.0680615970366700,83.24189149428600,Crafts,PureEarth,130.59
+CRECO764,Bamboo Knitting Needles,"hemp, natural_dyes",8.95,9.5,8.3,8.5,7.8,37.8,1.2534271722948000,96.06034328462500,Crafts,EcoLogic,140.75
+CRTER733,Bamboo Knitting Needles,"hemp, natural_dyes",8.95,6.7,9.0,8.6,8.8,37.2,2.5469321395555900,54.060876309225800,Crafts,TerraPro,126.65
+CRBIO801,Bamboo Knitting Needles,"wood_sustainably_harvested, organic_cotton, natural_dyes",8.9,8.6,8.3,9.3,8.1,37.9,4.98874559752706,63.07501737193420,Crafts,BioPure,103.06
+CRGRE784,Bamboo Knitting Needles,"hemp, natural_dyes, wood_sustainably_harvested",8.966666666666670,7.1,9.3,8.1,7.9,36.8,1.4882292934767600,60.63216573965740,Crafts,GreenWave,121.33
+CREAR852,Hemp Canvas,"organic_cotton, natural_dyes",8.850000000000000,8.7,9.7,8.9,6.7,37.7,1.6432522958743000,38.66299685224070,Crafts,EarthWise,117.14
+CRGRE415,Hemp Canvas,"wood_sustainably_harvested, natural_dyes",8.9,8.0,7.7,7.6,7.5,35.8,0.928434374631024,33.338767341388300,Crafts,GreenLife,111.96
+CRECO155,Hemp Canvas,"organic_cotton, natural_dyes, wood_sustainably_harvested",8.9,6.8,8.6,9.0,6.7,36.0,3.5251992219188000,90.53409428105090,Crafts,EcoVibe,129.38
+CRSUS492,Hemp Canvas,"organic_cotton, hemp",9.0,7.4,9.7,8.4,6.6,36.7,4.506731914969820,36.61703747511640,Crafts,Sustainify,134.94
+CRNAT676,Hemp Canvas,"hemp, wood_sustainably_harvested",9.05,6.8,10.1,9.3,8.1,38.0,1.9471224772447400,99.18152237168880,Crafts,NatureCraft,101.42
+CRPUR919,Hemp Canvas,"hemp, wood_sustainably_harvested, organic_cotton",9.0,8.1,7.5,8.6,6.4,35.8,0.7738418720792130,53.63422615692520,Crafts,PureEarth,134.34
+CRECO689,Hemp Canvas,"organic_cotton, wood_sustainably_harvested",8.95,7.2,9.5,9.5,9.3,38.7,4.806535111106920,16.060323495001500,Crafts,EcoLogic,120.01
+CRTER571,Hemp Canvas,"natural_dyes, wood_sustainably_harvested, hemp",8.966666666666670,9.4,9.0,7.6,8.2,37.9,1.9212772790299200,61.03699115777010,Crafts,TerraPro,128.52
+CRBIO617,Hemp Canvas,"organic_cotton, natural_dyes, hemp",8.933333333333340,8.3,9.4,8.2,8.2,37.8,4.347775848214330,36.582614036534000,Crafts,BioPure,101.27
+CRGRE887,Hemp Canvas,"organic_cotton, natural_dyes",8.850000000000000,8.9,10.3,8.6,8.4,39.0,3.8593819411366400,72.08358405124540,Crafts,GreenWave,128.63
+CREAR348,Natural Dye Set,"wood_sustainably_harvested, natural_dyes, organic_cotton",8.9,6.8,8.3,7.8,9.2,36.6,1.6665054742882200,15.660747726231000,Crafts,EarthWise,126.24
+CRGRE415,Natural Dye Set,"natural_dyes, hemp, wood_sustainably_harvested",8.966666666666670,8.0,9.8,8.9,8.0,38.2,0.877029068409058,25.925793723264500,Crafts,GreenLife,110.98
+CRECO870,Natural Dye Set,"wood_sustainably_harvested, organic_cotton, hemp",9.0,8.2,8.6,8.7,8.8,38.0,1.8894374721170300,65.80501419417870,Crafts,EcoVibe,130.26
+CRSUS339,Natural Dye Set,"natural_dyes, wood_sustainably_harvested",8.9,8.7,8.3,7.8,6.7,36.2,3.9386169661686100,90.77470780057670,Crafts,Sustainify,120.97
+CRNAT152,Natural Dye Set,"hemp, natural_dyes",8.95,7.2,10.2,9.1,6.9,37.4,1.8840171632883600,64.41740347790010,Crafts,NatureCraft,112.36
+CRPUR191,Natural Dye Set,"hemp, organic_cotton",9.0,8.5,9.2,8.8,8.2,38.2,2.049530446894740,26.63071965038300,Crafts,PureEarth,152.07
+CRECO433,Natural Dye Set,"natural_dyes, wood_sustainably_harvested",8.9,8.3,9.0,7.8,9.1,37.9,1.4313170914416900,5.304753360901640,Crafts,EcoLogic,128.37
+CRTER328,Natural Dye Set,"wood_sustainably_harvested, natural_dyes, hemp",8.966666666666670,6.6,10.3,8.1,8.0,37.2,2.202916663469910,8.131988170957970,Crafts,TerraPro,120.45
+CRBIO724,Natural Dye Set,"hemp, organic_cotton, wood_sustainably_harvested",9.0,8.6,9.8,9.0,7.6,38.4,0.5732972843463680,71.88055583076980,Crafts,BioPure,119.33
+CRGRE394,Natural Dye Set,"hemp, natural_dyes",8.95,9.1,9.3,7.5,7.7,37.5,1.6430868169040800,76.63980554573890,Crafts,GreenWave,111.97
+CREAR972,Wooden Craft Tools,"natural_dyes, organic_cotton, wood_sustainably_harvested",8.9,7.9,7.9,9.1,7.8,37.0,1.1939418711080200,52.914722123463400,Crafts,EarthWise,141.82
+CRGRE905,Wooden Craft Tools,"natural_dyes, organic_cotton, wood_sustainably_harvested",8.9,7.3,8.2,9.3,8.3,37.2,2.3853099133526500,52.43055545369900,Crafts,GreenLife,112.36
+CRECO850,Wooden Craft Tools,"organic_cotton, natural_dyes",8.850000000000000,8.5,8.9,8.1,8.0,37.4,3.423578187304930,97.33952356149,Crafts,EcoVibe,126.46
+CRSUS397,Wooden Craft Tools,"wood_sustainably_harvested, hemp, organic_cotton",9.0,7.7,7.7,8.8,7.4,36.4,2.3752020817627500,93.63865336603490,Crafts,Sustainify,128.3
+CRNAT986,Wooden Craft Tools,"organic_cotton, wood_sustainably_harvested, natural_dyes",8.9,7.3,8.2,8.9,8.0,36.8,4.426321353506680,87.23881832499320,Crafts,NatureCraft,113.97
+CRPUR913,Wooden Craft Tools,"natural_dyes, organic_cotton, wood_sustainably_harvested",8.9,8.2,10.2,9.0,8.8,39.1,0.9082317606814540,80.49761996881410,Crafts,PureEarth,152.03
+CRECO813,Wooden Craft Tools,"natural_dyes, organic_cotton",8.850000000000000,8.0,7.6,7.9,9.3,37.0,3.8074077842237900,22.72527012033700,Crafts,EcoLogic,142.96
+CRTER410,Wooden Craft Tools,"hemp, wood_sustainably_harvested, natural_dyes",8.966666666666670,8.1,9.5,8.9,6.9,37.4,2.659001455995120,35.172513901788300,Crafts,TerraPro,130.57
+CRBIO502,Wooden Craft Tools,"hemp, wood_sustainably_harvested, organic_cotton",9.0,9.5,9.2,8.4,7.8,38.3,1.428977072169620,33.935671233740300,Crafts,BioPure,114.91
+CRGRE480,Wooden Craft Tools,"wood_sustainably_harvested, organic_cotton",8.95,6.8,9.6,7.9,9.4,37.6,3.4214729897577400,82.02021985279900,Crafts,GreenWave,127.07
+GAEAR967,Biodegradable Plant Pots,"wood_sustainably_harvested, jute",8.95,7.1,8.5,7.8,6.4,35.2,3.0648311461363400,58.14996200204750,Gardening,EarthWise,133.01
+GAGRE731,Biodegradable Plant Pots,"wood_sustainably_harvested, bamboo",9.1,7.1,8.4,8.8,8.9,37.4,3.3793461675170500,44.339794397078300,Gardening,GreenLife,124.71
+GAECO491,Biodegradable Plant Pots,"jute, coconut_fiber",9.05,7.5,9.2,8.0,8.1,37.1,3.6161051606015300,95.21082154347180,Gardening,EcoVibe,112.33
+GASUS866,Biodegradable Plant Pots,"coconut_fiber, bamboo, jute",9.1,8.8,9.3,9.5,8.8,39.3,1.2240767038345600,35.176622588841100,Gardening,Sustainify,133.02
+GANAT442,Biodegradable Plant Pots,"bamboo, coconut_fiber, wood_sustainably_harvested",9.133333333333330,6.9,7.7,8.3,7.9,36.0,3.9910795149659500,51.66869912413720,Gardening,NatureCraft,111.04
+GAPUR930,Biodegradable Plant Pots,"wood_sustainably_harvested, coconut_fiber",9.1,8.1,9.1,8.5,9.6,38.6,2.8863993374370000,87.81758992434030,Gardening,PureEarth,139.97
+GAECO384,Biodegradable Plant Pots,"coconut_fiber, jute, bamboo",9.1,6.5,9.4,8.5,7.8,36.8,3.739958039618400,16.514074389832700,Gardening,EcoLogic,125.31
+GATER498,Biodegradable Plant Pots,"coconut_fiber, wood_sustainably_harvested",9.1,9.4,7.9,7.9,8.0,37.4,3.202051132520160,97.50368681885320,Gardening,TerraPro,113.77
+GABIO284,Biodegradable Plant Pots,"wood_sustainably_harvested, coconut_fiber",9.1,6.7,8.9,8.7,6.8,36.1,2.0052417502549,11.041504957888200,Gardening,BioPure,101.78
+GAGRE129,Biodegradable Plant Pots,"coconut_fiber, bamboo",9.2,8.8,9.7,7.9,7.7,38.0,4.857534667182380,41.54047869313550,Gardening,GreenWave,126.85
+GAEAR610,Solar Garden Lights,"jute, bamboo, wood_sustainably_harvested",9.033333333333330,6.9,9.6,9.1,7.6,37.3,3.700862146322520,87.83328136619450,Gardening,EarthWise,135.69
+GAGRE228,Solar Garden Lights,"wood_sustainably_harvested, bamboo, coconut_fiber",9.133333333333330,8.1,8.1,9.3,9.4,38.4,3.9231852478300500,68.85829923907910,Gardening,GreenLife,123.9
+GAECO586,Solar Garden Lights,"jute, wood_sustainably_harvested, coconut_fiber",9.033333333333330,8.0,8.9,7.6,6.9,36.3,4.393444208245530,16.049443279443900,Gardening,EcoVibe,123.85
+GASUS406,Solar Garden Lights,"jute, wood_sustainably_harvested",8.95,8.8,8.9,9.1,6.7,37.5,3.201271503283450,56.642247884248600,Gardening,Sustainify,124.86
+GANAT548,Solar Garden Lights,"jute, bamboo",9.05,9.1,10.3,9.1,8.2,39.5,1.118339500144730,65.41793689451670,Gardening,NatureCraft,110.25
+GAPUR583,Solar Garden Lights,"wood_sustainably_harvested, bamboo, coconut_fiber",9.133333333333330,9.4,9.5,9.2,6.5,38.2,1.820640228991420,59.23781330011410,Gardening,PureEarth,146.4
+GAECO551,Solar Garden Lights,"wood_sustainably_harvested, coconut_fiber, bamboo",9.133333333333330,9.3,7.9,9.4,7.7,38.1,3.8247519246256300,32.767225475211800,Gardening,EcoLogic,141.22
+GATER303,Solar Garden Lights,"wood_sustainably_harvested, coconut_fiber, jute",9.033333333333330,8.5,7.7,7.8,7.6,36.4,2.866430868317200,17.279300986858100,Gardening,TerraPro,130.17
+GABIO511,Solar Garden Lights,"coconut_fiber, bamboo, jute",9.1,7.5,7.5,8.3,8.1,36.3,3.8617751002948300,92.50631124726520,Gardening,BioPure,101.07
+GAGRE898,Solar Garden Lights,"coconut_fiber, jute, bamboo",9.1,7.4,8.9,9.3,9.2,38.3,4.050760044171210,37.09581860701940,Gardening,GreenWave,131.95
+GAEAR200,Natural Mulch,"wood_sustainably_harvested, coconut_fiber, bamboo",9.133333333333330,9.2,8.3,8.4,9.3,38.6,4.172554972379380,85.9683938489993,Gardening,EarthWise,139.04
+GAGRE788,Natural Mulch,"coconut_fiber, jute, wood_sustainably_harvested",9.033333333333330,6.7,8.2,9.4,8.4,37.0,3.2881602652503900,26.420383025475700,Gardening,GreenLife,121.96
+GAECO943,Natural Mulch,"coconut_fiber, jute",9.05,8.4,9.3,9.5,7.3,38.1,3.068618992078320,38.62829518450690,Gardening,EcoVibe,115.81
+GASUS889,Natural Mulch,"coconut_fiber, bamboo",9.2,8.5,8.2,8.6,6.4,36.5,2.00713267372388,16.50432933025230,Gardening,Sustainify,118.19
+GANAT964,Natural Mulch,"wood_sustainably_harvested, bamboo, coconut_fiber",9.133333333333330,8.4,10.2,8.0,6.4,37.3,3.8526752153067800,38.71122821632070,Gardening,NatureCraft,111.48
+GAPUR259,Natural Mulch,"wood_sustainably_harvested, jute, bamboo",9.033333333333330,9.3,8.8,8.3,6.9,37.4,2.4106294909068200,97.62352517728050,Gardening,PureEarth,144.32
+GAECO135,Natural Mulch,"bamboo, wood_sustainably_harvested, coconut_fiber",9.133333333333330,9.1,8.1,8.0,7.6,37.2,1.7890874451249000,59.753166963723500,Gardening,EcoLogic,136.75
+GATER333,Natural Mulch,"wood_sustainably_harvested, coconut_fiber",9.1,8.9,8.3,8.2,8.3,37.7,4.075688295534440,8.396652928933540,Gardening,TerraPro,126.54
+GABIO824,Natural Mulch,"wood_sustainably_harvested, jute, bamboo",9.033333333333330,8.1,8.5,8.3,7.0,36.6,2.4255307609726300,5.164870728313670,Gardening,BioPure,107.28
+GAGRE633,Natural Mulch,"coconut_fiber, bamboo, wood_sustainably_harvested",9.133333333333330,7.3,8.7,8.0,7.7,36.5,3.912555193848400,29.947231909184400,Gardening,GreenWave,117.44
+BAEAR348,Rain Barrel,"natural_rubber, recycled_plastic",8.5,8.9,9.5,7.6,6.5,36.6,1.844556345762440,87.79419586615460,Backyard & Environment,EarthWise,248.67
+BAGRE435,Rain Barrel,"bamboo, coconut_fiber",9.2,7.6,8.2,8.7,7.5,36.7,2.020551622960020,88.32197853895110,Backyard & Environment,GreenLife,223.77
+BAECO846,Rain Barrel,"recycled_plastic, bamboo, natural_rubber",8.733333333333330,8.6,10.1,9.2,9.6,39.7,1.0040776093768100,40.09119461756580,Backyard & Environment,EcoVibe,235.08
+BASUS602,Rain Barrel,"bamboo, coconut_fiber",9.2,6.6,7.6,8.7,8.3,36.2,2.1381360725521700,14.405023939218100,Backyard & Environment,Sustainify,254.23
+BANAT767,Rain Barrel,"coconut_fiber, natural_rubber",8.95,9.0,7.7,8.4,8.8,37.7,3.0299353725621100,32.892182324676300,Backyard & Environment,NatureCraft,234.95
+BAPUR583,Rain Barrel,"coconut_fiber, bamboo, natural_rubber",9.033333333333330,6.7,10.4,8.9,6.6,37.0,3.6326172719350000,80.97742298004940,Backyard & Environment,PureEarth,257.82
+BAECO373,Rain Barrel,"natural_rubber, coconut_fiber, bamboo",9.033333333333330,6.7,9.6,9.2,7.5,37.2,3.6810760258577900,91.41792995886990,Backyard & Environment,EcoLogic,261.3
+BATER664,Rain Barrel,"bamboo, coconut_fiber",9.2,8.7,8.5,9.0,8.5,38.3,2.0870401617134600,37.5329012443769,Backyard & Environment,TerraPro,259.95
+BABIO685,Rain Barrel,"coconut_fiber, bamboo, recycled_plastic",8.9,7.6,8.9,8.0,9.4,37.7,2.8674560445818600,21.711084359285300,Backyard & Environment,BioPure,209.29
+BAGRE364,Rain Barrel,"recycled_plastic, bamboo, natural_rubber",8.733333333333330,8.5,8.5,8.7,7.1,36.9,4.343110813407040,68.27174318114970,Backyard & Environment,GreenWave,262.03
