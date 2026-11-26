@@ -272,15 +272,6 @@ curl -X POST http://localhost:4000/api/interaction \
 curl http://localhost:4000/api/recommendations/demo-user
 ```
 
-## Prototype status and next steps
-
-- Connect the Flask recommendations and live analytics endpoints to the corresponding frontend pages.
-- Replace mock user embeddings with consistent preference-derived features; resolve the 10-versus-7 dimensional mismatch before using similarity helpers.
-- Normalize environmental measurements and validate scoring direction, units and data provenance.
-- Train/cache the NMF model outside the request path; evaluate ranking quality with held-out interactions and cold-start baselines.
-- Add server-side authentication/authorization, request validation, restricted CORS, unique user identifiers, tests and secure secret management.
-- Review data redistribution rights and any user-related records before publishing; no repository-wide license is supplied.
-
 ## Project context
 
 Developed as a Technovate 2.0 hackathon prototype by Team PyCharmers. The project demonstrates full-stack engineering, data-driven product exploration, recommendation-system experimentation and applied generative AI for sustainability. No benchmark accuracy, verified carbon savings, production deployment or active-user metrics are claimed.
