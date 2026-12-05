@@ -1,0 +1,122 @@
+{
+  "repository": "openfoodfacts/price-tag-extraction",
+  "split": "train",
+  "selection": "first 12 EUR-tag rows among rows 0 through 29",
+  "cases": [
+    {
+      "row": 2,
+      "image_id": "78683",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/2/image/image.jpg",
+      "sha256": "0bf46c3590a3b30fbb30618bee6e5ddb8bc0895fe1f68b1dca774dd6da0ae51e",
+      "expected_eur_cents": [
+        499,
+        756
+      ]
+    },
+    {
+      "row": 4,
+      "image_id": "76657",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/4/image/image.jpg",
+      "sha256": "8cfe444652f48efcc047b844ddc5fe59b309e44212b21a9e1ec3c0f08c5e601a",
+      "expected_eur_cents": [
+        78,
+        399
+      ]
+    },
+    {
+      "row": 5,
+      "image_id": "83347",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/5/image/image.jpg",
+      "sha256": "48a9e18edca16f96eaac7b95dda2c365c4a46ab9ba83be9a36fd4feceecca195",
+      "expected_eur_cents": [
+        199
+      ]
+    },
+    {
+      "row": 6,
+      "image_id": "88623",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/6/image/image.jpg",
+      "sha256": "1882c2d59c18d7b8aff77aff81c2b9488a866be2ac1365d1af45d855086ae239",
+      "expected_eur_cents": [
+        399
+      ]
+    },
+    {
+      "row": 7,
+      "image_id": "8583",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/7/image/image.jpg",
+      "sha256": "d179a7dac37c07acef3af09f6689c08a1a2d9598a9b6b2657ef8533b1d9750d0",
+      "expected_eur_cents": [
+        154
+      ]
+    },
+    {
+      "row": 8,
+      "image_id": "114011",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/8/image/image.jpg",
+      "sha256": "f695e1dcdf540a89580cd0608b8c222aebed4ba345ae6b9425b45347c96b6e51",
+      "expected_eur_cents": [
+        315,
+        1260
+      ]
+    },
+    {
+      "row": 9,
+      "image_id": "9864",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/9/image/image.jpg",
+      "sha256": "2a91118e9acea46825dbd0cbc3085bf44420cf20f54609dfa00e94ab32858b42",
+      "expected_eur_cents": [
+        399
+      ]
+    },
+    {
+      "row": 10,
+      "image_id": "67068",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/10/image/image.jpg",
+      "sha256": "83e49e2bfd57429af48c36360fa64a458297b132a183e6e6804b936235c74983",
+      "expected_eur_cents": [
+        149,
+        298
+      ]
+    },
+    {
+      "row": 11,
+      "image_id": "51004",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/11/image/image.jpg",
+      "sha256": "4a151300c03343542c222b94955fc360b0196f94d7747f5f14afba4baa33250d",
+      "expected_eur_cents": [
+        299
+      ]
+    },
+    {
+      "row": 13,
+      "image_id": "122436",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/13/image/image.jpg",
+      "sha256": "35d87c1b3e8ba78cbf1682661f61154623285d7039e7d09be7e8f772e7e8aa84",
+      "expected_eur_cents": [
+        275,
+        5500
+      ]
+    },
+    {
+      "row": 15,
+      "image_id": "51254",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/15/image/image.jpg",
+      "sha256": "c70d36f5296c44cb55888bc66b41698b40b250870cb23b327cfb489797985df7",
+      "expected_eur_cents": [
+        435,
+        2175
+      ]
+    },
+    {
+      "row": 16,
+      "image_id": "128762",
+      "source": "https://datasets-server.huggingface.co/cached-assets/openfoodfacts/price-tag-extraction/--/c03c7ac4a36dc2d5d0083a51f7074b0f583ebe45/--/default/train/16/image/image.jpg",
+      "sha256": "fe418997235adaaa006be1f5cf483a87368741578a9d962eee0d6169819fa2d4",
+      "expected_eur_cents": [
+        99,
+        1414
+      ]
+    }
+  ]
+}
