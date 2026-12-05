@@ -437,6 +437,9 @@ export default function Storefront() {
                 Plan my week <ArrowUpRight size={17} />
               </a>
             </div>
+            <a className="hero-preferences" href="/profile">
+              Set your shopping preferences <ArrowRight size={15} />
+            </a>
           </div>
           <div className="hero-image">
             <img
