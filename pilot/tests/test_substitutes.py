@@ -6,7 +6,8 @@ from green_guide.substitutes import run
 class SubstituteTests(unittest.TestCase):
     def test_normal_entry_points(self):
         client = create_app().test_client()
-        self.assertEqual(client.get("/").status_code, 200)
+        with client.get("/") as response:
+            self.assertEqual(response.status_code, 200)
         self.assertEqual(client.get("/api/catalog?q=3229820792132").json["products"][0]["code"], "3229820792132")
         result = client.post("/api/substitutes", json={"code": "3229820792132"})
         self.assertEqual(result.status_code, 200)
