@@ -36,10 +36,13 @@ function select(feature) {
   }
   byId("description").textContent = feature.description;
   let request = feature.example;
-  if (feature.id === "optimize") {
+  if (feature.id === "optimize" || feature.id === "receipt") {
     try {
       const saved = JSON.parse(localStorage.getItem("green-guide-basket") || "null");
-      if (saved?.lines?.length) request = saved;
+      if (saved?.lines?.length && feature.id === "optimize") request = saved;
+      if (saved?.lines?.length && feature.id === "receipt") {
+        request = {...request, location: saved.location, planned: saved.lines.map(line => ({code: line.code, quantity: line.planned_packs || 1}))};
+      }
     } catch {}
   }
   byId("payload").value = JSON.stringify(request, null, 2);
@@ -82,6 +85,7 @@ form.addEventListener("submit", async event => {
     if (image) {
       options.body = new FormData();
       options.body.append("image", image);
+      if (selection.upload_with_payload) options.body.append("payload", byId("payload").value);
     } else {
       options.headers = {"Content-Type": "application/json"};
       options.body = JSON.stringify(selection.id === "genie"
@@ -100,6 +104,23 @@ form.addEventListener("submit", async event => {
     } else {
       if (data.product) addProduct(byId("summary"), data.product, true);
       for (const product of data.products || []) addProduct(byId("summary"), product, false);
+      if (selection.id === "receipt") {
+        for (const row of data.rows || []) {
+          const line = document.createElement("article");
+          line.textContent = `${row.label} · ${price(row.line_cents)} · ${row.suggested?.name || "No match"}`;
+          if (row.suggested) {
+            const review = document.createElement("button");
+            review.type = "button";
+            review.textContent = "Confirm this match";
+            review.addEventListener("click", () => {
+              review.textContent = "Match confirmed on this screen";
+              review.disabled = true;
+            });
+            line.append(document.createElement("br"), review);
+          }
+          byId("summary").append(line);
+        }
+      }
       for (const candidate of data.candidates || []) {
         if (candidate.product || candidate.code) addProduct(byId("summary"), candidate.product || candidate, true);
       }
@@ -114,7 +135,7 @@ form.addEventListener("submit", async event => {
         save.textContent = "Save proposal on this device";
         save.addEventListener("click", () => {
           const request = {
-            lines: data.lines.map(line => ({code: line.product.code, millilitres: line.millilitres})),
+            lines: data.lines.map(line => ({code: line.product.code, millilitres: line.millilitres, planned_packs: line.packs})),
             goal: "lowest_cost", location: data.location, max_cents: data.cost_cents,
           };
           try {
