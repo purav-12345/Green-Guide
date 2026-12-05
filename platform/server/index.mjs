@@ -1,3 +1,4 @@
+import { readProfile, updateProfile } from "./profile.mjs";
 import { accountKey, bridgeWeekly } from "./accounts.mjs";
 import { impactBands, seedImpact } from "./impact.mjs";
 import express from "express";
@@ -81,6 +82,7 @@ if (hostedDemo)
       .createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }),
     ...[
       ["baskets", "updatedAt"],
+      ["shopperProfiles", "updatedAt"],
       ["jobs", "createdAt"],
       ["decisions", "at"],
       ["mutations", "at"],
@@ -175,6 +177,14 @@ app.get("/api/v1/compare/:code", async (req, res) => {
   else shopper.inc({ kind: "comparison_empty" });
   res.set("Server-Timing", `comparison;dur=${Date.now() - started}`);
   res.json(result);
+});
+app.get("/api/v1/profile", async (req, res) => {
+  const owner = await identity(db, req, res);
+  res.json({ ...await readProfile(db, owner), signedIn: owner.startsWith("clerk:") });
+});
+app.post("/api/v1/profile", express.json({ limit: "4kb" }), async (req, res) => {
+  const owner = await identity(db, req, res);
+  res.json({ ...await updateProfile(db, owner, req.body), signedIn: owner.startsWith("clerk:") });
 });
 app.get("/api/v1/basket", async (req, res) =>
   res.json(await basketView(db, await identity(db, req, res))),
