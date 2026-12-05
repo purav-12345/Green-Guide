@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Green Guide is a grocery comparison and budget-planning portfolio project with a deployed storefront architecture and reproducible evaluations.">
+  <meta name="theme-color" content="#f8f7ee">
+  <title>Green Guide · Engineering case study</title>
+  <link href="./style.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Page navigation">
+      <a class="logo" href="./">Green Guide<span>.</span></a>
+      <div><a href="#walkthrough">Walkthrough</a><a href="#architecture">Architecture</a><a href="#results">Results</a></div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Engineering case study</p>
+        <h1 id="hero-title">A better basket <em>starts here.</em></h1>
+        <p>Green Guide turns dated grocery prices and product evidence into comparable options and a shopping list that fits a budget.</p>
+        <div class="actions"><a class="button primary" href="#walkthrough">Watch the walkthrough</a><a class="button" href="https://github.com/purav-12345/Green-Guide/tree/green-guide/storefront-platform">View source ↗</a></div>
+      </div>
+      <img class="hero-photo" src="./market.webp" width="1480" height="1016" alt="Market bag filled with bread, leafy greens, radishes and a glass bottle">
+    </section>
+    <section id="walkthrough" class="section two-column">
+      <div>
+        <h2>From shelf to shopping list</h2>
+        <p>The recording follows a shopper comparing oat drinks by pack and per-litre price, adding a pack to the basket, applying a worker-generated plan, and preparing the retailer list.</p>
+        <p>The pilot uses historical French price observations. The retailer handoff takes the shopper to the offer source. It does not place an order.</p>
+      </div>
+      <video controls preload="metadata" playsinline poster="./storefront.webp" aria-label="Green Guide recorded walkthrough">
+        <source src="./walkthrough.mp4" type="video/mp4">
+        <track kind="captions" srclang="en" label="English" src="./walkthrough.vtt" default>
+        <a href="./walkthrough.mp4">Download the walkthrough</a>
+      </video>
+    </section>
+    <section id="architecture" class="section">
+      <h2>How the system fits together</h2>
+      <div class="system-flow" aria-label="Shopper requests enter Next.js, then Express and MongoDB">
+        <span>Shopper</span><b aria-hidden="true">→</b><span>Next.js</span><b aria-hidden="true">→</b><span>Express API</span><b aria-hidden="true">→</b><span>MongoDB</span>
+      </div>
+      <div class="details">
+        <article><h3>Offer and basket consistency</h3><p>Express rechecks the offer and basket revision before applying a swap. A single transaction writes the basket, mutation receipt, and outbox event.</p></article>
+        <article><h3>Durable worker jobs</h3><p>Python leases jobs from MongoDB for barcode and document processing, budget planning, and offline evaluations. The queue can recover an expired lease.</p></article>
+        <article><h3>Versioned releases</h3><p>Candidate indexes and evidence records are tied to source versions. A release can be evaluated, staged, promoted, or rolled back.</p></article>
+      </div>
+    </section>
+    <section id="results" class="section">
+      <h2>What the evaluations showed</h2>
+      <div class="details metrics">
+        <article><strong>44 / 60</strong><h3>Feasible budget plans</h3><p>CP-SAT compared with 41 / 60 for greedy, across simulated baskets priced from historical observations.</p></article>
+        <article><strong>6 / 6</strong><h3>Acceptable top-three swaps</h3><p>Both the candidate ranker and category baseline found at least one acceptable option on six authored cases.</p></article>
+        <article><strong>0.19</strong><h3>Price-tag field F1</h3><p>The extraction benchmark informed the review-only workflow for unverified fields.</p></article>
+      </div>
+      <p class="note">These are offline fixture and replay results. <a href="https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/README.md#interpreting-the-measurements">Review datasets and evaluation methods ↗</a></p>
+    </section>
+    <section id="running" class="section get-started">
+      <div><h2>Run the complete stack</h2><p>Start the Docker Compose demo with its bundled public data, then open port 3000 on your machine.</p></div>
+      <div><pre><code>docker compose -f platform/compose.yaml up --build</code></pre><a href="https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/deploy/README.md">Deployment guide ↗</a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Green Guide</span><a href="https://github.com/purav-12345/Green-Guide">GitHub repository ↗</a></footer>
+</body>
+</html>
