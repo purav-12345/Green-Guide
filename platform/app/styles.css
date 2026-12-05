@@ -1139,3 +1139,8 @@ input:focus-visible {
 .impact-controls small { color:#465f4f; }
 .impact-chip { display:inline-block; font-size:.78rem; font-weight:700; color:#285449; background:#e8f2ea; padding:3px 9px; border-radius:15px; margin:.25rem 0; }
 .catalog-more { margin-top:16px; }
+
+.footprint-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:12px 0; }
+.footprint-grid > div { padding:10px; background:#fff; border-radius:8px; }
+.footprint-grid dt,.footprint-grid small { font-size:.78rem; color:#465f4f; }
+.footprint-grid dd { margin:4px 0; font-weight:750; }

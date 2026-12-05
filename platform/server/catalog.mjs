@@ -1,3 +1,4 @@
+import { footprintFor } from "./impact.mjs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { root, hash, fail, policy } from "./settings.mjs";
@@ -194,6 +195,7 @@ export function view(row, offer) {
     ml: row.ml,
     labels: row.labels,
     impact: row.impact || null,
+    footprint: footprintFor(row),
     image: row.image,
     source: row.source,
     offer: offer || null,
@@ -336,6 +338,7 @@ export async function alternatives(
       code,
       policy,
       impactVersion: variant.impact?.version,
+      footprintSchema: 1,
       place,
       labels: [...labels].sort(),
       maxCents,
