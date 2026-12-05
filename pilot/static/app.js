@@ -1,6 +1,7 @@
 const byId = id => document.getElementById(id);
 const form = byId("feature-form");
 let active;
+let featuresById = {};
 const price = cents => new Intl.NumberFormat("en", {style:"currency", currency:"EUR"}).format(cents / 100);
 
 function addProduct(target, product, allowUse) {
@@ -19,8 +20,8 @@ function addProduct(target, product, allowUse) {
     button.type = "button";
     button.textContent = "Use barcode";
     button.addEventListener("click", () => {
-      const value = JSON.parse(byId("payload").value);
-      byId("payload").value = JSON.stringify({...value, code: product.code}, null, 2);
+      select(featuresById.substitutes);
+      byId("payload").value = JSON.stringify({...featuresById.substitutes.example, code: product.code}, null, 2);
       byId("payload").focus();
     });
     row.append(button);
@@ -86,6 +87,10 @@ form.addEventListener("submit", async event => {
       for (const product of data.substitutes) addProduct(byId("summary"), product, false);
       byId("status").textContent = data.eligible_count + " eligible alternatives in the historical snapshot.";
     } else {
+      if (data.product) addProduct(byId("summary"), data.product, true);
+      for (const candidate of data.candidates || []) {
+        if (candidate.product || candidate.code) addProduct(byId("summary"), candidate.product || candidate, true);
+      }
       byId("status").textContent = data.summary || "Result ready.";
     }
   } catch (error) {
@@ -97,6 +102,7 @@ form.addEventListener("submit", async event => {
 
 fetch("/api/features").then(response => response.json()).then(({features, dataset}) => {
   byId("snapshot").textContent = `France · Historical price observations · ${dataset.window.join(" to ")}`;
+  featuresById = Object.fromEntries(features.map(feature => [feature.id, feature]));
   for (const feature of features) {
     const button = document.createElement("button");
     button.type = "button";

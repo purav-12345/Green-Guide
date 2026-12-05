@@ -30,3 +30,9 @@ Install Tesseract with English language data to use image uploads. Text extracti
 - [ADEME dataset](https://www.data.gouv.fr/datasets/agribalyse-synthese), [frozen factor subset](data/agribalyse_subset.json)
 - [Public price-tag dataset](https://huggingface.co/datasets/openfoodfacts/price-tag-extraction), [benchmark records](data/price_tag_benchmark.json), [measured results](reports/evidence.json)
 - Reproduce from `pilot/` using `PYTHONPATH=. python tools/bench_evidence.py`. The tool caches public benchmark images locally and stores only case IDs, labels and checksums in the repository.
+
+## Photo identification
+
+Upload a pack image or type an EAN/UPC. ZXing resolves valid known barcodes first. Otherwise the app builds a shortlist from OCR agreement and compact color/edge descriptors. Confirm a shortlist result against the actual pack. The reference gallery and case manifest use distinct public Open Food Facts uploads. The images are fetched only for the benchmark, with links and checksums in [photo_gallery.json](data/photo_gallery.json).
+
+Run `PYTHONPATH=. python tools/bench_photo.py`. See [measured results](reports/photo.json). The sample is small and drawn from the bundled catalog. It measures shortlist retrieval on public uploads and uses generated images for the exact known and unknown barcode tests.
