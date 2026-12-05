@@ -1155,3 +1155,17 @@ input:focus-visible {
 .life-track { height:6px; background:#dde8df; border-radius:8px; }
 .life-track span { display:block; background:#2c6954; height:100%; border-radius:8px; transition:width .25s; }
 @media (prefers-reduced-motion: reduce) { .life-track span { transition:none; } }
+
+.personal-page { padding-block: clamp(28px,6vw,72px); max-width:1000px; min-height:70vh; }
+.personal-page h1 { font-family:"Fraunces Variable",Georgia,serif; font-size:clamp(2rem,6vw,3.8rem); line-height:1.06; margin:0 0 12px; }
+.personal-page > p { max-width:70ch; }
+.personal-page a > svg { vertical-align:middle; }
+.personal-page fieldset { margin:28px 0; padding:16px; border:1px solid #cddad0; border-radius:12px; }
+.personal-page legend { font-weight:800; padding:0 6px; }
+.goal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; }
+.goal-card { display:grid; padding:12px; gap:6px; background:white; border:1px solid #cddad0; border-radius:10px; cursor:pointer; }
+.goal-card:has(input:checked) { background:#e7f3e9; border-color:#42715c; }
+.goal-card input { justify-self:end; }
+.goal-card small { color:#435c4d; }
+.preference-options { display:flex; flex-wrap:wrap; gap:12px; }
+.preference-options label,.personal-page fieldset > label { display:flex; align-items:center; gap:7px; }
