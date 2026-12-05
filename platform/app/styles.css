@@ -184,6 +184,18 @@ input:focus-visible {
   gap: 11px;
   margin-top: 33px;
 }
+.hero-preferences {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 15px;
+  min-height: 32px;
+  color: var(--pine);
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .primary-button,
 .secondary-button {
   border: 1px solid transparent;
