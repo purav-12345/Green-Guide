@@ -1,0 +1,110 @@
+const byId = id => document.getElementById(id);
+const form = byId("feature-form");
+let active;
+const price = cents => new Intl.NumberFormat("en", {style:"currency", currency:"EUR"}).format(cents / 100);
+
+function addProduct(target, product, allowUse) {
+  const row = document.createElement("article");
+  const name = document.createElement("strong");
+  name.textContent = product.name;
+  const details = document.createElement("p");
+  details.textContent = [
+    product.quantity, product.code,
+    product.offer ? price(product.offer.cents) + " observed " + product.offer.date : "No price at this location",
+    product.cents_per_litre ? price(product.cents_per_litre) + " per litre" : "",
+  ].filter(Boolean).join(" · ");
+  row.append(name, details);
+  if (allowUse) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = "Use barcode";
+    button.addEventListener("click", () => {
+      const value = JSON.parse(byId("payload").value);
+      byId("payload").value = JSON.stringify({...value, code: product.code}, null, 2);
+      byId("payload").focus();
+    });
+    row.append(button);
+  }
+  target.append(row);
+}
+
+function select(feature) {
+  active = feature;
+  for (const button of byId("tools").children) {
+    button.setAttribute("aria-pressed", String(button.dataset.feature === feature.id));
+  }
+  byId("description").textContent = feature.description;
+  byId("payload").value = JSON.stringify(feature.example, null, 2);
+  byId("upload").hidden = !feature.upload;
+  byId("image").value = "";
+  byId("summary").replaceChildren();
+  byId("result-box").hidden = true;
+  byId("status").textContent = "";
+  form.hidden = false;
+}
+
+async function loadCatalog(query = "") {
+  const response = await fetch("/api/catalog?q=" + encodeURIComponent(query));
+  if (!response.ok) throw new Error("Catalog could not be loaded.");
+  const {products} = await response.json();
+  byId("catalog").replaceChildren();
+  for (const product of products.slice(0, 20)) addProduct(byId("catalog"), product, Boolean(active));
+  if (!products.length) byId("catalog").textContent = "No matching products.";
+}
+
+byId("catalog-form").addEventListener("submit", event => {
+  event.preventDefault();
+  loadCatalog(byId("query").value).catch(error => { byId("catalog").textContent = error.message; });
+});
+
+form.addEventListener("submit", async event => {
+  event.preventDefault();
+  const selection = active;
+  const image = selection.upload && byId("image").files[0];
+  const options = {method: "POST"};
+  const button = form.querySelector("button[type=submit]");
+  button.disabled = true;
+  byId("status").textContent = "Working…";
+  byId("summary").replaceChildren();
+  byId("result-box").hidden = true;
+  try {
+    if (image) {
+      options.body = new FormData();
+      options.body.append("image", image);
+    } else {
+      options.headers = {"Content-Type": "application/json"};
+      options.body = JSON.stringify(JSON.parse(byId("payload").value));
+    }
+    const response = await fetch("/api/" + selection.id, options);
+    const data = await response.json();
+    if (selection !== active) return;
+    if (!response.ok) throw new Error(data.error || "Request failed.");
+    byId("result").textContent = JSON.stringify(data, null, 2);
+    byId("result-box").hidden = false;
+    byId("result-box").open = !data.substitutes?.length;
+    if (data.substitutes) {
+      for (const product of data.substitutes) addProduct(byId("summary"), product, false);
+      byId("status").textContent = data.eligible_count + " eligible alternatives in the historical snapshot.";
+    } else {
+      byId("status").textContent = data.summary || "Result ready.";
+    }
+  } catch (error) {
+    byId("status").textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+});
+
+fetch("/api/features").then(response => response.json()).then(({features, dataset}) => {
+  byId("snapshot").textContent = `France · Historical price observations · ${dataset.window.join(" to ")}`;
+  for (const feature of features) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.feature = feature.id;
+    button.textContent = feature.title;
+    button.addEventListener("click", () => select(feature));
+    byId("tools").append(button);
+  }
+  select(features[0]);
+  return loadCatalog();
+}).catch(error => { byId("status").textContent = error.message; });

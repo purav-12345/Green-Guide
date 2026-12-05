@@ -1,0 +1,13 @@
+{
+  "source": "Manually specified policy cases over checked-in Open Food Facts and Open Prices records",
+  "cases": [
+    {"code":"3229820792132","location":5395,"allowed":["3229820799346","3229820804217"]},
+    {"code":"3229820799346","location":5395,"allowed":["3229820792132","3229820804217"]},
+    {"code":"3229820804217","location":5395,"allowed":["3229820792132","3229820799346"]},
+    {"code":"3564707095723","location":5395,"allowed":["3229820019611","3564707095730","3564707105590"]},
+    {"code":"3564707095730","location":5395,"allowed":["3229820019611","3564707095723","3564707105590"]},
+    {"code":"3229820019611","location":5395,"allowed":["3564707095723","3564707095730","3564707105590"]},
+    {"code":"3229820792132","location":5395,"max_cents":0,"allowed":[]},
+    {"code":"3564707095723","location":5395,"required_labels":["en:unavailable-demo-label"],"allowed":[]}
+  ]
+}

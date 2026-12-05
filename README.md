@@ -1,5 +1,7 @@
 # Green Guide 🌱
 
+**Public-data pilot** · [Run the historical grocery comparison demo](pilot/README.md).
+
 **AI-assisted sustainable shopping and environmental impact exploration**
 
 *Technovate 2.0 · Team PyCharmers · Hackathon prototype (2024)*
