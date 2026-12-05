@@ -1,5 +1,6 @@
 """Green Guide's standalone public-data pilot."""
 from importlib import import_module
+import json
 import pkgutil
 from pathlib import Path
 
@@ -68,7 +69,13 @@ def create_app():
         if request.mimetype == "multipart/form-data":
             if not hasattr(feature, "run_upload") or "image" not in request.files:
                 return {"error": "This feature requires a supported image upload."}, 400
-            return jsonify(feature.run_upload(request.files["image"].read()))
+            data = request.files["image"].read()
+            if feature.FEATURE.get("upload_with_payload"):
+                payload = json.loads(request.form.get("payload", "{}"))
+                if not isinstance(payload, dict):
+                    raise ValueError("Supply a JSON object for the receipt options.")
+                return jsonify(feature.run_upload(data, payload))
+            return jsonify(feature.run_upload(data))
         payload = request.get_json(silent=True)
         if not isinstance(payload, dict):
             return {"error": "Supply a JSON object."}, 400

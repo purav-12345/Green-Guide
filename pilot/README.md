@@ -48,3 +48,9 @@ Run `PYTHONPATH=. python tools/bench_optimizer.py`. It benchmarks simulated groc
 The public-data assistant accepts focused English and French questions about beverage search, historical prices and category evidence. It shows its parsed filters, asks focused clarification questions and cites structured records for each result. The parser and explanations are deterministic and require no hosted model credentials.
 
 Run `PYTHONPATH=. python tools/bench_genie.py`. See [authored query cases](data/genie_cases.json) and [measured report](reports/genie.json). Citation checks in this report measure source-host validity.
+
+## Receipt matching
+
+The receipt tool accepts EUR receipt lines or an image processed with local OCR. It ranks candidate products from the planned basket using printed product codes, label similarity and observed prices, then enforces planned quantities with global assignment. Users can inspect and confirm matches on the screen. Uploaded content is processed in memory. The application does not store receipt images or issue purchase confirmations to external systems.
+
+Run `PYTHONPATH=. python tools/bench_receipt.py`. The public CORD checksum manifest covers receipt-total OCR. Seeded abbreviated receipt lines exercise barcode suggestions against the frozen grocery catalog. This is an independent synthetic assignment check and not a test of live purchase conversion. See [benchmark cases](data/receipt_benchmark.json) and [measured results](reports/receipt.json).

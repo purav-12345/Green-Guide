@@ -1,0 +1,437 @@
+{
+  "cord": {
+    "source": "https://huggingface.co/datasets/naver-clova-ix/cord-v2/tree/7f0115a4b758a71d6473b8d085751692da2fef98",
+    "split": "test",
+    "license": "CC BY 4.0",
+    "cases": [
+      {
+        "row": 0,
+        "expected_idr": 60000,
+        "image_sha256": "4e13b815b540420a4d68229494bd6259768c226a595114609970edae9a620aa9",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/0/image/image.jpg"
+      },
+      {
+        "row": 1,
+        "expected_idr": 91000,
+        "image_sha256": "636284664cfc357e05f7b10d67ddb380f828a1be0a20809514f9e7fc0c611a9f",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/1/image/image.jpg"
+      },
+      {
+        "row": 2,
+        "expected_idr": 28000,
+        "image_sha256": "bcf0c175181bfc6b2352ab8f452704b8f18e27fa51f2278bc5c41f6765179edb",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/2/image/image.jpg"
+      },
+      {
+        "row": 3,
+        "expected_idr": 11000,
+        "image_sha256": "175fdc716afc51e67bcb79954c3dad4b54633299ec124780e5af04a8e8305333",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/3/image/image.jpg"
+      },
+      {
+        "row": 4,
+        "expected_idr": 174600,
+        "image_sha256": "b4261949b52af19e53c27526fc8c4230b10eed207101bf51741c428b4c055c01",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/4/image/image.jpg"
+      },
+      {
+        "row": 5,
+        "expected_idr": 31000,
+        "image_sha256": "02032d7f74a5b74b2a85bd868b433fa57fe77bb997186a0cf33d182cce42fb84",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/5/image/image.jpg"
+      },
+      {
+        "row": 6,
+        "expected_idr": 46000,
+        "image_sha256": "330d2b8d6c44c26f0812f4633cf9429ba17d9f0ea77983d4f954cfeff1b9ea90",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/6/image/image.jpg"
+      },
+      {
+        "row": 7,
+        "expected_idr": 111000,
+        "image_sha256": "b3012b04292bc06fd7bd3f8dcc925dafd1958be18400eee06b7f60fb27bf9ea5",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/7/image/image.jpg"
+      },
+      {
+        "row": 8,
+        "expected_idr": 50000,
+        "image_sha256": "910372079a2bbafc0857931d252608876e3ba6e3ab1b99947f159192f42c9676",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/8/image/image.jpg"
+      },
+      {
+        "row": 10,
+        "expected_idr": 17000,
+        "image_sha256": "b815404532dc13595b3722cff86a4c3e76155187f5b289040ca4f9a59d44a546",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/10/image/image.jpg"
+      },
+      {
+        "row": 11,
+        "expected_idr": 230000,
+        "image_sha256": "e7865926c68a5282fb28040144000ca796a600887eae5e0c30b1827334408bb1",
+        "source": "https://datasets-server.huggingface.co/cached-assets/naver-clova-ix/cord-v2/--/7f0115a4b758a71d6473b8d085751692da2fef98/--/default/test/11/image/image.jpg"
+      }
+    ]
+  },
+  "synthetic": [
+    {
+      "lines": [
+        "Boisson à l\\'avoine Bio 1.75",
+        "Amande protéines 2.95",
+        "Boisson avoine vanille 2.75",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820129112",
+        "3229820796550",
+        "3229820804217",
+        "3229820792132"
+      ],
+      "expected": [
+        "3229820792132",
+        "3229820796550",
+        "3229820804217",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Lait soja vanill 1.47",
+        "Boisso au soja nature bio 0.88",
+        "Boisso riz coco 1.49",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3564707143011",
+        "3564707095730",
+        "3229820129112",
+        "3564707095723"
+      ],
+      "expected": [
+        "3564707095730",
+        "3564707095723",
+        "3564707143011",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Lait Amande calciu 1.50",
+        "Boisso avoine sans sucres ajouté 2.99",
+        "Amande intens 2.84",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3564707143011",
+        "3564707117203",
+        "3229820129112",
+        "3229820799346"
+      ],
+      "expected": [
+        "3564707117203",
+        "3229820799346",
+        "3229820129112",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Lait amande intense bio 2.39",
+        "Lait soja vanille 1.47",
+        "Lait Amande calcium 1.50",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3564707105637",
+        "3564707095730",
+        "3229820019611",
+        "3564707117203"
+      ],
+      "expected": [
+        "3564707105637",
+        "3564707095730",
+        "3564707117203",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Boisso à l\\'avo Bio 1.75",
+        "Lait Amande calciu 1.50",
+        "Boisso avoine sans sucres ajouté 2.99",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820799346",
+        "3229820019611",
+        "3564707117203",
+        "3229820792132"
+      ],
+      "expected": [
+        "3229820792132",
+        "3564707117203",
+        "3229820799346",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Boisso soja au chocol 1.54",
+        "Lait amande intens bio 2.39",
+        "Boisso avoine sans sucres ajouté 2.99",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3564707105637",
+        "3229820799346",
+        "3564707105590",
+        "3564707095723"
+      ],
+      "expected": [
+        "3564707105590",
+        "3564707105637",
+        "3229820799346",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Lait amande intense bio 2.39",
+        "Amande intense 2.84",
+        "Boisson à l\\'avoine Bio 1.75",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820129112",
+        "3229820792132",
+        "3229820799346",
+        "3564707105637"
+      ],
+      "expected": [
+        "3564707105637",
+        "3229820129112",
+        "3229820792132",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Amande intens 2.84",
+        "Boisso avoine vanill 2.75",
+        "Amande protéi 2.95",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820129112",
+        "3229820804217",
+        "3229820796550",
+        "3229820019611"
+      ],
+      "expected": [
+        "3229820129112",
+        "3229820804217",
+        "3229820796550",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Boisso soja au chocol 1.54",
+        "Soja Douceu 1.89",
+        "Boisso avoine vanill 2.75",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3564707105590",
+        "3229820804217",
+        "3229820019611",
+        "3564707117203"
+      ],
+      "expected": [
+        "3564707105590",
+        "3229820019611",
+        "3229820804217",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Boisson au soja nature bio 0.88",
+        "Boisson avoine sans sucres ajoutés 2.99",
+        "Boisson riz coco 1.49",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820799346",
+        "3564707095723",
+        "3564707143011",
+        "3564707105637"
+      ],
+      "expected": [
+        "3564707095723",
+        "3229820799346",
+        "3564707143011",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Lait Amande calciu 1.50",
+        "Amande protéi 2.95",
+        "Soja Douceu 1.89",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820799346",
+        "3229820796550",
+        "3229820019611",
+        "3564707117203"
+      ],
+      "expected": [
+        "3564707117203",
+        "3229820796550",
+        "3229820019611",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Soja Douceu 1.89",
+        "Boisso soja au chocol 1.54",
+        "Lait soja vanill 1.47",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820799346",
+        "3229820019611",
+        "3564707105590",
+        "3564707095730"
+      ],
+      "expected": [
+        "3229820019611",
+        "3564707105590",
+        "3564707095730",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Boisson riz coco 1.49",
+        "Boisson avoine sans sucres ajoutés 2.99",
+        "Soja Douceur 1.89",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820799346",
+        "3229820129112",
+        "3564707143011",
+        "3229820019611"
+      ],
+      "expected": [
+        "3564707143011",
+        "3229820799346",
+        "3229820019611",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Soja Douceu 1.89",
+        "Lait d'aman 2.17",
+        "Boisso avoine vanill 2.75",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820804217",
+        "3229820019611",
+        "3229820787008",
+        "3564707105637"
+      ],
+      "expected": [
+        "3229820019611",
+        "3229820787008",
+        "3229820804217",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Lait soja vanill 1.47",
+        "Boisso avoine vanill 2.75",
+        "Amande intens 2.84",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3564707095730",
+        "3229820804217",
+        "3229820129112",
+        "3564707143011"
+      ],
+      "expected": [
+        "3564707095730",
+        "3229820804217",
+        "3229820129112",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Boisson soja au chocolat 1.54",
+        "Boisson riz coco 1.49",
+        "Amande intense 2.84",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3564707105590",
+        "3564707143011",
+        "3229820792132",
+        "3229820129112"
+      ],
+      "expected": [
+        "3564707105590",
+        "3564707143011",
+        "3229820129112",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Lait soja vanill 1.47",
+        "Boisso au soja nature bio 0.88",
+        "Lait d'aman 2.17",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820787008",
+        "3564707095730",
+        "3564707095723",
+        "3229820799346"
+      ],
+      "expected": [
+        "3564707095730",
+        "3564707095723",
+        "3229820787008",
+        null
+      ]
+    },
+    {
+      "lines": [
+        "Boisso riz coco 1.49",
+        "Amande protéi 2.95",
+        "Boisso avoine vanill 2.75",
+        "UNRELATED FLOWER 1.99"
+      ],
+      "planned": [
+        "3229820796550",
+        "3229820804217",
+        "3229820792132",
+        "3564707143011"
+      ],
+      "expected": [
+        "3564707143011",
+        "3229820796550",
+        "3229820804217",
+        null
+      ]
+    }
+  ]
+}
