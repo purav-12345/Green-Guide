@@ -42,3 +42,9 @@ Run `PYTHONPATH=. python tools/bench_photo.py`. See [measured results](reports/p
 The optimizer uses OR-Tools CP-SAT with whole-pack quantities, an upfront price cap, locked lines and a limit on changes. Supported goals are `lowest_cost`, `fewest_changes` and `lower_estimated_carbon`. The last mode needs explicit density assumptions and comparable Agribalyse category factors on both sides. The app shows insufficient evidence when those requirements fail. This historical replay does not verify inventory.
 
 Run `PYTHONPATH=. python tools/bench_optimizer.py`. It benchmarks simulated grocery demand over recorded public prices against a line-order greedy baseline and exhaustive enumeration on small baskets. See [basket cases](data/optimizer_cases.json) and [measured results](reports/optimizer.json).
+
+## Green Genie
+
+The public-data assistant accepts focused English and French questions about beverage search, historical prices and category evidence. It shows its parsed filters, asks focused clarification questions and cites structured records for each result. The parser and explanations are deterministic and require no hosted model credentials.
+
+Run `PYTHONPATH=. python tools/bench_genie.py`. See [authored query cases](data/genie_cases.json) and [measured report](reports/genie.json). Citation checks in this report measure source-host validity.

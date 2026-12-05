@@ -1,0 +1,276 @@
+{
+  "tasks": 14,
+  "constraints_exact": 14,
+  "task_success": 14,
+  "citation_urls_checked_for_allowed_source_host": 37,
+  "citation_url_source_host_errors": 0,
+  "scope": "Project-authored tasks on the public catalog. Citation host checks do not assess semantic entailment.",
+  "cases": [
+    {
+      "question": "Find oat drinks under €4 per litre.",
+      "expected": {
+        "intent": "find",
+        "family": "oat",
+        "max_cents": 400,
+        "budget_basis": "per_litre"
+      },
+      "actual": {
+        "intent": "find",
+        "family": "oat",
+        "max_cents": 400,
+        "budget_basis": "per_litre",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "answered",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Une boisson au soja à moins de 5,00 EUR par litre",
+      "expected": {
+        "intent": "find",
+        "family": "soy",
+        "max_cents": 500,
+        "budget_basis": "per_litre"
+      },
+      "actual": {
+        "intent": "find",
+        "family": "soy",
+        "max_cents": 500,
+        "budget_basis": "per_litre",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "answered",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Oat drink less than 0,01 €",
+      "expected": {
+        "intent": "find",
+        "family": "oat",
+        "max_cents": 1
+      },
+      "actual": {
+        "intent": "find",
+        "family": "oat",
+        "max_cents": 1,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "no_match",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Organic oat drink under €15",
+      "expected": {
+        "intent": "find",
+        "family": "oat",
+        "max_cents": 1500,
+        "required_labels": [
+          "en:organic"
+        ]
+      },
+      "actual": {
+        "intent": "find",
+        "family": "oat",
+        "max_cents": 1500,
+        "budget_basis": "per_pack",
+        "required_labels": [
+          "en:organic"
+        ],
+        "barcodes": []
+      },
+      "status": "answered",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Boisson à l'amande au litre sous 5€",
+      "expected": {
+        "intent": "find",
+        "family": "almond",
+        "max_cents": 500,
+        "budget_basis": "per_litre"
+      },
+      "actual": {
+        "intent": "find",
+        "family": "almond",
+        "max_cents": 500,
+        "budget_basis": "per_litre",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "answered",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Find a beverage at the best price.",
+      "expected": {
+        "intent": "find"
+      },
+      "actual": {
+        "intent": "find",
+        "family": null,
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "clarify",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Compare 3229820792132 and 3229820804217",
+      "expected": {
+        "intent": "compare"
+      },
+      "actual": {
+        "intent": "compare",
+        "family": null,
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": [
+          "3229820792132",
+          "3229820804217"
+        ]
+      },
+      "status": "answered",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Compare my favorite oat drinks",
+      "expected": {
+        "intent": "compare"
+      },
+      "actual": {
+        "intent": "compare",
+        "family": "oat",
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "clarify",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "What's the carbon footprint of 3229820792132?",
+      "expected": {
+        "intent": "evidence"
+      },
+      "actual": {
+        "intent": "evidence",
+        "family": null,
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": [
+          "3229820792132"
+        ]
+      },
+      "status": "answered",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Empreinte carbone de 3229820804217",
+      "expected": {
+        "intent": "evidence"
+      },
+      "actual": {
+        "intent": "evidence",
+        "family": null,
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": [
+          "3229820804217"
+        ]
+      },
+      "status": "insufficient_evidence",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Soy drink less than $4",
+      "expected": {
+        "intent": "find",
+        "family": "soy"
+      },
+      "actual": {
+        "intent": "find",
+        "family": "soy",
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "clarify",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Oat drink for €2 or €4",
+      "expected": {
+        "intent": "find",
+        "family": "oat"
+      },
+      "actual": {
+        "intent": "find",
+        "family": "oat",
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "clarify",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Almond drink with a nut free label",
+      "expected": {
+        "intent": "find",
+        "family": "almond"
+      },
+      "actual": {
+        "intent": "find",
+        "family": "almond",
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "clarify",
+      "constraints_exact": true,
+      "status_ok": true
+    },
+    {
+      "question": "Can you find both oat and soy drinks?",
+      "expected": {
+        "intent": "find"
+      },
+      "actual": {
+        "intent": "find",
+        "family": null,
+        "max_cents": null,
+        "budget_basis": "per_pack",
+        "required_labels": [],
+        "barcodes": []
+      },
+      "status": "clarify",
+      "constraints_exact": true,
+      "status_ok": true
+    }
+  ]
+}
