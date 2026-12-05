@@ -17,7 +17,7 @@ RUN pip install --no-cache-dir -r /tmp/requirements.txt -r /tmp/worker_requireme
 COPY --from=web /usr/local/bin/node /usr/local/bin/node
 COPY --from=web /checkout/platform /checkout/platform
 COPY pilot pilot
-COPY platform/worker.py platform/worker.py
+COPY platform/worker.py platform/recommender.py platform/
 COPY platform/deploy/run-hosted.py /checkout/run-hosted.py
 ENV PORT=10000 API_HOST=0.0.0.0 GREEN_GUIDE_HOSTED_DEMO=1 GREEN_GUIDE_SECURE_COOKIE=1 \
     GREEN_GUIDE_STATIC_DIR=/checkout/platform/out OBJECT_STORE=mongo OTEL_TRACES_EXPORTER=none \

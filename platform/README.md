@@ -81,3 +81,11 @@ The fixtures support a reproducible technical demo. Generalization, load capacit
 ## Data and image attribution
 
 Catalog and observed prices are bundled public-data subsets from Open Food Facts and Open Prices. Environmental factors come from ADEME’s Agribalyse and describe categories. The package photographs are derived from Open Food Facts images under CC BY-SA, with individual image sources in `public/packs/SOURCES.json`. The homepage hero was generated for this storefront. [Open Food Facts data and image terms](https://world.openfoodfacts.org/data) · [Open Prices](https://prices.openfoodfacts.org/) · [Agribalyse](https://agribalyse.ademe.fr/)
+
+## Sustainability demo and shopper data
+
+The impact bands are generated deterministically for the existing public catalog using the barcode and a model version. The score, per-pack and per-litre carbon and water quantities, and stage shares are simulated. The five lifecycle stages sum to the reported pack total. Agribalyse category evidence appears separately when available. **Show more products** exposes more entries from the existing observed-price catalog. These scenarios are not product life-cycle assessments or evidence of avoided emissions.
+
+The personal dashboard counts recorded application activity, and the eco-score is 100 minus the pack-weighted mean of the simulated impact scores. The public leaderboard is sign-in-only to join, opt-in, pseudonymous, and requires every basket pack to be covered. It ranks planned baskets. The reading room links to editorially selected public reports and guides.
+
+Collaborative filtering is opt-in. The worker fits a bounded confidence-weighted implicit NMF model to the most recent 30 days of consented product views, basket selections, and favorites. Transactions and emitted analytics remain unchanged. Cold-start suggestions use catalog preferences. Withdrawing consent clears recommendation activity and results. The existing same-category substitute ranker is separate.

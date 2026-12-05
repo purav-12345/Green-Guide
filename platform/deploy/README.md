@@ -30,3 +30,13 @@ Import the repository under a personal Hobby workspace. Set **Framework Preset**
 2. On both Render and Vercel, search for oats, compare a pack, add it to a basket, apply a budget plan, and prepare the retailer list. Reload and confirm the basket persists in the same browser session.
 3. In the storefront's scan panel, run the sample barcode and PDF. A matched product and a price with its source page should appear.
 4. For the Funnel link, verify from a second device outside the tailnet, then use the HTTPS address shown by Tailscale when sharing.
+
+## Clerk sign-in
+
+Configure these environment variables on the Express service or in the Compose project’s local `.env` file. Keep secrets out of git.
+
+- `CLERK_PUBLISHABLE_KEY` and `CLERK_SECRET_KEY` must come from the same Clerk application.
+- `CLERK_AUTHORIZED_PARTIES` is a comma-separated list of complete trusted frontend origins, such as `https://your-demo.example`. Include the exact HTTPS address used by the browser.
+- For Compose weekly-list sync, set `GREEN_GUIDE_WEEKLY_BRIDGE_SECRET` to the same random secret on Express and the legacy Flask service. Compose forwards it to both services. The browser never receives this secret.
+
+For a public demo use a Clerk application configured for the final public origin. The storefront supports guest shopping without Clerk credentials. With Clerk enabled, the first signed-in weekly visit attaches the unlinked guest workspace on that browser to the account. The storefront guest basket and signed-in basket remain separate.

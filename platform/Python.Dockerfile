@@ -5,4 +5,4 @@ COPY pilot/requirements.txt pilot/requirements.txt
 COPY platform/worker_requirements.txt platform/worker_requirements.txt
 RUN python -m pip install --no-cache-dir -r pilot/requirements.txt -r platform/worker_requirements.txt
 COPY pilot pilot
-COPY platform/worker.py platform/worker.py
+COPY platform/worker.py platform/recommender.py platform/

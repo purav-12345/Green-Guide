@@ -22,6 +22,7 @@ from opentelemetry.sdk.trace.export import (
     SimpleSpanProcessor,
 )
 from pypdf import PdfReader
+from recommender import recommend
 from PIL import Image
 import zxingcpp
 
@@ -573,6 +574,8 @@ def work(db, job):
         try:
             if job["type"] == "optimize":
                 result = optimize(job["payload"])
+            elif job["type"] == "recommend":
+                result = recommend(db, job["owner"])
             elif job["type"] == "evaluate":
                 result = evaluate(db, job["payload"])
             elif job["type"] == "import_offers":

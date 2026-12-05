@@ -5,14 +5,12 @@ export async function connect() {
   await client.connect();
   const db = client.db(dbName);
   await Promise.all([
-    db
-      .collection("variants")
-      .createIndex({
-        name: "text",
-        brand: "text",
-        family: "text",
-        searchTerms: "text",
-      }),
+    db.collection("variants").createIndex({
+      name: "text",
+      brand: "text",
+      family: "text",
+      searchTerms: "text",
+    }),
     db.collection("variants").createIndex({ family: 1, listed: 1 }),
     db
       .collection("offers")
@@ -32,6 +30,10 @@ export async function connect() {
       .collection("features")
       .createIndex({ release: 1, code: 1 }, { unique: true }),
     db.collection("decisions").createIndex({ owner: 1, at: -1 }),
+    db.collection("interactions").createIndex({ owner: 1, at: -1 }),
+    db
+      .collection("interactions")
+      .createIndex({ at: 1 }, { expireAfterSeconds: 30 * 86400 }),
   ]);
   return { client, db };
 }

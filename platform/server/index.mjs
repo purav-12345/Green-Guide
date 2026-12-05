@@ -1,3 +1,4 @@
+import { favorite, recordInteraction } from "./interactions.mjs";
 import { leaderboard } from "./leaderboard.mjs";
 import { personalDashboard } from "./personal.mjs";
 import { readProfile, updateProfile } from "./profile.mjs";
@@ -48,7 +49,7 @@ const samples = {
 };
 app.disable("x-powered-by");
 app.use(instrument);
-app.use("/api/v1", (req, res, next) => {
+app.use(["/api/v1", "/api/weekly"], (req, res, next) => {
   res.set("Cache-Control", "no-store");
   if (!["GET", "HEAD", "OPTIONS"].includes(req.method)) {
     const origin = req.get("origin");
@@ -110,16 +111,14 @@ if (hostedDemo)
       req.get("x-forwarded-for")?.split(",").pop().trim() ||
       req.socket.remoteAddress;
     const bucket = Math.floor(Date.now() / 60000);
-    const entry = await db
-      .collection("demoLimits")
-      .findOneAndUpdate(
-        { _id: hash(bucket + ":" + ip) },
-        {
-          $inc: { count: 1 },
-          $setOnInsert: { expiresAt: new Date((bucket + 2) * 60000) },
-        },
-        { upsert: true, returnDocument: "after" },
-      );
+    const entry = await db.collection("demoLimits").findOneAndUpdate(
+      { _id: hash(bucket + ":" + ip) },
+      {
+        $inc: { count: 1 },
+        $setOnInsert: { expiresAt: new Date((bucket + 2) * 60000) },
+      },
+      { upsert: true, returnDocument: "after" },
+    );
     if (entry.count > 90)
       return next(fail(429, "The demo is busy. Try again in one minute."));
     next();
@@ -129,7 +128,11 @@ app.get("/api/v1/health", async (_req, res) => {
   res.json({ ok: true, storage: "MongoDB" });
 });
 app.get("/api/v1/capabilities", (_req, res) =>
-  res.json({ uploads: !hostedDemo, samples: true, clerkPublishableKey: accountKey }),
+  res.json({
+    uploads: !hostedDemo,
+    samples: true,
+    clerkPublishableKey: accountKey,
+  }),
 );
 app.get("/api/v1/catalog", async (req, res) => {
   const family = String(req.query.family || "");
@@ -140,7 +143,8 @@ app.get("/api/v1/catalog", async (req, res) => {
   )
     throw fail(400, "Unknown category.");
   const impact = String(req.query.impact || "");
-  if (impact && !Object.hasOwn(impactBands, impact)) throw fail(400, "Unknown impact band.");
+  if (impact && !Object.hasOwn(impactBands, impact))
+    throw fail(400, "Unknown impact band.");
   const setting = await config(db);
   const data = await db
     .collection("datasets")
@@ -175,6 +179,7 @@ app.get("/api/v1/compare/:code", async (req, res) => {
     owner,
   });
   await compareDecision(db, owner, result, req.telemetry.id);
+  await recordInteraction(db, owner, result.original.code, "view");
   if (result.candidates.length) shopper.inc({ kind: "comparison" });
   else shopper.inc({ kind: "comparison_empty" });
   res.set("Server-Timing", `comparison;dur=${Date.now() - started}`);
@@ -188,12 +193,22 @@ app.get("/api/v1/personal/dashboard", async (req, res) => {
 });
 app.get("/api/v1/profile", async (req, res) => {
   const owner = await identity(db, req, res);
-  res.json({ ...await readProfile(db, owner), signedIn: owner.startsWith("clerk:") });
+  res.json({
+    ...(await readProfile(db, owner)),
+    signedIn: owner.startsWith("clerk:"),
+  });
 });
-app.post("/api/v1/profile", express.json({ limit: "4kb" }), async (req, res) => {
-  const owner = await identity(db, req, res);
-  res.json({ ...await updateProfile(db, owner, req.body), signedIn: owner.startsWith("clerk:") });
-});
+app.post(
+  "/api/v1/profile",
+  express.json({ limit: "4kb" }),
+  async (req, res) => {
+    const owner = await identity(db, req, res);
+    res.json({
+      ...(await updateProfile(db, owner, req.body)),
+      signedIn: owner.startsWith("clerk:"),
+    });
+  },
+);
 app.get("/api/v1/basket", async (req, res) =>
   res.json(await basketView(db, await identity(db, req, res))),
 );
@@ -209,7 +224,19 @@ app.post(
       req.get("idempotency-key"),
       req.telemetry.id,
     );
-    if (!result.replayed) shopper.inc({ kind: "basket_edit" });
+    if (!result.replayed) {
+      shopper.inc({ kind: "basket_edit" });
+      const code =
+        req.body?.action === "swap"
+          ? req.body.nextCode
+          : req.body?.action === "set"
+            ? req.body.code
+            : null;
+      if (code)
+        await recordInteraction(db, owner, code, "basket").catch(() =>
+          console.warn("Interaction not recorded"),
+        );
+    }
     res.json(result);
   },
 );
@@ -243,6 +270,28 @@ app.post(
       );
   },
 );
+app.post(
+  "/api/v1/interactions/favorite",
+  express.json({ limit: "2kb" }),
+  async (req, res) => {
+    const owner = await identity(db, req, res);
+    await favorite(db, owner, req.body?.code);
+    res.json({ saved: true });
+  },
+);
+app.post("/api/v1/jobs/recommend", async (req, res) => {
+  const owner = await identity(db, req, res);
+  if (!(await readProfile(db, owner)).personalization)
+    throw fail(403, "Enable personalization in My preferences.");
+  res.status(202).json(
+    await enqueue(db, {
+      type: "recommend",
+      owner,
+      trace: req.telemetry,
+      payload: { window: Math.floor(Date.now() / (5 * 60000)) },
+    }),
+  );
+});
 app.post("/api/v1/jobs/sample/:type", async (req, res) => {
   if (!Object.hasOwn(samples, req.params.type))
     throw fail(404, "Unknown sample.");
@@ -289,7 +338,12 @@ app.get("/api/v1/jobs/:id", async (req, res) => {
     _id: req.params.id,
     owner: (await identity(db, req, res, false)) || "invalid",
   });
-  if (!job) throw fail(404, "Job unavailable.");
+  if (
+    !job ||
+    (job.type === "recommend" &&
+      !(await readProfile(db, job.owner)).personalization)
+  )
+    throw fail(404, "Job unavailable.");
   res.json(jobView(job));
 });
 app.get("/api/v1/operations", async (_req, res) => {
@@ -430,7 +484,9 @@ app.get("/api/v1/operator/assets/:key", async (req, res) => {
 });
 const legacy = process.env.LEGACY_PILOT_URL;
 if (legacy) {
-  app.post("/api/weekly/account", (_req, _res, next) => next(fail(410, "Use Clerk sign-in to sync your weekly list.")));
+  app.post("/api/weekly/account", (_req, _res, next) =>
+    next(fail(410, "Use Clerk sign-in to sync your weekly list.")),
+  );
   app.use(bridgeWeekly);
   app.use(
     createProxyMiddleware({
