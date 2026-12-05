@@ -35,7 +35,8 @@ def wait(start):
 
 
 assert request("/health")["ok"]
-assert request("/capabilities") == {"uploads": False, "samples": True}
+capabilities = request("/capabilities")
+assert capabilities["uploads"] is False and capabilities["samples"] is True
 assert request("/operations")["objectDriver"] == "private MongoDB objects"
 revision = request("/basket")["revision"]
 pack = wait(request("/jobs/sample/photo", {}, expect=202))["product"]

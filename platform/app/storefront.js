@@ -1,5 +1,6 @@
 "use client";
 
+import { AccountButton, accountFetch, useShopper } from "./account";
 import LifecycleChart from "./lifecycle";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -64,7 +65,7 @@ const spotlight = [
 ];
 
 async function api(path, options) {
-  const response = await fetch("/api/v1" + path, options);
+  const response = await accountFetch("/api/v1" + path, options);
   const data = await response.json().catch(() => null);
   if (response.status >= 500 && !data)
     throw new Error(
@@ -99,6 +100,7 @@ export function Header({ basket, onBasket }) {
           <a href="/#discover">Explore</a>
           <a href="/weekly">Weekly shop</a>
           <a href="/architecture">How it works</a>
+          <AccountButton />
         </nav>
         {onBasket ? (
           <button type="button" className="basket-button" onClick={onBasket}>
@@ -177,6 +179,7 @@ function ProductCard({ product, onCompare, onAdd, busy }) {
 }
 
 export default function Storefront() {
+  const { userId } = useShopper();
   const [catalog, setCatalog] = useState([]),
     [family, setFamily] = useState(""),
     [query, setQuery] = useState(""),
@@ -216,7 +219,7 @@ export default function Storefront() {
       active.current = false;
       polling.current++;
     };
-  }, []);
+  }, [userId]);
   useEffect(() => {
     let expired = false;
     setLoading(true);
@@ -588,6 +591,7 @@ export default function Storefront() {
           <Logo />
           <div>
             <a href="/architecture">How it works</a>
+          <AccountButton />
             <a href="/operations">Service status</a>
             <a
               href="https://openfoodfacts.github.io/open-prices/guides/data/"

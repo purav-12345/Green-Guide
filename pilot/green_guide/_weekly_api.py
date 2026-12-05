@@ -1,6 +1,9 @@
 """One connected shopping workflow for guests and invited households."""
 from datetime import date
+import hmac
 import json
+import os
+import re
 import time
 
 from flask import Blueprint, current_app, jsonify, request
@@ -32,7 +35,23 @@ def body():
     return item
 
 
+def linked_account():
+    secret = os.getenv("GREEN_GUIDE_WEEKLY_BRIDGE_SECRET")
+    signed = request.headers.get("X-Green-Guide-Account", "")
+    match = re.fullmatch(r"(clerk:[a-f0-9]{64})\.(\d{10})\.([a-f0-9]{64})", signed)
+    if not secret or not match:
+        return None
+    account, expires, signature = match.groups()
+    expected = hmac.digest(secret.encode(), f"{account}.{expires}".encode(), "sha256").hex()
+    return account if int(expires) > time.time() and hmac.compare_digest(expected, signature) else None
+
+
 def actor(connection):
+    if account := linked_account():
+        row = connection.execute("SELECT actor FROM accounts WHERE account=?", (account,)).fetchone()
+        if not row:
+            raise Unauthorized("Open your weekly workspace to connect your account.")
+        return row["actor"]
     return store.identify(connection, request.cookies.get(store.COOKIE))
 
 
@@ -56,6 +75,27 @@ def default_state():
 def start():
     body()
     with store.db(True) as connection:
+        if account := linked_account():
+            linked = connection.execute("SELECT actor FROM accounts WHERE account=?", (account,)).fetchone()
+            if linked:
+                return {"households": household_list(connection, linked["actor"])}
+            try:
+                member = store.identify(connection, request.cookies.get(store.COOKIE))
+                if connection.execute("SELECT 1 FROM accounts WHERE actor=?", (member,)).fetchone():
+                    member = None
+            except Unauthorized:
+                member = None
+            if not member:
+                member, space = store.secret(), store.secret()
+                connection.execute("INSERT INTO actors(id) VALUES (?)", (member,))
+                connection.execute("INSERT INTO spaces VALUES (?,?,?)", (space, 0, json.dumps(default_state())))
+                connection.execute("INSERT INTO members VALUES (?,?,'owner')", (space, member))
+            connection.execute("INSERT INTO accounts VALUES (?,?)", (account, member))
+            connection.execute("UPDATE actors SET recovery=NULL WHERE id=?", (member,))
+            connection.execute("DELETE FROM sessions WHERE actor=?", (member,))
+            response = jsonify({"households": household_list(connection, member)})
+            response.delete_cookie(store.COOKIE)
+            return response
         try:
             member = actor(connection)
             return {"households": household_list(connection, member)}

@@ -230,8 +230,6 @@ action("shelf","submit",async event=>{
     id("shelf-results").append(item);
   });
 });
-action("account","click",async()=>copy((await post("/account",{})).recovery_key,id("account-key")));
-action("restore","submit",async event=>{const {key}=byForm(event);loadHouseholds((await post("/restore",{recovery_key:key})).households);await loadState();await showHistory();});
 action("logout","click",async()=>{await post("/leave-session",{});sessionStorage.removeItem("green-guide-weekly-space");window.location.assign("/");});
 run(async()=>{
   const params=new URLSearchParams(window.location.hash.slice(1));

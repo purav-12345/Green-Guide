@@ -13,6 +13,7 @@ from werkzeug.exceptions import Conflict, Forbidden, NotFound, Unauthorized
 COOKIE = "green_guide_weekly"
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS actors(id TEXT PRIMARY KEY, recovery TEXT UNIQUE);
+CREATE TABLE IF NOT EXISTS accounts(account TEXT PRIMARY KEY, actor TEXT UNIQUE NOT NULL);
 CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY, actor TEXT NOT NULL, expires INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS spaces(id TEXT PRIMARY KEY, revision INTEGER NOT NULL, state TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS members(space TEXT NOT NULL, actor TEXT NOT NULL, role TEXT NOT NULL, PRIMARY KEY(space,actor));
