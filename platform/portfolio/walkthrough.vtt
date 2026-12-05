@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:05.700
+The storefront uses public product data and historical prices.
+
+00:00:05.700 --> 00:00:11.100
+Filter for oat drinks and compare the original pack with eligible substitutes.
+
+00:00:11.100 --> 00:00:17.500
+Add a pack to the basket. The worker finds a plan within the selected budget.
+
+00:00:17.500 --> 00:00:24.000
+Apply the plan, then prepare a retailer list linked to the observed offers.
+
+00:00:24.000 --> 00:00:27.100
+The system diagram shows the API, worker, MongoDB, and private artifacts.
+
+00:00:27.100 --> 00:00:31.100
+Service status shows catalog coverage and job counts.
