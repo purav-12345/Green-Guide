@@ -1,4 +1,6 @@
 "use client";
+
+import LifecycleChart from "./lifecycle";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowDown,
@@ -639,6 +641,7 @@ export default function Storefront() {
                   busy={busy || !ready}
                 />
                 <ProductFootprint footprint={comparison.original.footprint} />
+                {comparison.lifecycle && <LifecycleChart stages={comparison.lifecycle} />}
                 {comparison.assessment && (
                   <div className="source-card">
                     <strong>Category estimate</strong>

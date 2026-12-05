@@ -36,3 +36,24 @@ export function footprintFor(row) {
   return { evidence: "synthetic", version: impactVersion, perLitre,
     pack: Object.fromEntries(Object.entries(perLitre).map(([key, value]) => [key, Math.round(value * ml / 1000)])) };
 }
+
+const stages = [
+  ["Raw materials", ["crop production and ingredients", 45, 64]],
+  ["Manufacturing", ["processing and packaging", 24, 19]],
+  ["Transportation", ["distribution before retail", 14, 4]],
+  ["Use", ["storage and preparation", 10, 8]],
+  ["Disposal", ["packaging end of life", 7, 5]],
+];
+
+export function lifecycleFor(footprint) {
+  if (!footprint) return null;
+  let carbon = 0, water = 0;
+  return stages.map(([name, [description, carbonShare, waterShare]], index) => {
+    const last = index === stages.length - 1;
+    const carbonGrams = last ? footprint.pack.carbonGrams - carbon : Math.floor(footprint.pack.carbonGrams * carbonShare / 100);
+    const waterMl = last ? footprint.pack.waterMl - water : Math.floor(footprint.pack.waterMl * waterShare / 100);
+    carbon += carbonGrams;
+    water += waterMl;
+    return { name, description, carbonGrams, waterMl };
+  });
+}

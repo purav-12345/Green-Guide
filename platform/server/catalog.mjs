@@ -1,4 +1,4 @@
-import { footprintFor } from "./impact.mjs";
+import { footprintFor, lifecycleFor } from "./impact.mjs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { root, hash, fail, policy } from "./settings.mjs";
@@ -338,7 +338,7 @@ export async function alternatives(
       code,
       policy,
       impactVersion: variant.impact?.version,
-      footprintSchema: 1,
+      footprintSchema: 2,
       place,
       labels: [...labels].sort(),
       maxCents,
@@ -365,9 +365,11 @@ export async function alternatives(
     )
     .sort((a, b) => a.pricePerL - b.pricePerL || a.name.localeCompare(b.name))
     .slice(0, limit);
+  const original = view(variant, prices.get(code));
   const result = {
     id: key,
-    original: view(variant, prices.get(code)),
+    lifecycle: lifecycleFor(original.footprint),
+    original,
     candidates: candidates.map((row) => ({
       ...row,
       reason: "Same beverage family with a comparable pack volume",
