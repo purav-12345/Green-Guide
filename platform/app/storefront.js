@@ -638,6 +638,7 @@ export default function Storefront() {
                   onAdd={add}
                   busy={busy || !ready}
                 />
+                <ProductFootprint footprint={comparison.original.footprint} />
                 {comparison.assessment && (
                   <div className="source-card">
                     <strong>Category estimate</strong>
@@ -980,4 +981,19 @@ function CompareLine({ item, onAdd, busy, swap }) {
       </button>
     </article>
   );
+}
+
+function ProductFootprint({ footprint }) {
+  if (!footprint) return <p className="subtle">Pack footprint unavailable. Pack volume is required.</p>;
+  const format = value => new Intl.NumberFormat("en", { maximumFractionDigits: 2 }).format(value);
+  return <section className="source-card" aria-label="Product footprint">
+    <strong>Product footprint · Simulated</strong>
+    <dl className="footprint-grid">
+      <div><dt>Climate impact</dt><dd>{format(footprint.pack.carbonGrams / 1000)} kg CO₂e / pack</dd>
+        <small>{format(footprint.perLitre.carbonGrams / 1000)} kg CO₂e / L</small></div>
+      <div><dt>Water use</dt><dd>{format(footprint.pack.waterMl / 1000)} L / pack</dd>
+        <small>{format(footprint.perLitre.waterMl / 1000)} L / L of product</small></div>
+    </dl>
+    <p>Generated for this demo. These pack values are illustrative and should not be used to compare brands in the real world.</p>
+  </section>;
 }
