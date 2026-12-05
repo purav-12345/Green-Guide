@@ -1,0 +1,168 @@
+{
+  "public_query_images": 17,
+  "gallery_variants": 6,
+  "barcode_only_correct": 0,
+  "ocr_top3_correct": 8,
+  "hybrid_top3_correct": 12,
+  "hybrid_top1_correct": 4,
+  "p95_ms_sequential_local": 443.48,
+  "generated_known_barcodes": 6,
+  "correct_generated_known_barcodes": 6,
+  "generated_unknown_barcode_rejected": true,
+  "cases": [
+    {
+      "code": "3229820792132",
+      "image_id": 48,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 443.48
+    },
+    {
+      "code": "3229820792132",
+      "image_id": 49,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": true,
+      "ms": 404.74
+    },
+    {
+      "code": "3229820792132",
+      "image_id": 50,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": false,
+      "hybrid_top1": false,
+      "ms": 309.09
+    },
+    {
+      "code": "3229820799346",
+      "image_id": 4,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": false,
+      "hybrid_top1": false,
+      "ms": 234.47
+    },
+    {
+      "code": "3229820799346",
+      "image_id": 5,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 299.28
+    },
+    {
+      "code": "3229820804217",
+      "image_id": 9,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": true,
+      "ms": 376.71
+    },
+    {
+      "code": "3229820804217",
+      "image_id": 10,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 318.11
+    },
+    {
+      "code": "3229820804217",
+      "image_id": 11,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": false,
+      "hybrid_top1": false,
+      "ms": 303.85
+    },
+    {
+      "code": "3564707105590",
+      "image_id": 13,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": false,
+      "hybrid_top1": false,
+      "ms": 270.42
+    },
+    {
+      "code": "3564707105590",
+      "image_id": 14,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 257.76
+    },
+    {
+      "code": "3564707105590",
+      "image_id": 15,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 332.67
+    },
+    {
+      "code": "3564707105637",
+      "image_id": 14,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 263.53
+    },
+    {
+      "code": "3564707105637",
+      "image_id": 15,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 330.52
+    },
+    {
+      "code": "3564707105637",
+      "image_id": 16,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": true,
+      "ms": 414.48
+    },
+    {
+      "code": "3564707117203",
+      "image_id": 31,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": true,
+      "hybrid_top1": false,
+      "ms": 426.27
+    },
+    {
+      "code": "3564707117203",
+      "image_id": 32,
+      "correct_barcode_read": false,
+      "ocr_top3": true,
+      "hybrid_top3": true,
+      "hybrid_top1": true,
+      "ms": 319.45
+    },
+    {
+      "code": "3564707117203",
+      "image_id": 33,
+      "correct_barcode_read": false,
+      "ocr_top3": false,
+      "hybrid_top3": false,
+      "hybrid_top1": false,
+      "ms": 292.68
+    }
+  ],
+  "evaluation_scope": "Small public different-upload split. Nonbarcode suggestions require confirmation. The unknown barcode test uses a generated image."
+}
