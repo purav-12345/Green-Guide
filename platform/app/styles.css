@@ -1132,3 +1132,10 @@ input:focus-visible {
   margin-top: 0.2rem;
   color: var(--muted);
 }
+
+.impact-controls { display:flex; gap:12px 20px; flex-wrap:wrap; align-items:center; padding:0 0 18px; }
+.impact-controls label { font-weight:700; font-size:.85rem; }
+.impact-controls select { padding:7px; border-radius:8px; border:1px solid #a7b7a3; margin-left:8px; color:inherit; background:white; }
+.impact-controls small { color:#465f4f; }
+.impact-chip { display:inline-block; font-size:.78rem; font-weight:700; color:#285449; background:#e8f2ea; padding:3px 9px; border-radius:15px; margin:.25rem 0; }
+.catalog-more { margin-top:16px; }
