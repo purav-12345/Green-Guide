@@ -43,6 +43,9 @@ function select(feature) {
     } catch {}
   }
   byId("payload").value = JSON.stringify(request, null, 2);
+  byId("json-request").hidden = feature.id === "genie";
+  byId("question-request").hidden = feature.id !== "genie";
+  byId("question").value = feature.id === "genie" ? feature.example.question : "";
   byId("upload").hidden = !feature.upload;
   byId("image").value = "";
   byId("summary").replaceChildren();
@@ -81,7 +84,8 @@ form.addEventListener("submit", async event => {
       options.body.append("image", image);
     } else {
       options.headers = {"Content-Type": "application/json"};
-      options.body = JSON.stringify(JSON.parse(byId("payload").value));
+      options.body = JSON.stringify(selection.id === "genie"
+        ? {question: byId("question").value} : JSON.parse(byId("payload").value));
     }
     const response = await fetch("/api/" + selection.id, options);
     const data = await response.json();
@@ -92,9 +96,10 @@ form.addEventListener("submit", async event => {
     byId("result-box").open = !data.substitutes?.length;
     if (data.substitutes) {
       for (const product of data.substitutes) addProduct(byId("summary"), product, false);
-      byId("status").textContent = data.eligible_count + " eligible alternatives in the historical snapshot.";
+      byId("status").textContent = data.summary || (data.eligible_count + " eligible alternatives in the historical snapshot.");
     } else {
       if (data.product) addProduct(byId("summary"), data.product, true);
+      for (const product of data.products || []) addProduct(byId("summary"), product, false);
       for (const candidate of data.candidates || []) {
         if (candidate.product || candidate.code) addProduct(byId("summary"), candidate.product || candidate, true);
       }

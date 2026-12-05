@@ -15,8 +15,10 @@
     <nav id="tools" aria-label="Shopping tools"></nav>
     <form id="feature-form" hidden>
       <p id="description"></p>
-      <label for="payload">Request</label>
-      <textarea id="payload" rows="6" spellcheck="false" required></textarea>
+      <div id="json-request"><label for="payload">Request</label>
+      <textarea id="payload" rows="6" spellcheck="false"></textarea></div>
+      <div id="question-request" hidden><label for="question">Your shopping question</label>
+      <textarea id="question" rows="3" maxlength="500"></textarea></div>
       <div id="upload" hidden><label for="image">Or upload an image</label><input id="image" type="file" accept="image/jpeg,image/png,image/webp"></div>
       <button type="submit">Run</button>
     </form>
