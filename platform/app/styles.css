@@ -1144,3 +1144,14 @@ input:focus-visible {
 .footprint-grid > div { padding:10px; background:#fff; border-radius:8px; }
 .footprint-grid dt,.footprint-grid small { font-size:.78rem; color:#465f4f; }
 .footprint-grid dd { margin:4px 0; font-weight:750; }
+
+.lifecycle { padding:18px; margin:18px 0; border:1px solid #c3d4c5; border-radius:16px; background:linear-gradient(160deg,#f0f7ee,#fff 62%); }
+.lifecycle header { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.lifecycle h3 { margin:0; font-size:1.5rem; }
+.lifecycle ol { list-style:none; margin:14px 0; padding:0; }
+.lifecycle li { display:grid; grid-template-columns:20px minmax(0,1fr) auto; gap:10px; padding:9px 0; align-items:center; }
+.lifecycle li p { margin:0 0 5px; font-size:.78rem; color:#465f4f; }
+.lifecycle li > span { font-size:.8rem; font-variant-numeric:tabular-nums; }
+.life-track { height:6px; background:#dde8df; border-radius:8px; }
+.life-track span { display:block; background:#2c6954; height:100%; border-radius:8px; transition:width .25s; }
+@media (prefers-reduced-motion: reduce) { .life-track span { transition:none; } }
