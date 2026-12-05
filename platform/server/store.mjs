@@ -27,6 +27,7 @@ export async function connect() {
       .collection("comparisonCache")
       .createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }),
     db.collection("outbox").createIndex({ sentAt: 1, at: 1 }),
+    db.collection("outbox").createIndex({ owner: 1, at: -1 }),
     db
       .collection("features")
       .createIndex({ release: 1, code: 1 }, { unique: true }),

@@ -101,6 +101,7 @@ export function Header({ basket, onBasket }) {
           <a href="/weekly">Weekly shop</a>
           <a href="/architecture">How it works</a>
           <a href="/profile">My preferences</a>
+          <a href="/my-impact">My impact</a>
           <AccountButton />
         </nav>
         {onBasket ? (
@@ -593,6 +594,7 @@ export default function Storefront() {
           <div>
             <a href="/architecture">How it works</a>
           <a href="/profile">My preferences</a>
+          <a href="/my-impact">My impact</a>
           <AccountButton />
             <a href="/operations">Service status</a>
             <a
