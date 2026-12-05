@@ -24,7 +24,7 @@ case "${1:-start}" in
     exit 1
     ;;
   stop)
-    tailscale funnel "http://127.0.0.1:$port" off
+    tailscale funnel --bg "http://127.0.0.1:$port" off
     docker compose -f "$root/platform/compose.yaml" --project-name green-guide-share stop
     ;;
   *) printf 'Usage: %s [start|stop]\n' "$0" >&2; exit 2 ;;
