@@ -1,5 +1,8 @@
 name: Green Guide platform
 on:
+  push:
+    branches: ["green-guide/storefront-platform"]
+    paths: ["platform/**", "pilot/**", "render.yaml", ".github/workflows/green-guide-platform.yml"]
   pull_request:
     paths: ["platform/**", "pilot/**", ".github/workflows/green-guide-platform.yml"]
   workflow_dispatch:
@@ -38,3 +41,17 @@ jobs:
           done
           docker exec green-guide-ci mongosh --quiet --eval 'rs.initiate({_id:"rs0",members:[{_id:0,host:"127.0.0.1:27017"}]}); while (!db.hello().isWritablePrimary) { sleep(500) }'
       - run: python platform/tests/run_smoke.py
+      - name: Build Render deployment image
+        run: docker build -f platform/deploy/Render.Dockerfile -t green-guide-hosted:ci .
+      - name: Exercise the hosted demo within Render's memory limit
+        run: |
+          docker run -d --name green-guide-hosted-ci --network=host --memory=512m --cpus=0.1 \
+            -e 'MONGO_URL=mongodb://127.0.0.1:27017/?replicaSet=rs0&directConnection=true' \
+            -e GREEN_GUIDE_DB=green_guide_hosted_ci -e GREEN_GUIDE_SECURE_COOKIE=0 green-guide-hosted:ci
+          trap 'docker logs green-guide-hosted-ci' ERR
+          for attempt in {1..75}; do
+            if curl --fail --silent --max-time 3 http://127.0.0.1:10000/api/v1/health; then break; fi
+            sleep 2
+          done
+          curl --fail --silent http://127.0.0.1:10000/ | grep -Fq 'Good food.'
+          python platform/tests/hosted_smoke.py http://127.0.0.1:10000
