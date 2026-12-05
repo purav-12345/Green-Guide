@@ -1,3 +1,4 @@
+import { personalDashboard } from "./personal.mjs";
 import { readProfile, updateProfile } from "./profile.mjs";
 import { accountKey, bridgeWeekly } from "./accounts.mjs";
 import { impactBands, seedImpact } from "./impact.mjs";
@@ -177,6 +178,9 @@ app.get("/api/v1/compare/:code", async (req, res) => {
   else shopper.inc({ kind: "comparison_empty" });
   res.set("Server-Timing", `comparison;dur=${Date.now() - started}`);
   res.json(result);
+});
+app.get("/api/v1/personal/dashboard", async (req, res) => {
+  res.json(await personalDashboard(db, await identity(db, req, res)));
 });
 app.get("/api/v1/profile", async (req, res) => {
   const owner = await identity(db, req, res);
