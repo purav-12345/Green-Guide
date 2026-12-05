@@ -1386,3 +1386,10 @@ input:focus-visible {
     white-space: nowrap;
   }
 }
+
+@media (max-width: 520px) {
+  .navigation { display: grid; grid-template-columns: minmax(0, 1fr) auto; padding-block: 12px; row-gap: 8px; }
+  .navigation > .basket-button { grid-area: 1 / 2; }
+  .navigation > .primary { grid-column: 1 / -1; grid-row: 2; gap: 14px; min-width: 0; }
+  .primary .shop-menu div { left: 0; right: auto; }
+}
