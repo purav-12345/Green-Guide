@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Weekly shop · Green Guide</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/weekly.css">
+  <script src="/assets/weekly.js" defer></script>
+</head>
+<body>
+<main>
+<header><a href="/">Green Guide tools</a><h1>Weekly shop</h1>
+<p>Plan together with dated French grocery prices.</p></header>
+<p id="notice" role="status" aria-live="polite"></p>
+<section id="shared" hidden><h2>Shared product comparison</h2><div id="shared-results"></div></section>
+<section id="join-section" hidden><h2>Household invitation</h2><button id="join">Join this list</button></section>
+<section aria-labelledby="workspace-title">
+  <h2 id="workspace-title">Your household list</h2>
+  <div class="weekly-row"><label>Household <select id="households" aria-label="Household"></select></label>
+    <button id="invite">Create invite link</button>
+    <button id="refresh">Refresh</button></div>
+  <p id="private-link"></p>
+  <div id="items"></div>
+  <form id="bulk-form"><label for="bulk">Add a typed list, one item per line</label>
+    <textarea id="bulk" name="lines" rows="3" maxlength="1200" required placeholder="For example, oat drink"></textarea>
+    <button>Add items</button></form>
+  <form id="catalog-form" class="weekly-row">
+    <label>Catalog variant <input name="code" list="weekly-catalog" required placeholder="Search a product or enter a barcode"></label>
+    <label>Quantity (mL) <input name="ml" type="number" min="1" max="50000" value="1000" required></label>
+    <button>Add variant</button>
+  </form>
+  <datalist id="weekly-catalog"></datalist>
+  <button id="suggest">Suggest repeat items</button><div id="suggestions"></div>
+</section>
+<section><h2>Household preferences</h2>
+  <form id="preferences" class="weekly-row">
+    <label>Required catalog label <select id="required" name="required"><option value="">Any documented label</option></select></label>
+    <label>Preferred brand <input name="brand" maxlength="120"></label>
+    <label>Excluded barcodes <input name="excluded" placeholder="Comma-separated"></label>
+    <button>Save preferences</button>
+  </form>
+</section>
+<section><h2>Pantry and use first</h2>
+  <form id="pantry" class="weekly-row">
+    <label>Catalog variant <input name="code" list="weekly-catalog" required></label>
+    <label>At home (mL) <input name="ml" type="number" min="0" max="50000" required></label>
+    <label>Use by <input name="expires" type="date"></label>
+    <button>Update pantry</button>
+  </form><div id="pantry-list"></div>
+</section>
+<section><h2>Keep, swap, or skip</h2>
+  <form id="plan" class="weekly-row">
+    <label>Budget (€) <input name="budget" type="number" min="0" max="10000" step=".01" value="12.00" required></label>
+    <label>Goal <select name="goal"><option value="lowest_cost">Lowest cost</option><option value="fewest_changes">Fewest swaps</option></select></label>
+    <button>Propose plan</button>
+  </form><div id="proposal"></div>
+</section>
+<section><h2>Shopping assistant</h2>
+  <form id="intent" class="weekly-row"><label>Edit the list in English or French
+    <input name="text" maxlength="500" placeholder="Make that two packs" required></label>
+    <label>Selected item <select name="item" id="intent-item"></select></label><button>Preview edit</button></form>
+    <div id="intent-preview"></div>
+</section>
+<section><h2>Shelf check</h2>
+  <form id="shelf" class="weekly-row"><label>Shelf photo <input name="image" type="file" accept="image/jpeg,image/png,image/webp" required></label><button>Check shelf</button></form>
+  <div id="shelf-results"></div>
+</section>
+<section><h2>Price watch</h2>
+  <form id="watch" class="weekly-row"><label>Catalog variant <input name="code" list="weekly-catalog" required></label>
+    <label>Target €/L <input name="threshold" type="number" min=".01" step=".01" required></label><button>Watch price</button></form>
+    <div id="watch-list"></div>
+</section>
+<section><h2>Private price and swap history</h2><div id="history"></div></section>
+<section><h2>Continue on another device</h2>
+  <p>Generate and keep a private recovery key to restore this account.</p>
+  <button id="account">Generate recovery key</button><div id="account-key"></div>
+  <form id="restore" class="weekly-row"><label>Recovery key <input name="key" type="password" required></label><button>Restore</button></form>
+  <button id="logout">End this session</button>
+</section>
+</main>
+</body>
+</html>

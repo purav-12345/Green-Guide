@@ -62,3 +62,31 @@ The review tool chooses cases using marginal distinct decisions covered per esti
 Run `PYTHONPATH=. python tools/bench_review.py`. See [replay data](data/review_replay.json) and [measured results](reports/review.json). The local reviewer label store supports retriable submissions and JSON Lines export. Record labels with `python tools/review_data.py record REVIEW_ID TASK_ID resolved` and export with `python tools/review_data.py export`. It is private by default under the ignored `benchmark-cache/` folder. Training and promotion can consume the exported labels as a later offline step.
 
 [Read the consolidated interpretation and benchmark limits](reports/README.md).
+
+## Weekly shopping workspace
+
+Open [the weekly workspace](/weekly) from the pilot homepage. It saves guest lists, public comparison links, household invitations, pantry quantities and private purchase history in a separate SQLite database. The UI also supports repeat-item prediction, preference-aware alternatives, pantry-aware plans, bilingual list-edit previews, shelf-photo candidates and observed-price watches.
+
+The first visit creates a guest session. A recovery key is an account credential. Generating a new key invalidates the previous key. An invitation is single-use and expires after 24 hours. Public comparison links expire after 30 days and contain catalog and dated offer information. A household with multiple members requires a second person to approve a proposal. Undo is available before the next household edit or a purchase is recorded. Purchase records are self-reported and display the original planned historical price per litre.
+
+Set `GREEN_GUIDE_WEEKLY_DB` to an absolute SQLite path when choosing a persistent data location. The default is the ignored `pilot/instance/weekly.sqlite` path. Set `GREEN_GUIDE_SECURE_COOKIE=1` for deployments terminated by HTTPS proxies. The shelf matcher uses ZXing and falls back to OCR and visual shortlists that need a human confirmation. Tesseract is needed for that fallback. Price watches display historical matches in the workspace. The available price density is too low to publish price forecasts.
+
+### Benchmarks
+
+Run the following from `pilot` after installing the normal dependencies.
+
+```sh
+python -m unittest discover -s tests
+PYTHONPATH=. python tests/test_weekly.py
+```
+
+For the optional browser scenario, install Playwright and Chromium and run `PYTHONPATH=. python tools/smoke_weekly.py`. Use `CHROMIUM_EXECUTABLE` when using a system Chromium on a nonstandard path.
+
+To recreate the portable models and price sample, install DuckDB and scikit-learn in the development environment. Download the `orders.csv` and `order_products__prior.csv` files from the pinned [Instacart snapshot](https://huggingface.co/datasets/attik/Instacart-Market-Basket-Analysis/tree/ff7fd3515d570a606635dfc263cf65216af57713), and the pinned Open Prices Parquet named in [the source manifest](data/catalog.json). The model report includes both Instacart input hashes.
+
+```sh
+PYTHONPATH=. python tools/train_weekly.py /path/to/orders.csv /path/to/order_products__prior.csv
+PYTHONPATH=. python tools/weekly_prices.py /path/to/prices.parquet
+```
+
+See the [weekly feature evaluation](reports/weekly.md) for datasets, baselines, observed metrics and limits.
