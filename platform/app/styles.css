@@ -1175,3 +1175,7 @@ input:focus-visible {
 .personal-activity { padding:0; list-style:none; }
 .personal-activity li { display:grid; grid-template-columns:50px minmax(20px,1fr) minmax(100px,auto); align-items:center; gap:12px; margin:9px 0; }
 .personal-activity li span { font-size:.84rem; }
+
+.board-entries { padding:0; list-style:none; }
+.board-entries li { display:grid; grid-template-columns:40px 1fr auto; align-items:center; gap:10px; padding:12px; border-bottom:1px solid #d9e7dd; }
+.board-entries li:first-child { background:#e8f2ea; border-radius:8px; }

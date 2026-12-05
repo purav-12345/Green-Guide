@@ -1,3 +1,4 @@
+import { leaderboard } from "./leaderboard.mjs";
 import { personalDashboard } from "./personal.mjs";
 import { readProfile, updateProfile } from "./profile.mjs";
 import { accountKey, bridgeWeekly } from "./accounts.mjs";
@@ -178,6 +179,9 @@ app.get("/api/v1/compare/:code", async (req, res) => {
   else shopper.inc({ kind: "comparison_empty" });
   res.set("Server-Timing", `comparison;dur=${Date.now() - started}`);
   res.json(result);
+});
+app.get("/api/v1/leaderboard", async (req, res) => {
+  res.json(await leaderboard(db, await identity(db, req, res, false)));
 });
 app.get("/api/v1/personal/dashboard", async (req, res) => {
   res.json(await personalDashboard(db, await identity(db, req, res)));
