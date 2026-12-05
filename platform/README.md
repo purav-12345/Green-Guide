@@ -44,6 +44,8 @@ The in-app diagram is at `/architecture`. `/operations` shows aggregate catalog,
 
 ## Run the system
 
+See the [free deployment guide](deploy/README.md) for GitHub Pages, Tailscale, Render, Atlas, and Vercel.
+
 From the repository root, run `docker compose -f platform/compose.yaml up --build`, then visit `http://localhost:3000`. Only Next.js is exposed by the Compose file. The API bootstraps MongoDB indexes, a versioned public catalog, and assessment data. The Python and API containers share a private filesystem volume by default. Deployments can configure `OBJECT_BUCKET`, `AWS_REGION`, and optionally `OBJECT_ENDPOINT` with a private, access-controlled bucket and workload credentials. Use TLS and `GREEN_GUIDE_SECURE_COOKIE=1` outside local development.
 
 The Next.js rewrite destination is fixed at build time using `GREEN_GUIDE_API_URL`. Compose builds it with `http://api:5100`. For native development, start a MongoDB replica set, install `platform/package-lock.json` with `npm ci`, and install `pilot/requirements.txt` plus `platform/worker_requirements.txt`. Run `npm run api` and `npm run dev` from `platform/`, and run `python platform/worker.py` from the repository root. Set `MONGO_URL` and a shared `OBJECT_DIR` if the API and worker use different defaults. For legacy pages, set `LEGACY_PILOT_URL` to the existing pilot app. Set `GREEN_GUIDE_PUBLIC_HOST` when a reverse proxy substitutes the public hostname.

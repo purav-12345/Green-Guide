@@ -63,7 +63,12 @@ const spotlight = [
 
 async function api(path, options) {
   const response = await fetch("/api/v1" + path, options);
-  const data = await response.json();
+  const data = await response.json().catch(() => null);
+  if (response.status >= 500 && !data)
+    throw new Error(
+      "The demo backend may be waking up. Wait a moment, then reload.",
+    );
+  if (!data) throw new Error("The service returned an unexpected response.");
   if (!response.ok) throw new Error(data.error || "Request could not finish.");
   return data;
 }
@@ -183,7 +188,8 @@ export default function Storefront() {
     [budget, setBudget] = useState("15"),
     [job, setJob] = useState(null),
     [handoff, setHandoff] = useState(null),
-    [uploadMode, setUploadMode] = useState("photo");
+    [uploadMode, setUploadMode] = useState("photo"),
+    [capabilities, setCapabilities] = useState(null);
   const dialog = useRef(null),
     active = useRef(true),
     polling = useRef(0),
@@ -340,6 +346,22 @@ export default function Storefront() {
       setNotice(error.message);
     }
   }
+  async function loadSamples() {
+    if (capabilities) return;
+    try {
+      setCapabilities(await api("/capabilities"));
+    } catch (error) {
+      setNotice(error.message);
+    }
+  }
+  async function runSample() {
+    setNotice("");
+    try {
+      await waitFor(await send("/jobs/sample/" + uploadMode, {}));
+    } catch (error) {
+      setNotice(error.message);
+    }
+  }
   async function makeList() {
     try {
       setHandoff(await send("/basket/handoff", { revision: basket.revision }));
@@ -471,7 +493,10 @@ export default function Storefront() {
             </form>
             <button
               className="secondary-button camera-button"
-              onClick={() => show("upload")}
+              onClick={() => {
+                show("upload");
+                void loadSamples();
+              }}
             >
               <Camera size={19} /> Scan a pack
             </button>
@@ -828,23 +853,36 @@ export default function Storefront() {
                 ))}
               </div>
               <p>
-                {uploadMode === "photo"
-                  ? "Photograph the pack or its barcode and review any suggested matches."
-                  : "Upload a label image or a text-layer PDF to extract fields for review."}
+                {capabilities?.uploads
+                  ? uploadMode === "photo"
+                    ? "Photograph the pack or its barcode and review any suggested matches."
+                    : "Upload a label image or a text-layer PDF to extract fields for review."
+                  : "Try a sample barcode or label to see the worker process a file."}
               </p>
-              <label className="upload-label">
-                <Camera size={20} />
-                <span>Choose file</span>
-                <input
-                  type="file"
-                  onChange={files}
-                  accept={
-                    uploadMode === "photo"
-                      ? "image/jpeg,image/png,image/webp"
-                      : "image/jpeg,image/png,image/webp,application/pdf"
-                  }
-                />
-              </label>
+              {capabilities?.uploads && (
+                <label className="upload-label">
+                  <Camera size={20} />
+                  <span>Choose file</span>
+                  <input
+                    type="file"
+                    onChange={files}
+                    accept={
+                      uploadMode === "photo"
+                        ? "image/jpeg,image/png,image/webp"
+                        : "image/jpeg,image/png,image/webp,application/pdf"
+                    }
+                  />
+                </label>
+              )}
+              {capabilities?.samples && (
+                <button
+                  type="button"
+                  className="secondary-button"
+                  onClick={runSample}
+                >
+                  Run sample {uploadMode === "photo" ? "barcode" : "PDF"}
+                </button>
+              )}
               {job?.result?.product && (
                 <CompareLine
                   item={job.result.product}
@@ -867,6 +905,7 @@ export default function Storefront() {
                   {job.result.claims.slice(0, 12).map((claim, index) => (
                     <p key={index}>
                       {claim.field} · {claim.value} {claim.unit}
+                      {claim.source?.page ? ` · page ${claim.source.page}` : ""}
                     </p>
                   ))}
                 </div>

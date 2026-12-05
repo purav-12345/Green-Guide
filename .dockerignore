@@ -1,8 +1,12 @@
 **/node_modules
 **/.next
+**/.vercel
+**/out
+**/portfolio
 **/__pycache__
 **/.private
 **/instance
 **/benchmark-cache
 .git
 **/.env
+**/.env.*

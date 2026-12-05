@@ -37,6 +37,8 @@ POLICY = "equivalent-volume-v1"
 MAJOR = "catalog-run-v1"
 STORE = Path(os.getenv("OBJECT_DIR", str(ROOT / "platform/.private/objects")))
 BUCKET = os.getenv("OBJECT_BUCKET")
+USE_MONGO = os.getenv("OBJECT_STORE") == "mongo"
+OBJECTS = None
 LIMIT = 3
 
 
@@ -76,7 +78,15 @@ def save(kind, content):
     digest = sha(content)
     key = f"{kind}/{digest}"
     target = object_path(key)
-    if BUCKET:
+    if USE_MONGO:
+        if len(content) > 8 * 1024 * 1024:
+            raise ValueError("Object exceeds 8 MiB")
+        OBJECTS.update_one(
+            {"_id": key},
+            {"$setOnInsert": {"content": content, "createdAt": now()}},
+            upsert=True,
+        )
+    elif BUCKET:
         from botocore.exceptions import ClientError
 
         try:
@@ -102,11 +112,15 @@ def save(kind, content):
 
 def read(ref):
     filename = object_path(ref["key"])
-    value = (
-        s3().get_object(Bucket=BUCKET, Key=ref["key"])["Body"].read()
-        if BUCKET
-        else filename.read_bytes()
-    )
+    if USE_MONGO:
+        record = OBJECTS.find_one({"_id": ref["key"]})
+        if not record:
+            raise ValueError("Private object not found")
+        value = record["content"]
+    elif BUCKET:
+        value = s3().get_object(Bucket=BUCKET, Key=ref["key"])["Body"].read()
+    else:
+        value = filename.read_bytes()
     if sha(value) != ref["sha256"]:
         raise ValueError("Private object checksum mismatch")
     return value
@@ -606,6 +620,7 @@ def work(db, job):
 
 
 def main():
+    global OBJECTS
     p = argparse.ArgumentParser()
     p.add_argument("--evaluate", action="store_true")
     p.add_argument("--promote", metavar="RELEASE")
@@ -632,6 +647,8 @@ def main():
         )
     )
     db = client[os.getenv("GREEN_GUIDE_DB", "green_guide")]
+    if USE_MONGO:
+        OBJECTS = db.privateObjects
     if args.evaluate:
         print(dump(evaluate(db, db.settings.find_one({"_id": "catalog"}))).decode())
     elif args.promote:

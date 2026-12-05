@@ -47,7 +47,7 @@ services:
       context: ..
       dockerfile: platform/Node.Dockerfile
       target: web
-    ports: ["${GREEN_GUIDE_HTTP_PORT:-3000}:3000"]
+    ports: ["${GREEN_GUIDE_HTTP_BIND:-127.0.0.1}:${GREEN_GUIDE_HTTP_PORT:-3000}:3000"]
     depends_on: [api]
   worker:
     build:
@@ -67,6 +67,7 @@ services:
     command: ["gunicorn","--chdir","pilot","--bind","0.0.0.0:5101","green_guide.app:create_app()"]
     environment:
       GREEN_GUIDE_WEEKLY_DB: /legacy-data/weekly.sqlite
+      GREEN_GUIDE_SECURE_COOKIE: ${GREEN_GUIDE_SECURE_COOKIE:-0}
     volumes: ["legacy_data:/legacy-data"]
 volumes:
   mongo_data:

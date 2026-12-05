@@ -1,6 +1,8 @@
 import express from "express";
 import { createProxyMiddleware } from "http-proxy-middleware";
 import { timingSafeEqual } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { connect } from "./store.mjs";
 import {
   seedCatalog,
@@ -18,8 +20,8 @@ import {
 } from "./basket.mjs";
 import { enqueue, optimizeJob, upload, jobView } from "./jobs.mjs";
 import { instrument, startTracing, telemetry, shopper } from "./telemetry.mjs";
-import { fail, hash, integer } from "./settings.mjs";
-import { objectDriver, putObject } from "./objects.mjs";
+import { fail, hash, integer, root } from "./settings.mjs";
+import { bindObjects, objectDriver, putObject } from "./objects.mjs";
 
 const exactAdmin = (value) => {
   const secret = process.env.GREEN_GUIDE_OPS_TOKEN;
@@ -34,6 +36,11 @@ function requireAdmin(req) {
     throw fail(403, "Operator credentials required.");
 }
 const app = express();
+const hostedDemo = process.env.GREEN_GUIDE_HOSTED_DEMO === "1";
+const samples = {
+  photo: ["pack-barcode.png", "image/png"],
+  document: ["price-label.pdf", "application/pdf"],
+};
 app.disable("x-powered-by");
 app.use(instrument);
 app.use("/api/v1", (req, res, next) => {
@@ -62,12 +69,61 @@ app.use("/api/v1", (req, res, next) => {
 });
 const context = await connect();
 const { db } = context;
+bindObjects(db);
 if (!(await config(db))) await seedCatalog(db);
+if (hostedDemo)
+  await Promise.all([
+    db
+      .collection("demoLimits")
+      .createIndex({ expiresAt: 1 }, { expireAfterSeconds: 0 }),
+    ...[
+      ["baskets", "updatedAt"],
+      ["jobs", "createdAt"],
+      ["decisions", "at"],
+      ["mutations", "at"],
+      ["outbox", "sentAt"],
+      ["events", "at"],
+    ].map(([collection, field]) =>
+      db
+        .collection(collection)
+        .createIndex({ [field]: 1 }, { expireAfterSeconds: 30 * 86400 }),
+    ),
+  ]);
 const sdk = startTracing();
+if (hostedDemo)
+  app.use("/api/v1", async (req, _res, next) => {
+    if (
+      req.method !== "POST" &&
+      req.path !== "/basket" &&
+      !req.path.startsWith("/compare/")
+    )
+      return next();
+    // Render supplies the rightmost client address. Avoid retaining IP addresses.
+    const ip =
+      req.get("x-forwarded-for")?.split(",").pop().trim() ||
+      req.socket.remoteAddress;
+    const bucket = Math.floor(Date.now() / 60000);
+    const entry = await db
+      .collection("demoLimits")
+      .findOneAndUpdate(
+        { _id: hash(bucket + ":" + ip) },
+        {
+          $inc: { count: 1 },
+          $setOnInsert: { expiresAt: new Date((bucket + 2) * 60000) },
+        },
+        { upsert: true, returnDocument: "after" },
+      );
+    if (entry.count > 90)
+      return next(fail(429, "The demo is busy. Try again in one minute."));
+    next();
+  });
 app.get("/api/v1/health", async (_req, res) => {
   await db.command({ ping: 1 });
   res.json({ ok: true, storage: "MongoDB" });
 });
+app.get("/api/v1/capabilities", (_req, res) =>
+  res.json({ uploads: !hostedDemo, samples: true }),
+);
 app.get("/api/v1/catalog", async (req, res) => {
   const family = String(req.query.family || "");
   if (
@@ -163,8 +219,29 @@ app.post(
       );
   },
 );
+app.post("/api/v1/jobs/sample/:type", async (req, res) => {
+  if (!Object.hasOwn(samples, req.params.type))
+    throw fail(404, "Unknown sample.");
+  const [file, media] = samples[req.params.type];
+  const reference = await putObject(
+    "samples",
+    await readFile(path.join(root, "platform/public/demo", file)),
+  );
+  res.status(202).json(
+    await enqueue(db, {
+      type: req.params.type,
+      owner: await identity(db, req, res),
+      trace: req.telemetry,
+      payload: { reference, media },
+    }),
+  );
+});
 app.post(
   "/api/v1/jobs/:type",
+  (_req, _res, next) =>
+    hostedDemo
+      ? next(fail(403, "Use a sample file in the public demo."))
+      : next(),
   express.raw({ type: ["image/*", "application/pdf"], limit: "8mb" }),
   async (req, res) => {
     if (!["photo", "document"].includes(req.params.type))
@@ -184,12 +261,10 @@ app.post(
   },
 );
 app.get("/api/v1/jobs/:id", async (req, res) => {
-  const job = await db
-    .collection("jobs")
-    .findOne({
-      _id: req.params.id,
-      owner: (await identity(db, req, res, false)) || "invalid",
-    });
+  const job = await db.collection("jobs").findOne({
+    _id: req.params.id,
+    owner: (await identity(db, req, res, false)) || "invalid",
+  });
   if (!job) throw fail(404, "Job unavailable.");
   res.json(jobView(job));
 });
@@ -265,22 +340,20 @@ app.post(
   async (req, res) => {
     requireAdmin(req);
     const catalog = await config(db);
-    res
-      .status(202)
-      .json(
-        await enqueue(db, {
-          type: "evaluate",
-          owner: "operator",
-          trace: req.telemetry,
-          payload: {
-            catalogVersion: catalog.catalogVersion,
-            requestVersion: String(req.body?.requestVersion || "manual").slice(
-              0,
-              100,
-            ),
-          },
-        }),
-      );
+    res.status(202).json(
+      await enqueue(db, {
+        type: "evaluate",
+        owner: "operator",
+        trace: req.telemetry,
+        payload: {
+          catalogVersion: catalog.catalogVersion,
+          requestVersion: String(req.body?.requestVersion || "manual").slice(
+            0,
+            100,
+          ),
+        },
+      }),
+    );
   },
 );
 app.post(
@@ -300,16 +373,14 @@ app.post(
       "datasets",
       Buffer.from(JSON.stringify(document)),
     );
-    res
-      .status(202)
-      .json(
-        await enqueue(db, {
-          type: "import_offers",
-          owner: "operator",
-          trace: req.telemetry,
-          payload: { reference },
-        }),
-      );
+    res.status(202).json(
+      await enqueue(db, {
+        type: "import_offers",
+        owner: "operator",
+        trace: req.telemetry,
+        payload: { reference },
+      }),
+    );
   },
 );
 app.get("/api/v1/operator/jobs", async (req, res) => {
@@ -349,6 +420,13 @@ if (legacy) {
     }),
   );
 }
+if (hostedDemo)
+  app.get(["/weekly", "/tools"], (_req, res) => {
+    res.redirect(303, "https://purav-12345.github.io/Green-Guide/#walkthrough");
+  });
+if (process.env.GREEN_GUIDE_STATIC_DIR) {
+  app.use(express.static(process.env.GREEN_GUIDE_STATIC_DIR));
+}
 app.use((_req, res) =>
   res.status(404).json({ error: "Page or API route not found." }),
 );
@@ -362,19 +440,17 @@ app.use((error, req, res, _next) => {
         message: error.message,
       }),
     );
-  res
-    .status(status)
-    .json({
-      error:
-        status >= 500
-          ? "The service could not complete this request."
-          : error.message,
-      details: error.details,
-      request: req.telemetry?.id,
-    });
+  res.status(status).json({
+    error:
+      status >= 500
+        ? "The service could not complete this request."
+        : error.message,
+    details: error.details,
+    request: req.telemetry?.id,
+  });
 });
 const server = app.listen(
-  Number(process.env.API_PORT || 5100),
+  Number(process.env.API_PORT || process.env.PORT || 5100),
   process.env.API_HOST || "127.0.0.1",
   () => console.log("Green Guide Express API is ready"),
 );
