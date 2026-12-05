@@ -1,3 +1,4 @@
+import { Accounts } from "./account";
 import "@fontsource-variable/manrope";
 import "@fontsource-variable/fraunces";
 import "./styles.css";
@@ -10,7 +11,7 @@ export const metadata = {
 export default function Layout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body><Accounts>{children}</Accounts></body>
     </html>
   );
 }

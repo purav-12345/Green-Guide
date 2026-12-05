@@ -1,3 +1,4 @@
+import { accountKey, bridgeWeekly } from "./accounts.mjs";
 import { impactBands, seedImpact } from "./impact.mjs";
 import express from "express";
 import { createProxyMiddleware } from "http-proxy-middleware";
@@ -124,7 +125,7 @@ app.get("/api/v1/health", async (_req, res) => {
   res.json({ ok: true, storage: "MongoDB" });
 });
 app.get("/api/v1/capabilities", (_req, res) =>
-  res.json({ uploads: !hostedDemo, samples: true }),
+  res.json({ uploads: !hostedDemo, samples: true, clerkPublishableKey: accountKey }),
 );
 app.get("/api/v1/catalog", async (req, res) => {
   const family = String(req.query.family || "");
@@ -411,6 +412,8 @@ app.get("/api/v1/operator/assets/:key", async (req, res) => {
 });
 const legacy = process.env.LEGACY_PILOT_URL;
 if (legacy) {
+  app.post("/api/weekly/account", (_req, _res, next) => next(fail(410, "Use Clerk sign-in to sync your weekly list.")));
+  app.use(bridgeWeekly);
   app.use(
     createProxyMiddleware({
       target: legacy,

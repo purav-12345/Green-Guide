@@ -1,8 +1,11 @@
+import { clerkOwner } from "./accounts.mjs";
 import { hash, fail, integer, policy, token } from "./settings.mjs";
 import { currentOffers, config, view, comparable } from "./catalog.mjs";
 import { transaction } from "./store.mjs";
 
 export async function identity(db, req, res, create = true) {
+  const account = await clerkOwner(req, { strict: true });
+  if (account) return account;
   const existing = req.headers.cookie?.match(
     /(?:^|;\s*)gg_platform=([a-zA-Z0-9_-]{32})(?:;|$)/,
   )?.[1];
