@@ -1,37 +1,27 @@
 """Evaluate exact displayed EUR price values on public annotated price-tag photos."""
 import json
-from urllib.parse import urlsplit
 from green_guide.evidence import run_upload, factors
 from green_guide.catalog import products
 from public_assets import rows, asset, ROOT
 
 
 def benchmark():
-    repository = "openfoodfacts/price-tag-extraction"
+    manifest = json.loads((ROOT / "data/price_tag_benchmark.json").read_text())
+    fixtures = manifest["cases"]
+    available = {row["row_idx"]: row["row"] for row in rows(manifest["repository"], manifest["split"])}
     sample = []
-    for item in rows(repository, "train"):
-        raw = item["row"]
-        if not raw.get("output"):
-            continue
-        output = json.loads(raw["output"]) if isinstance(raw["output"], str) else raw["output"]
-        target = {round(entry["price"] * 100) for entry in output.get("prices", [])
-                  if entry.get("currency") == "EUR" and not entry.get("uncertain")}
-        if not target:
-            continue
-        url = raw["image"]["src"]
-        image, checksum = asset("price-tags", raw["image_id"], url)
+    for fixture in fixtures:
+        raw = available[fixture["row"]]
+        if str(raw["image_id"]) != str(fixture["image_id"]):
+            raise ValueError("Public price-tag row identities changed.")
+        image, checksum = asset("price-tags", raw["image_id"], raw["image"]["src"])
+        if checksum != fixture["sha256"]:
+            raise ValueError("Public price-tag image checksum changed.")
         claims = run_upload(image)["claims"]
         predicted = {c["value"] for c in claims if c["field"] == "observed_price"}
         candidates = predicted | {c["value"] for c in claims if c["field"] == "price_candidate"}
-        sample.append({"row": item["row_idx"], "image_id": raw["image_id"],
-                       "source": urlsplit(url)._replace(query="").geturl(), "sha256": checksum,
-                       "expected_eur_cents": sorted(target), "predicted_eur_cents": sorted(predicted), "review_candidates": sorted(candidates)})
-        if len(sample) == 12:
-            break
-    (ROOT / "data/price_tag_benchmark.json").write_text(json.dumps(
-        {"repository": repository, "split": "train", "selection": "first 12 EUR-tag rows among rows 0 through 29",
-         "cases": [{k: v for k, v in case.items() if k not in {"predicted_eur_cents", "review_candidates"}} for case in sample]},
-        indent=2) + "\n")
+        sample.append({**fixture, "predicted_eur_cents": sorted(predicted),
+                       "review_candidates": sorted(candidates)})
     hits = sum(len(set(s["expected_eur_cents"]) & set(s["predicted_eur_cents"])) for s in sample)
     predicted = sum(len(s["predicted_eur_cents"]) for s in sample)
     expected = sum(len(s["expected_eur_cents"]) for s in sample)

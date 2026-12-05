@@ -1,56 +1,31 @@
 """Measure public receipt totals separately from synthetic catalog-line matching."""
 import json
-import random
-from urllib.parse import urlsplit
 
 from green_guide._ocr import open_image, read_lines
-from green_guide.catalog import DATA, family, location, offers, products
+from green_guide.catalog import DATA, location
 from green_guide.receipt import receipt_total, run
 from public_assets import asset, rows
 
 
-def integer(value):
-    return int("".join(char for char in value if char.isdigit()))
-
 
 def benchmark():
+    manifest = json.loads((DATA / "receipt_benchmark.json").read_text())
+    corpus = manifest["cord"]
     repository = "naver-clova-ix/cord-v2"
+    available = {row["row_idx"]: row["row"] for row in rows(repository, corpus["split"], length=12)}
     cases = []
-    for item in rows(repository, "test", length=12):
-        row = item["row"]
-        expected = json.loads(row["ground_truth"])["gt_parse"].get("total", {}).get("total_price")
-        if not expected:
-            continue
-        url = row["image"]["src"]
-        image, sha = asset("cord-test", item["row_idx"], url)
+    for fixture in corpus["cases"]:
+        url = available[fixture["row"]]["image"]["src"]
+        image, sha = asset("cord-test", fixture["row"], url)
+        if sha != fixture["image_sha256"]:
+            raise ValueError("Public CORD image checksum changed.")
         predicted = receipt_total([line["text"] for line in read_lines(open_image(image))], "IDR")
-        cases.append({"row": item["row_idx"], "expected_idr": integer(expected), "predicted_idr": predicted,
-                      "image_sha256": sha, "source": urlsplit(url)._replace(query="").geturl()})
-    randomizer = random.Random(66)
-    store = location()
-    catalog = sorted(code for code, loc in offers() if loc == store and family(products()[code]))
+        cases.append({**fixture, "predicted_idr": predicted})
     synthetic = []
-    for i in range(18):
-        planned = randomizer.sample(catalog, 4)
-        chosen = randomizer.sample(planned, 3)
-        abbreviate = i % 3 != 0
-        lines = []
-        for code in chosen:
-            name = products()[code]["name"]
-            label = " ".join(word[:6] for word in name.split()) if abbreviate else name
-            cents = offers()[code, store]["cents"]
-            lines.append(f"{label} {cents / 100:.2f}")
-        lines.append("UNRELATED FLOWER 1.99")
-        expected = chosen + [None]
-        actual = run({"lines": lines, "planned": planned, "location": store})
+    for case in manifest["synthetic"]:
+        actual = run({"lines": case["lines"], "planned": case["planned"], "location": location()})
         predictions = [row["suggested"]["code"] if row["suggested"] else None for row in actual["rows"]]
-        synthetic.append({"lines": lines, "planned": planned, "expected": expected, "predictions": predictions})
-    (DATA / "receipt_benchmark.json").write_text(json.dumps({
-        "cord": {"source": f"https://huggingface.co/datasets/{repository}/tree/7f0115a4b758a71d6473b8d085751692da2fef98",
-                 "split": "test", "license": "CC BY 4.0", "cases": [
-                     {k: v for k, v in c.items() if k != "predicted_idr"} for c in cases]},
-        "synthetic": [{k: v for k, v in c.items() if k != "predictions"} for c in synthetic],
-    }, ensure_ascii=False, indent=2) + "\n")
+        synthetic.append({**case, "predictions": predictions})
     records = [pair for case in synthetic for pair in zip(case["expected"], case["predictions"], strict=True)]
     correct = sum(a is not None and a == b for a, b in records)
     expected_count = sum(a is not None for a, _ in records)
