@@ -1,0 +1,8 @@
+**/node_modules
+**/.next
+**/__pycache__
+**/.private
+**/instance
+**/benchmark-cache
+.git
+**/.env

@@ -1,0 +1,74 @@
+services:
+  mongo:
+    image: mongo:7.0
+    command: ["--replSet","rs0","--oplogSize","64","--bind_ip_all"]
+    volumes: ["mongo_data:/data/db"]
+    ulimits:
+      core: 0
+    healthcheck:
+      test: ["CMD","mongosh","--quiet","--eval","db.adminCommand({ping:1}).ok"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  mongo-init:
+    image: mongo:7.0
+    depends_on:
+      mongo:
+        condition: service_healthy
+    entrypoint: ["mongosh","mongodb://mongo:27017","--quiet","--eval","try { rs.status() } catch (_) { rs.initiate({_id:'rs0',members:[{_id:0,host:'mongo:27017'}]}) }; while (!db.hello().isWritablePrimary) { sleep(1000) }"]
+  api:
+    build:
+      context: ..
+      dockerfile: platform/Node.Dockerfile
+      target: api
+    command: ["npm","run","api"]
+    environment: &server
+      MONGO_URL: mongodb://mongo:27017/?replicaSet=rs0
+      OBJECT_DIR: /private/objects
+      OBJECT_BUCKET: ${OBJECT_BUCKET:-}
+      OBJECT_ENDPOINT: ${OBJECT_ENDPOINT:-}
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      GREEN_GUIDE_OPS_TOKEN: ${GREEN_GUIDE_OPS_TOKEN:-}
+      GREEN_GUIDE_SECURE_COOKIE: ${GREEN_GUIDE_SECURE_COOKIE:-0}
+      GREEN_GUIDE_PUBLIC_HOST: ${GREEN_GUIDE_PUBLIC_HOST:-}
+      OTEL_LOG_SPANS: ${OTEL_LOG_SPANS:-0}
+      OTEL_TRACES_EXPORTER: ${OTEL_TRACES_EXPORTER:-none}
+      OTEL_EXPORTER_OTLP_PROTOCOL: ${OTEL_EXPORTER_OTLP_PROTOCOL:-http/protobuf}
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+      OTEL_METRICS_EXPORTER: none
+      LEGACY_PILOT_URL: http://legacy:5101
+      API_HOST: 0.0.0.0
+    volumes: ["objects:/private/objects"]
+    depends_on:
+      mongo-init:
+        condition: service_completed_successfully
+  web:
+    build:
+      context: ..
+      dockerfile: platform/Node.Dockerfile
+      target: web
+    ports: ["${GREEN_GUIDE_HTTP_PORT:-3000}:3000"]
+    depends_on: [api]
+  worker:
+    build:
+      context: ..
+      dockerfile: platform/Python.Dockerfile
+    command: ["python","platform/worker.py"]
+    environment:
+      <<: *server
+    volumes: ["objects:/private/objects"]
+    depends_on:
+      mongo-init:
+        condition: service_completed_successfully
+  legacy:
+    build:
+      context: ..
+      dockerfile: platform/Python.Dockerfile
+    command: ["gunicorn","--chdir","pilot","--bind","0.0.0.0:5101","green_guide.app:create_app()"]
+    environment:
+      GREEN_GUIDE_WEEKLY_DB: /legacy-data/weekly.sqlite
+    volumes: ["legacy_data:/legacy-data"]
+volumes:
+  mongo_data:
+  objects:
+  legacy_data:
