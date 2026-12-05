@@ -54,3 +54,11 @@ Run `PYTHONPATH=. python tools/bench_genie.py`. See [authored query cases](data/
 The receipt tool accepts EUR receipt lines or an image processed with local OCR. It ranks candidate products from the planned basket using printed product codes, label similarity and observed prices, then enforces planned quantities with global assignment. Users can inspect and confirm matches on the screen. Uploaded content is processed in memory. The application does not store receipt images or issue purchase confirmations to external systems.
 
 Run `PYTHONPATH=. python tools/bench_receipt.py`. The public CORD checksum manifest covers receipt-total OCR. Seeded abbreviated receipt lines exercise barcode suggestions against the frozen grocery catalog. This is an independent synthetic assignment check and not a test of live purchase conversion. See [benchmark cases](data/receipt_benchmark.json) and [measured results](reports/receipt.json).
+
+## Catalog review prioritization
+
+The review tool chooses cases using marginal distinct decisions covered per estimated reviewer minute. You can supply task kind, product key, opaque blocked-decision IDs and a fixability estimate. The replay benchmark masks variants and compares FIFO, frequency and marginal coverage on a 35-minute simulated budget. Its future counts use later public price observations as a demand proxy.
+
+Run `PYTHONPATH=. python tools/bench_review.py`. See [replay data](data/review_replay.json) and [measured results](reports/review.json). The local reviewer label store supports retriable submissions and JSON Lines export. Record labels with `python tools/review_data.py record REVIEW_ID TASK_ID resolved` and export with `python tools/review_data.py export`. It is private by default under the ignored `benchmark-cache/` folder. Training and promotion can consume the exported labels as a later offline step.
+
+[Read the consolidated interpretation and benchmark limits](reports/README.md).
