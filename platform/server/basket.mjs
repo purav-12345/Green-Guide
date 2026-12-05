@@ -18,13 +18,11 @@ export async function identity(db, req, res, create = true) {
   if (!create) return null;
   const secret = token(),
     owner = token();
-  await db
-    .collection("sessions")
-    .insertOne({
-      _id: hash(secret),
-      owner,
-      expiresAt: new Date(Date.now() + 30 * 86400000),
-    });
+  await db.collection("sessions").insertOne({
+    _id: hash(secret),
+    owner,
+    expiresAt: new Date(Date.now() + 30 * 86400000),
+  });
   const secure = process.env.GREEN_GUIDE_SECURE_COOKIE === "1" || req.secure;
   res.cookie("gg_platform", secret, {
     httpOnly: true,
@@ -210,31 +208,27 @@ export async function mutateBasket({ db, client }, owner, input, key, trace) {
       updatedAt: new Date(),
     };
     // Matching revision plus the transaction prevents concurrent basket edits and their events from diverging.
-    await db
-      .collection("baskets")
-      .replaceOne(
-        {
-          _id: owner,
-          ...(basket.revision ? { revision: basket.revision } : {}),
-        },
-        next,
-        { upsert: !basket.revision, session },
-      );
+    await db.collection("baskets").replaceOne(
+      {
+        _id: owner,
+        ...(basket.revision ? { revision: basket.revision } : {}),
+      },
+      next,
+      { upsert: !basket.revision, session },
+    );
     const result = publicBasket(next);
-    await db
-      .collection("outbox")
-      .insertOne(
-        {
-          _id: eventId,
-          owner,
-          kind: input.action,
-          at: new Date(),
-          trace,
-          revision: next.revision,
-          total: result.total,
-        },
-        { session },
-      );
+    await db.collection("outbox").insertOne(
+      {
+        _id: eventId,
+        owner,
+        kind: input.action,
+        at: new Date(),
+        trace,
+        revision: next.revision,
+        total: result.total,
+      },
+      { session },
+    );
     await receipts.insertOne(
       { _id: eventId, fingerprint, result, at: new Date() },
       { session },
@@ -269,20 +263,18 @@ export async function handoff(context, owner, revision, trace) {
       });
     }
     const id = token();
-    await db
-      .collection("outbox")
-      .insertOne(
-        {
-          _id: id,
-          owner,
-          kind: "handoff",
-          at: new Date(),
-          trace,
-          revision,
-          total: total(basket.lines),
-        },
-        { session },
-      );
+    await db.collection("outbox").insertOne(
+      {
+        _id: id,
+        owner,
+        kind: "handoff",
+        at: new Date(),
+        trace,
+        revision,
+        total: total(basket.lines),
+      },
+      { session },
+    );
     return {
       id,
       items,
@@ -293,26 +285,24 @@ export async function handoff(context, owner, revision, trace) {
 }
 export async function compareDecision(db, owner, result, trace) {
   if (!owner) return;
-  await db
-    .collection("decisions")
-    .insertOne({
-      owner,
-      at: new Date(),
-      trace,
-      policy,
-      release: result.release,
-      comparison: result.id,
-      place: result.place,
-      original: {
-        code: result.original.code,
-        offer: result.original.offer?._id,
-        evidence: result.assessment?._id,
-      },
-      candidates: result.candidates.map((r) => ({
-        code: r.code,
-        offer: r.offer?._id,
-        evidence: r.assessment?._id,
-        reason: r.reason,
-      })),
-    });
+  await db.collection("decisions").insertOne({
+    owner,
+    at: new Date(),
+    trace,
+    policy,
+    release: result.release,
+    comparison: result.id,
+    place: result.place,
+    original: {
+      code: result.original.code,
+      offer: result.original.offer?._id,
+      evidence: result.assessment?._id,
+    },
+    candidates: result.candidates.map((r) => ({
+      code: r.code,
+      offer: r.offer?._id,
+      evidence: r.assessment?._id,
+      reason: r.reason,
+    })),
+  });
 }

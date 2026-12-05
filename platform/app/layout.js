@@ -11,7 +11,9 @@ export const metadata = {
 export default function Layout({ children }) {
   return (
     <html lang="en">
-      <body><Accounts>{children}</Accounts></body>
+      <body>
+        <Accounts>{children}</Accounts>
+      </body>
     </html>
   );
 }

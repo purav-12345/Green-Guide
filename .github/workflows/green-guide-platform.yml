@@ -32,6 +32,7 @@ jobs:
       - run: pip install -r pilot/requirements.txt -r platform/worker_requirements.txt
       - run: PYTHONPATH=pilot python -m unittest discover -s pilot/tests
       - run: python -m py_compile platform/worker.py
+      - run: PYTHONPATH=platform python -m unittest discover -s platform/tests -p test_recommender.py
       - name: Start MongoDB replica set
         run: |
           docker run -d --name green-guide-ci -p 127.0.0.1:27017:27017 mongo:7.0 --replSet rs0 --bind_ip_all

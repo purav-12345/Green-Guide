@@ -99,10 +99,16 @@ export function Header({ basket, onBasket }) {
         <nav className="primary" aria-label="Primary">
           <a href="/#discover">Explore</a>
           <a href="/weekly">Weekly shop</a>
-          <a href="/architecture">How it works</a>
-          <a href="/profile">My preferences</a>
-          <a href="/my-impact">My impact</a>
-          <a href="/news">Reading room</a>
+          <details className="shop-menu">
+            <summary>Explore more</summary>
+            <div>
+              <a href="/profile">My preferences</a>
+              <a href="/my-impact">My impact</a>
+              <a href="/leaderboard">Leaderboard</a>
+              <a href="/news">Reading room</a>
+              <a href="/architecture">How it works</a>
+            </div>
+          </details>
           <AccountButton />
         </nav>
         {onBasket ? (
@@ -154,7 +160,11 @@ function ProductCard({ product, onCompare, onAdd, busy }) {
         <p className="product-brand">{product.brand || "Grocery catalog"}</p>
         <h3>{names(product.name)}</h3>
         <p className="product-size">{product.quantity || "Size not stated"}</p>
-        {product.impact && <p className="impact-chip">Demo impact · {product.impact.score}/100</p>}
+        {product.impact && (
+          <p className="impact-chip">
+            Demo impact · {product.impact.score}/100
+          </p>
+        )}
         <div className="product-price">
           {product.offer ? (
             <>
@@ -224,9 +234,18 @@ export default function Storefront() {
     };
   }, [userId]);
   useEffect(() => {
+    const code = new URLSearchParams(window.location.search).get("product");
+    if (code && /^\d{8,14}$/.test(code)) void compare(code);
+  }, []);
+  useEffect(() => {
     let expired = false;
     setLoading(true);
-    const params = new URLSearchParams({ limit: "48", q: search, family, impact });
+    const params = new URLSearchParams({
+      limit: "48",
+      q: search,
+      family,
+      impact,
+    });
     api("/catalog?" + params)
       .then((data) => {
         if (!expired) setCatalog(data.products);
@@ -534,10 +553,22 @@ export default function Storefront() {
             )}
           </div>
           <div className="impact-controls">
-            <label>Environmental impact (demo) <select value={impact} onChange={(event) => setImpact(event.target.value)}>
-              <option value="">Any score</option><option value="lower">Lower (15–39)</option><option value="moderate">Moderate (40–64)</option><option value="higher">Higher (65–90)</option>
-            </select></label>
-            <small>Simulated scores for exploring the filter. Lower means less impact in the demo.</small>
+            <label>
+              Environmental impact (demo){" "}
+              <select
+                value={impact}
+                onChange={(event) => setImpact(event.target.value)}
+              >
+                <option value="">Any score</option>
+                <option value="lower">Lower (15–39)</option>
+                <option value="moderate">Moderate (40–64)</option>
+                <option value="higher">Higher (65–90)</option>
+              </select>
+            </label>
+            <small>
+              Simulated scores for exploring the filter. Lower means less impact
+              in the demo.
+            </small>
           </div>
           {!drawer && notice && (
             <p className="inline-status" role="status">
@@ -557,7 +588,14 @@ export default function Storefront() {
                   />
                 ))}
           </div>
-          {!loading && !family && !search && !impact && catalog.length > 8 && <button className="secondary-button catalog-more" onClick={() => setShowMore((value) => !value)}>{showMore ? "Show fewer products" : "Show more products"}</button>}
+          {!loading && !family && !search && !impact && catalog.length > 8 && (
+            <button
+              className="secondary-button catalog-more"
+              onClick={() => setShowMore((value) => !value)}
+            >
+              {showMore ? "Show fewer products" : "Show more products"}
+            </button>
+          )}
           {!loading && !products.length && (
             <div className="empty">
               <Search size={28} />
@@ -593,11 +631,17 @@ export default function Storefront() {
         <div className="wrap footer-flex">
           <Logo />
           <div>
-            <a href="/architecture">How it works</a>
-          <a href="/profile">My preferences</a>
-          <a href="/my-impact">My impact</a>
-          <a href="/news">Reading room</a>
-          <AccountButton />
+            <details className="shop-menu">
+              <summary>Explore more</summary>
+              <div>
+                <a href="/profile">My preferences</a>
+                <a href="/my-impact">My impact</a>
+                <a href="/leaderboard">Leaderboard</a>
+                <a href="/news">Reading room</a>
+                <a href="/architecture">How it works</a>
+              </div>
+            </details>
+            <AccountButton />
             <a href="/operations">Service status</a>
             <a
               href="https://openfoodfacts.github.io/open-prices/guides/data/"
@@ -650,8 +694,26 @@ export default function Storefront() {
                   onAdd={add}
                   busy={busy || !ready}
                 />
+                <button
+                  type="button"
+                  className="secondary-button"
+                  onClick={async () => {
+                    try {
+                      await send("/interactions/favorite", {
+                        code: comparison.original.code,
+                      });
+                      setNotice("Favorite saved for recommendations.");
+                    } catch (error) {
+                      setNotice(error.message);
+                    }
+                  }}
+                >
+                  Save as favorite
+                </button>
                 <ProductFootprint footprint={comparison.original.footprint} />
-                {comparison.lifecycle && <LifecycleChart stages={comparison.lifecycle} />}
+                {comparison.lifecycle && (
+                  <LifecycleChart stages={comparison.lifecycle} />
+                )}
                 {comparison.assessment && (
                   <div className="source-card">
                     <strong>Category estimate</strong>
@@ -997,16 +1059,37 @@ function CompareLine({ item, onAdd, busy, swap }) {
 }
 
 function ProductFootprint({ footprint }) {
-  if (!footprint) return <p className="subtle">Pack footprint unavailable. Pack volume is required.</p>;
-  const format = value => new Intl.NumberFormat("en", { maximumFractionDigits: 2 }).format(value);
-  return <section className="source-card" aria-label="Product footprint">
-    <strong>Product footprint · Simulated</strong>
-    <dl className="footprint-grid">
-      <div><dt>Climate impact</dt><dd>{format(footprint.pack.carbonGrams / 1000)} kg CO₂e / pack</dd>
-        <small>{format(footprint.perLitre.carbonGrams / 1000)} kg CO₂e / L</small></div>
-      <div><dt>Water use</dt><dd>{format(footprint.pack.waterMl / 1000)} L / pack</dd>
-        <small>{format(footprint.perLitre.waterMl / 1000)} L / L of product</small></div>
-    </dl>
-    <p>Generated for this demo. These pack values are illustrative and should not be used to compare brands in the real world.</p>
-  </section>;
+  if (!footprint)
+    return (
+      <p className="subtle">
+        Pack footprint unavailable. Pack volume is required.
+      </p>
+    );
+  const format = (value) =>
+    new Intl.NumberFormat("en", { maximumFractionDigits: 2 }).format(value);
+  return (
+    <section className="source-card" aria-label="Product footprint">
+      <strong>Product footprint · Simulated</strong>
+      <dl className="footprint-grid">
+        <div>
+          <dt>Climate impact</dt>
+          <dd>{format(footprint.pack.carbonGrams / 1000)} kg CO₂e / pack</dd>
+          <small>
+            {format(footprint.perLitre.carbonGrams / 1000)} kg CO₂e / L
+          </small>
+        </div>
+        <div>
+          <dt>Water use</dt>
+          <dd>{format(footprint.pack.waterMl / 1000)} L / pack</dd>
+          <small>
+            {format(footprint.perLitre.waterMl / 1000)} L / L of product
+          </small>
+        </div>
+      </dl>
+      <p>
+        Generated for this demo. These pack values are illustrative and should
+        not be used to compare brands in the real world.
+      </p>
+    </section>
+  );
 }

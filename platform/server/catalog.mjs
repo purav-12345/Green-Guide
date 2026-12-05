@@ -134,18 +134,16 @@ export async function seedCatalog(db) {
       { $setOnInsert: manifest },
       { upsert: true },
     );
-  await db
-    .collection("settings")
-    .updateOne(
-      { _id: "catalog" },
-      {
-        $setOnInsert: {
-          catalogVersion,
-          location: data.manifest.default_location,
-        },
+  await db.collection("settings").updateOne(
+    { _id: "catalog" },
+    {
+      $setOnInsert: {
+        catalogVersion,
+        location: data.manifest.default_location,
       },
-      { upsert: true },
-    );
+    },
+    { upsert: true },
+  );
   return manifest;
 }
 export const config = (db) =>
@@ -207,7 +205,11 @@ export async function search(
   db,
   { query = "", family, impact, limit = 18, where } = {},
 ) {
-  const match = { listed: true, ...(family ? { family } : {}), ...(impact ? { "impact.band": impact } : {}) };
+  const match = {
+    listed: true,
+    ...(family ? { family } : {}),
+    ...(impact ? { "impact.band": impact } : {}),
+  };
   const safe = normalize(query).slice(0, 120),
     c = db.collection("variants");
   let rows;
@@ -270,19 +272,17 @@ export async function alternatives(
       .collection("features")
       .findOne({ release: stage.release, code }, { timeoutMS: 150 })
       .then((shadow) =>
-        db
-          .collection("releaseObservations")
-          .updateOne(
-            { _id: stage.release },
-            {
-              $inc: {
-                comparisons: 1,
-                candidateCoverage: shadow?.candidates.length ? 1 : 0,
-                lookupMilliseconds: Date.now() - started,
-              },
+        db.collection("releaseObservations").updateOne(
+          { _id: stage.release },
+          {
+            $inc: {
+              comparisons: 1,
+              candidateCoverage: shadow?.candidates.length ? 1 : 0,
+              lookupMilliseconds: Date.now() - started,
             },
-            { upsert: true, timeoutMS: 150 },
-          ),
+          },
+          { upsert: true, timeoutMS: 150 },
+        ),
       )
       .catch((error) =>
         console.warn(
