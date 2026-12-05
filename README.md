@@ -6,9 +6,39 @@
 
 *Technovate 2.0 · Team PyCharmers · Hackathon prototype (2024)*
 
-![Python](https://img.shields.io/badge/Python-ML-3776AB?logo=python&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs) ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-Recommendations-000000?logo=flask)
+![Python](https://img.shields.io/badge/Python-ML-3776AB?logo=python&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs) ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-Weekly%20workspace-000000?logo=flask) ![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 
 Green Guide helps shoppers explore the environmental implications of everyday products. It combines a sustainability-oriented product catalog, lifecycle impact visualization, cart-level footprint analysis, personalized recommendation experiments, and a conversational assistant called **Green Genie**.
+
+## Run the storefront with Docker
+
+The current storefront is on the [`green-guide/storefront-platform` branch](https://github.com/purav-12345/Green-Guide/tree/green-guide/storefront-platform). Install [Docker Desktop](https://docs.docker.com/get-docker/) on Windows or macOS, or Docker Engine with the [Compose plugin](https://docs.docker.com/compose/install/linux/) on Linux. Start Docker, then run these commands in PowerShell or a terminal:
+
+```sh
+git clone --branch green-guide/storefront-platform https://github.com/purav-12345/Green-Guide.git
+cd Green-Guide
+docker compose -f platform/compose.yaml up -d --build
+docker compose -f platform/compose.yaml ps -a
+```
+
+If you already have the repository, switch to `green-guide/storefront-platform` and pull the latest changes, then run the Compose commands from the repository root. Open [http://127.0.0.1:3000](http://127.0.0.1:3000) and check [API health](http://127.0.0.1:3000/api/v1/health) if the page is still loading. The one-time `mongo-init` container exits with code `0` once MongoDB is ready. The API seeds the bundled catalog automatically. Guest shopping works with Docker alone. Use the [Clerk setup guide](https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/deploy/README.md#clerk-sign-in) if you want to enable account sign-in.
+
+If port `3000` is in use or reserved, switch to `3001`. In PowerShell, run `$env:GREEN_GUIDE_HTTP_PORT = "3001"` before the `up` command. In Bash or Zsh, run `export GREEN_GUIDE_HTTP_PORT=3001`. Then open [http://127.0.0.1:3001](http://127.0.0.1:3001).
+
+### Storefront technology stack
+
+| Compose service | Technology | Role |
+| --- | --- | --- |
+| `web` | Next.js and React | Storefront and the entry point for browser requests |
+| `api` | Node.js and Express | Catalog, basket, comparison, and job APIs |
+| `worker` | Python, Tesseract, OR-Tools, and NumPy | Document and photo processing, basket optimization, and recommendations |
+| `legacy` | Flask, Gunicorn, and SQLite | Weekly shopping, pantry, and purchase history |
+| `mongo` and `mongo-init` | MongoDB 7 | Database and one-time replica set initialization |
+| Containerization | Docker and Docker Compose v2 | Image builds, service networking, startup dependencies, and persistent volumes |
+
+Compose publishes only the storefront port, bound to loopback by default. For startup issues, run `docker compose -f platform/compose.yaml logs --tail=100 web api worker`. Stop the stack with `docker compose -f platform/compose.yaml down`. This keeps the named volumes for MongoDB, weekly workspace data, and private objects. See the [Compose file](https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/compose.yaml) and [deployment guide](https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/deploy/README.md) for sharing the app.
+
+The sections below document the original hackathon prototype.
 
 ## Why Green Guide?
 
@@ -132,7 +162,7 @@ The dashboard API separately sums carbon footprint, water footprint and impact s
 
 *Counts calculated directly from the backend CSV; these are dataset records, not live users or transactions. The two catalog CSVs use different score scales and should not be combined without reconciliation. Dataset provenance and validation are not documented in the supplied repository.*
 
-## Technology stack
+## Original prototype technology stack
 
 | Layer | Technologies |
 |---|---|
@@ -169,7 +199,7 @@ The dashboard API separately sums carbon footprint, water footprint and impact s
 └── output.json
 ```
 
-## Getting started
+## Original prototype setup
 
 > **Important:** Before making this repository public or running it, rotate the embedded MongoDB credential and third-party keys, remove them from source and Git history, and configure your own services. The uploaded prototype is not ready for production deployment.
 
