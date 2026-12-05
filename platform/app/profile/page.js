@@ -65,6 +65,8 @@ export default function Profile() {
       </fieldset>
       <fieldset><legend>Privacy</legend>
         <label><input type="checkbox" checked={profile.personalization} onChange={event => setProfile({ ...profile, personalization:event.target.checked })} /> Use my browsing and basket activity to personalize recommendations</label>
+        {profile.signedIn ? <label><input type="checkbox" checked={profile.leaderboard} onChange={event => setProfile({ ...profile, leaderboard:event.target.checked })} /> Include my current basket’s demo score on the public leaderboard under a generated alias</label>
+          : <p>Sign in to opt into the leaderboard.</p>}
       </fieldset>
       <button disabled={pending} className="primary-button">{pending ? "Saving…" : "Save preferences"}</button>
     </form> : !status && <p>Loading preferences…</p>}

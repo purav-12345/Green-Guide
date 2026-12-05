@@ -24,7 +24,7 @@ export default function MyImpact() {
 
   const highest = Math.max(1, ...(data?.activity || []).map(item => item.edits + item.handoffs));
   return <><Header /><main className="wrap personal-page">
-    <h1>My sustainability activity</h1><p>Review your shopping activity and explore the simulated footprint of your current basket.</p>
+    <h1>My sustainability activity</h1><a href="/leaderboard">Explore the demo eco-score leaderboard</a><p>Review your shopping activity and explore the simulated footprint of your current basket.</p>
     {error ? <p role="alert">{error}</p> : data ? <>
       <section aria-labelledby="basket-scenario"><h2 id="basket-scenario">Basket footprint scenario</h2>
         <span className="impact-chip">Simulated · per planned basket</span>
