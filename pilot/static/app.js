@@ -35,7 +35,14 @@ function select(feature) {
     button.setAttribute("aria-pressed", String(button.dataset.feature === feature.id));
   }
   byId("description").textContent = feature.description;
-  byId("payload").value = JSON.stringify(feature.example, null, 2);
+  let request = feature.example;
+  if (feature.id === "optimize") {
+    try {
+      const saved = JSON.parse(localStorage.getItem("green-guide-basket") || "null");
+      if (saved?.lines?.length) request = saved;
+    } catch {}
+  }
+  byId("payload").value = JSON.stringify(request, null, 2);
   byId("upload").hidden = !feature.upload;
   byId("image").value = "";
   byId("summary").replaceChildren();
@@ -92,6 +99,28 @@ form.addEventListener("submit", async event => {
         if (candidate.product || candidate.code) addProduct(byId("summary"), candidate.product || candidate, true);
       }
       byId("status").textContent = data.summary || "Result ready.";
+      if (selection.id === "optimize" && data.lines?.length) {
+        const heading = document.createElement("p");
+        heading.textContent = `Proposed basket: ${price(data.cost_cents)} · ${data.changes} changes`;
+        byId("summary").append(heading);
+        for (const line of data.lines) addProduct(byId("summary"), line.product, false);
+        const save = document.createElement("button");
+        save.type = "button";
+        save.textContent = "Save proposal on this device";
+        save.addEventListener("click", () => {
+          const request = {
+            lines: data.lines.map(line => ({code: line.product.code, millilitres: line.millilitres})),
+            goal: "lowest_cost", location: data.location, max_cents: data.cost_cents,
+          };
+          try {
+            localStorage.setItem("green-guide-basket", JSON.stringify(request));
+            byId("status").textContent = "Proposal saved on this device.";
+          } catch {
+            byId("status").textContent = "This browser could not save the proposal.";
+          }
+        });
+        byId("summary").append(save);
+      }
     }
   } catch (error) {
     byId("status").textContent = error.message;

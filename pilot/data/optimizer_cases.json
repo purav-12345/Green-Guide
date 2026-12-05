@@ -1,0 +1,1325 @@
+{
+  "seed": 42,
+  "cases": [
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707105637",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3229820796550",
+          "millilitres": 750,
+          "locked": true
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 234
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707117203",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820019611",
+          "millilitres": 750,
+          "locked": true
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 366
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095723",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1386
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820019611",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 1000,
+          "locked": true
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 937
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707143011",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1320
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820019611",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820796550",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 2500,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 2812
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820129112",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 433
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707095723",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 806
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707105637",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": true
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1070
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820796550",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 1290
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707143011",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3229820019611",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 622
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707105590",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1307
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707095730",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 672
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 2500,
+          "locked": true
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 990
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707105637",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707095723",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 925
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820129112",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 1151
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820799346",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 666
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1813
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707095730",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 595
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820129112",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1108
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820129112",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 2202
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707105590",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 475
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707117203",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 1000,
+          "locked": true
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1014
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 2500,
+          "locked": true
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 750,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1201
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820019611",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 64
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 2500,
+          "locked": true
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1016
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707095723",
+          "millilitres": 2500,
+          "locked": true
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1431
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820804217",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 750,
+          "locked": true
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 1259
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707095730",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 348
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3564707095723",
+          "millilitres": 1000,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 411
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820804217",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3229820019611",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 464
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707143011",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1190
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820787008",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820019611",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820019611",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820019611",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1618
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 174
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820129112",
+          "millilitres": 2500,
+          "locked": true
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1181
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820019611",
+          "millilitres": 2500,
+          "locked": true
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 1000,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 2182
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820804217",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820796550",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 270
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707143011",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 2500,
+          "locked": true
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1343
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820796550",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 946
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707143011",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 1314
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707105637",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820787008",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1008
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820796550",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820796550",
+          "millilitres": 750,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 859
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820804217",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 574
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820796550",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820019611",
+          "millilitres": 750,
+          "locked": true
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1075
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707117203",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1620
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 2500,
+          "locked": true
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 689
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820804217",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 1149
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820019611",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 2500,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1534
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820019611",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3564707095723",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 0
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707143011",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820796550",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 563
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820796550",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820129112",
+          "millilitres": 1000,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1551
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820796550",
+          "millilitres": 750,
+          "locked": true
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 1000,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 720
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820799346",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 599
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707117203",
+          "millilitres": 1000,
+          "locked": true
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707117203",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820799346",
+          "millilitres": 1000,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1525
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707105637",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 478
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820796550",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3229820804217",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3229820796550",
+          "millilitres": 2500,
+          "locked": true
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 2195
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820804217",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 750,
+          "locked": false
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1851
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820792132",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707105590",
+          "millilitres": 2500,
+          "locked": false
+        }
+      ],
+      "max_changes": 0,
+      "max_cents": 517
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3564707095723",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707095730",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 2500,
+          "locked": true
+        }
+      ],
+      "max_changes": 1,
+      "max_cents": 682
+    },
+    {
+      "location": 5395,
+      "lines": [
+        {
+          "code": "3229820129112",
+          "millilitres": 1000,
+          "locked": false
+        },
+        {
+          "code": "3564707105637",
+          "millilitres": 2500,
+          "locked": false
+        },
+        {
+          "code": "3564707143011",
+          "millilitres": 750,
+          "locked": false
+        },
+        {
+          "code": "3229820792132",
+          "millilitres": 750,
+          "locked": true
+        }
+      ],
+      "max_changes": 2,
+      "max_cents": 1475
+    }
+  ]
+}
