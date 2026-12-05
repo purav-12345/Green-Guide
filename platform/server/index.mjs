@@ -1,3 +1,4 @@
+import { impactBands, seedImpact } from "./impact.mjs";
 import express from "express";
 import { createProxyMiddleware } from "http-proxy-middleware";
 import { timingSafeEqual } from "node:crypto";
@@ -71,6 +72,7 @@ const context = await connect();
 const { db } = context;
 bindObjects(db);
 if (!(await config(db))) await seedCatalog(db);
+await seedImpact(db);
 if (hostedDemo)
   await Promise.all([
     db
@@ -132,6 +134,8 @@ app.get("/api/v1/catalog", async (req, res) => {
     family !== "plant"
   )
     throw fail(400, "Unknown category.");
+  const impact = String(req.query.impact || "");
+  if (impact && !Object.hasOwn(impactBands, impact)) throw fail(400, "Unknown impact band.");
   const setting = await config(db);
   const data = await db
     .collection("datasets")
@@ -139,6 +143,7 @@ app.get("/api/v1/catalog", async (req, res) => {
   const products = await search(db, {
     query: String(req.query.q || "").slice(0, 160),
     family,
+    impact,
     limit: integer(Number(req.query.limit || 24), 1, 50, "Limit"),
   });
   res.json({

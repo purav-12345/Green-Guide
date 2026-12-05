@@ -147,6 +147,7 @@ function ProductCard({ product, onCompare, onAdd, busy }) {
         <p className="product-brand">{product.brand || "Grocery catalog"}</p>
         <h3>{names(product.name)}</h3>
         <p className="product-size">{product.quantity || "Size not stated"}</p>
+        {product.impact && <p className="impact-chip">Demo impact · {product.impact.score}/100</p>}
         <div className="product-price">
           {product.offer ? (
             <>
@@ -189,7 +190,9 @@ export default function Storefront() {
     [job, setJob] = useState(null),
     [handoff, setHandoff] = useState(null),
     [uploadMode, setUploadMode] = useState("photo"),
-    [capabilities, setCapabilities] = useState(null);
+    [capabilities, setCapabilities] = useState(null),
+    [impact, setImpact] = useState(""),
+    [showMore, setShowMore] = useState(false);
   const dialog = useRef(null),
     active = useRef(true),
     polling = useRef(0),
@@ -215,7 +218,7 @@ export default function Storefront() {
   useEffect(() => {
     let expired = false;
     setLoading(true);
-    const params = new URLSearchParams({ limit: "48", q: search, family });
+    const params = new URLSearchParams({ limit: "48", q: search, family, impact });
     api("/catalog?" + params)
       .then((data) => {
         if (!expired) setCatalog(data.products);
@@ -232,7 +235,7 @@ export default function Storefront() {
     return () => {
       expired = true;
     };
-  }, [search, family]);
+  }, [search, family, impact]);
   useEffect(() => {
     if (drawer && !dialog.current?.open) dialog.current?.showModal();
     if (!drawer && dialog.current?.open) dialog.current.close();
@@ -371,7 +374,7 @@ export default function Storefront() {
     }
   }
   const products = (
-    !search && !family
+    !search && !family && !impact
       ? [...catalog].sort((a, b) => {
           const index = (p) =>
             spotlight.includes(p.code)
@@ -380,7 +383,7 @@ export default function Storefront() {
           return index(a) - index(b);
         })
       : catalog
-  ).slice(0, !search && !family ? 8 : 20);
+  ).slice(0, !search && !family && !impact ? (showMore ? 24 : 8) : 20);
   return (
     <>
       <Header basket={basket.lines.length} onBasket={() => show("basket")} />
@@ -522,6 +525,12 @@ export default function Storefront() {
               </span>
             )}
           </div>
+          <div className="impact-controls">
+            <label>Environmental impact (demo) <select value={impact} onChange={(event) => setImpact(event.target.value)}>
+              <option value="">Any score</option><option value="lower">Lower (15–39)</option><option value="moderate">Moderate (40–64)</option><option value="higher">Higher (65–90)</option>
+            </select></label>
+            <small>Simulated scores for exploring the filter. Lower means less impact in the demo.</small>
+          </div>
           {!drawer && notice && (
             <p className="inline-status" role="status">
               {notice}
@@ -540,6 +549,7 @@ export default function Storefront() {
                   />
                 ))}
           </div>
+          {!loading && !family && !search && !impact && catalog.length > 8 && <button className="secondary-button catalog-more" onClick={() => setShowMore((value) => !value)}>{showMore ? "Show fewer products" : "Show more products"}</button>}
           {!loading && !products.length && (
             <div className="empty">
               <Search size={28} />

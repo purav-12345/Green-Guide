@@ -193,6 +193,7 @@ export function view(row, offer) {
     family: row.family,
     ml: row.ml,
     labels: row.labels,
+    impact: row.impact || null,
     image: row.image,
     source: row.source,
     offer: offer || null,
@@ -202,9 +203,9 @@ export function view(row, offer) {
 }
 export async function search(
   db,
-  { query = "", family, limit = 18, where } = {},
+  { query = "", family, impact, limit = 18, where } = {},
 ) {
-  const match = { listed: true, ...(family ? { family } : {}) };
+  const match = { listed: true, ...(family ? { family } : {}), ...(impact ? { "impact.band": impact } : {}) };
   const safe = normalize(query).slice(0, 120),
     c = db.collection("variants");
   let rows;
@@ -334,6 +335,7 @@ export async function alternatives(
     JSON.stringify({
       code,
       policy,
+      impactVersion: variant.impact?.version,
       place,
       labels: [...labels].sort(),
       maxCents,
