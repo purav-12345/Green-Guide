@@ -1,0 +1,552 @@
+{
+  "baskets": 60,
+  "solver_feasible": 44,
+  "greedy_feasible": 41,
+  "matches_exhaustive": 60,
+  "constraint_violations": 0,
+  "total_extra_savings_cents_on_common_feasible_baskets": 509,
+  "p95_ms_local": 0.994,
+  "actual_purchases_or_environmental_savings": null,
+  "cases": [
+    {
+      "status": "infeasible",
+      "budget": 234,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 1.907
+    },
+    {
+      "status": "infeasible",
+      "budget": 366,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.577
+    },
+    {
+      "status": "optimal",
+      "budget": 1386,
+      "solver_cents": 1327,
+      "greedy_cents": 1327,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 1.094
+    },
+    {
+      "status": "optimal",
+      "budget": 937,
+      "solver_cents": 787,
+      "greedy_cents": 787,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.528
+    },
+    {
+      "status": "optimal",
+      "budget": 1320,
+      "solver_cents": 949,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.676
+    },
+    {
+      "status": "optimal",
+      "budget": 2812,
+      "solver_cents": 2194,
+      "greedy_cents": 2194,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.905
+    },
+    {
+      "status": "optimal",
+      "budget": 433,
+      "solver_cents": 433,
+      "greedy_cents": 433,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.63
+    },
+    {
+      "status": "optimal",
+      "budget": 806,
+      "solver_cents": 589,
+      "greedy_cents": 589,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.735
+    },
+    {
+      "status": "infeasible",
+      "budget": 1070,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.572
+    },
+    {
+      "status": "infeasible",
+      "budget": 1290,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.34
+    },
+    {
+      "status": "optimal",
+      "budget": 622,
+      "solver_cents": 488,
+      "greedy_cents": 521,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.935
+    },
+    {
+      "status": "optimal",
+      "budget": 1307,
+      "solver_cents": 870,
+      "greedy_cents": 870,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 2.256
+    },
+    {
+      "status": "infeasible",
+      "budget": 672,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.383
+    },
+    {
+      "status": "optimal",
+      "budget": 990,
+      "solver_cents": 976,
+      "greedy_cents": 976,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.839
+    },
+    {
+      "status": "optimal",
+      "budget": 925,
+      "solver_cents": 736,
+      "greedy_cents": 736,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.945
+    },
+    {
+      "status": "optimal",
+      "budget": 1151,
+      "solver_cents": 1001,
+      "greedy_cents": 1001,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.533
+    },
+    {
+      "status": "infeasible",
+      "budget": 666,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.5
+    },
+    {
+      "status": "optimal",
+      "budget": 1813,
+      "solver_cents": 1264,
+      "greedy_cents": 1472,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.958
+    },
+    {
+      "status": "optimal",
+      "budget": 595,
+      "solver_cents": 595,
+      "greedy_cents": 595,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.768
+    },
+    {
+      "status": "optimal",
+      "budget": 1108,
+      "solver_cents": 824,
+      "greedy_cents": 824,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.705
+    },
+    {
+      "status": "optimal",
+      "budget": 2202,
+      "solver_cents": 1698,
+      "greedy_cents": 1698,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.865
+    },
+    {
+      "status": "infeasible",
+      "budget": 475,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.357
+    },
+    {
+      "status": "optimal",
+      "budget": 1014,
+      "solver_cents": 747,
+      "greedy_cents": 747,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.719
+    },
+    {
+      "status": "optimal",
+      "budget": 1201,
+      "solver_cents": 1051,
+      "greedy_cents": 1051,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.521
+    },
+    {
+      "status": "infeasible",
+      "budget": 64,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.25
+    },
+    {
+      "status": "optimal",
+      "budget": 1016,
+      "solver_cents": 938,
+      "greedy_cents": 938,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.488
+    },
+    {
+      "status": "optimal",
+      "budget": 1431,
+      "solver_cents": 1331,
+      "greedy_cents": 1331,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.745
+    },
+    {
+      "status": "optimal",
+      "budget": 1259,
+      "solver_cents": 1109,
+      "greedy_cents": 1109,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.579
+    },
+    {
+      "status": "infeasible",
+      "budget": 348,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.518
+    },
+    {
+      "status": "infeasible",
+      "budget": 411,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.312
+    },
+    {
+      "status": "optimal",
+      "budget": 464,
+      "solver_cents": 464,
+      "greedy_cents": 464,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.591
+    },
+    {
+      "status": "optimal",
+      "budget": 1190,
+      "solver_cents": 863,
+      "greedy_cents": 863,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.881
+    },
+    {
+      "status": "optimal",
+      "budget": 1618,
+      "solver_cents": 1312,
+      "greedy_cents": 1548,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.842
+    },
+    {
+      "status": "infeasible",
+      "budget": 174,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.376
+    },
+    {
+      "status": "optimal",
+      "budget": 1181,
+      "solver_cents": 1115,
+      "greedy_cents": 1115,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.573
+    },
+    {
+      "status": "optimal",
+      "budget": 2182,
+      "solver_cents": 1765,
+      "greedy_cents": 1765,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.58
+    },
+    {
+      "status": "infeasible",
+      "budget": 270,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.317
+    },
+    {
+      "status": "optimal",
+      "budget": 1343,
+      "solver_cents": 1265,
+      "greedy_cents": 1265,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.477
+    },
+    {
+      "status": "optimal",
+      "budget": 946,
+      "solver_cents": 667,
+      "greedy_cents": 667,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.994
+    },
+    {
+      "status": "optimal",
+      "budget": 1314,
+      "solver_cents": 1164,
+      "greedy_cents": 1164,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.683
+    },
+    {
+      "status": "optimal",
+      "budget": 1008,
+      "solver_cents": 906,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.777
+    },
+    {
+      "status": "optimal",
+      "budget": 859,
+      "solver_cents": 745,
+      "greedy_cents": 745,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.76
+    },
+    {
+      "status": "optimal",
+      "budget": 574,
+      "solver_cents": 574,
+      "greedy_cents": 574,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.601
+    },
+    {
+      "status": "optimal",
+      "budget": 1075,
+      "solver_cents": 748,
+      "greedy_cents": 780,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.871
+    },
+    {
+      "status": "optimal",
+      "budget": 1620,
+      "solver_cents": 1125,
+      "greedy_cents": 1125,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.863
+    },
+    {
+      "status": "infeasible",
+      "budget": 689,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.271
+    },
+    {
+      "status": "optimal",
+      "budget": 1149,
+      "solver_cents": 849,
+      "greedy_cents": 849,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.599
+    },
+    {
+      "status": "optimal",
+      "budget": 1534,
+      "solver_cents": 860,
+      "greedy_cents": 860,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.893
+    },
+    {
+      "status": "infeasible",
+      "budget": 0,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.27
+    },
+    {
+      "status": "optimal",
+      "budget": 563,
+      "solver_cents": 538,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.633
+    },
+    {
+      "status": "optimal",
+      "budget": 1551,
+      "solver_cents": 1106,
+      "greedy_cents": 1106,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.882
+    },
+    {
+      "status": "optimal",
+      "budget": 720,
+      "solver_cents": 570,
+      "greedy_cents": 570,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.768
+    },
+    {
+      "status": "optimal",
+      "budget": 599,
+      "solver_cents": 476,
+      "greedy_cents": 476,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.92
+    },
+    {
+      "status": "infeasible",
+      "budget": 1525,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.345
+    },
+    {
+      "status": "optimal",
+      "budget": 478,
+      "solver_cents": 478,
+      "greedy_cents": 478,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.707
+    },
+    {
+      "status": "optimal",
+      "budget": 2195,
+      "solver_cents": 1610,
+      "greedy_cents": 1610,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.906
+    },
+    {
+      "status": "optimal",
+      "budget": 1851,
+      "solver_cents": 1584,
+      "greedy_cents": 1584,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.849
+    },
+    {
+      "status": "infeasible",
+      "budget": 517,
+      "solver_cents": null,
+      "greedy_cents": null,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.372
+    },
+    {
+      "status": "optimal",
+      "budget": 682,
+      "solver_cents": 623,
+      "greedy_cents": 623,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.708
+    },
+    {
+      "status": "optimal",
+      "budget": 1475,
+      "solver_cents": 924,
+      "greedy_cents": 924,
+      "matches_exhaustive": true,
+      "violation": false,
+      "ms": 0.716
+    }
+  ]
+}

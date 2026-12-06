@@ -1,9 +1,13 @@
 """Green Guide's standalone public-data pilot."""
 from importlib import import_module
+import json
+import os
 import pkgutil
 from pathlib import Path
 
 from flask import Flask, jsonify, request
+from werkzeug.exceptions import HTTPException
+from ._weekly_api import weekly
 
 from . import __path__ as package_paths
 from .catalog import dataset, location, normalize, offers, product_view, products
@@ -25,11 +29,22 @@ def feature_modules():
 def create_app():
     app = Flask(__name__, static_folder=str(STATIC), static_url_path="/assets")
     app.config["MAX_CONTENT_LENGTH"] = 8 * 1024 * 1024
+    app.config["WEEKLY_DB"] = os.environ.get("GREEN_GUIDE_WEEKLY_DB", str(STATIC.parent / "instance" / "weekly.sqlite"))
+    app.config["WEEKLY_SECURE_COOKIE"] = os.environ.get("GREEN_GUIDE_SECURE_COOKIE", "0") == "1"
+    app.register_blueprint(weekly)
     features = feature_modules()
 
     @app.get("/")
     def index():
         return app.send_static_file("index.html")
+
+    @app.get("/weekly")
+    def weekly_page():
+        return app.send_static_file("weekly.html")
+
+    @app.errorhandler(HTTPException)
+    def http_error(error):
+        return {"error": error.description}, error.code
 
     @app.get("/health")
     def health():
@@ -68,7 +83,13 @@ def create_app():
         if request.mimetype == "multipart/form-data":
             if not hasattr(feature, "run_upload") or "image" not in request.files:
                 return {"error": "This feature requires a supported image upload."}, 400
-            return jsonify(feature.run_upload(request.files["image"].read()))
+            data = request.files["image"].read()
+            if feature.FEATURE.get("upload_with_payload"):
+                payload = json.loads(request.form.get("payload", "{}"))
+                if not isinstance(payload, dict):
+                    raise ValueError("Supply a JSON object for the receipt options.")
+                return jsonify(feature.run_upload(data, payload))
+            return jsonify(feature.run_upload(data))
         payload = request.get_json(silent=True)
         if not isinstance(payload, dict):
             return {"error": "Supply a JSON object."}, 400

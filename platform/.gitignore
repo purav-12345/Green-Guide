@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.vercel/
+.private/
+.env
+__pycache__/

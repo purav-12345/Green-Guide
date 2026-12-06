@@ -1,5 +1,9 @@
 # Green Guide 🌱
 
+[Portfolio, recorded walkthrough, and benchmark results](https://purav-12345.github.io/Green-Guide/)
+
+**Storefront platform** · [Run the storefront, API, and worker](platform/README.md).
+
 **Public-data pilot** · [Run the historical grocery comparison demo](pilot/README.md).
 
 **AI-assisted sustainable shopping and environmental impact exploration**

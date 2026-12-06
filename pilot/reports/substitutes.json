@@ -6,6 +6,6 @@
   "reviewed_candidate_recall_at_10": 1.0,
   "out_of_policy_results": 0,
   "correct_empty_cases": 2,
-  "p95_ms_local_in_process": 0.77,
+  "p95_ms_local_in_process": 4.98,
   "evaluation_scope": "Small project-authored policy suite on real records. It does not measure shopper acceptance."
 }

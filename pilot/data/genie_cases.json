@@ -1,0 +1,16 @@
+[
+  {"question":"Find oat drinks under €4 per litre.","intent":"find","family":"oat","max_cents":400,"budget_basis":"per_litre","status":"answered"},
+  {"question":"Une boisson au soja à moins de 5,00 EUR par litre","intent":"find","family":"soy","max_cents":500,"budget_basis":"per_litre","status":"answered"},
+  {"question":"Oat drink less than 0,01 €","intent":"find","family":"oat","max_cents":1,"status":"no_match"},
+  {"question":"Organic oat drink under €15","intent":"find","family":"oat","max_cents":1500,"required_labels":["en:organic"]},
+  {"question":"Boisson à l'amande au litre sous 5€","intent":"find","family":"almond","max_cents":500,"budget_basis":"per_litre"},
+  {"question":"Find a beverage at the best price.","intent":"find","status":"clarify"},
+  {"question":"Compare 3229820792132 and 3229820804217","intent":"compare","status":"answered"},
+  {"question":"Compare my favorite oat drinks","intent":"compare","status":"clarify"},
+  {"question":"What's the carbon footprint of 3229820792132?","intent":"evidence","status":"answered"},
+  {"question":"Empreinte carbone de 3229820804217","intent":"evidence","status":"insufficient_evidence"},
+  {"question":"Soy drink less than $4","intent":"find","family":"soy","status":"clarify"},
+  {"question":"Oat drink for €2 or €4","intent":"find","family":"oat","status":"clarify"},
+  {"question":"Almond drink with a nut free label","intent":"find","family":"almond","status":"clarify"},
+  {"question":"Can you find both oat and soy drinks?","intent":"find","status":"clarify"}
+]

@@ -1,0 +1,42 @@
+{
+  "records": {
+    "18905": {
+      "food_code": "18905",
+      "name": "Boisson à base d'avoine, nature",
+      "climate_kg_co2e_per_kg": 0.566,
+      "packaging_basis": "PACK PROXY",
+      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw"
+    },
+    "18900": {
+      "food_code": "18900",
+      "name": "Boisson au soja, nature",
+      "climate_kg_co2e_per_kg": 0.427,
+      "packaging_basis": "PACK PROXY",
+      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw"
+    },
+    "2028": {
+      "food_code": "2028",
+      "name": "Jus de citron, pur jus",
+      "climate_kg_co2e_per_kg": 0.837,
+      "packaging_basis": "PACK PROXY",
+      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw"
+    },
+    "2035": {
+      "food_code": "2035",
+      "name": "Jus multifruit, pur jus, standard",
+      "climate_kg_co2e_per_kg": 0.882,
+      "packaging_basis": "PACK PROXY",
+      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw"
+    },
+    "18020": {
+      "food_code": "18020",
+      "name": "Thé infusé, non sucré",
+      "climate_kg_co2e_per_kg": 0.0436,
+      "packaging_basis": "PACK PROXY",
+      "source": "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw"
+    }
+  },
+  "source": "https://data.ademe.fr/data-fair/api/v1/datasets/agribalyse-31-synthese/raw",
+  "license": "Licence Ouverte 2.0 (Etalab)",
+  "upstream_sha256": "0c85fdf1a257e27e7ea771789a2b973b8c2fe946aa2bc43a1fcc906c2f565cc4"
+}

@@ -1,0 +1,15 @@
+.weekly-row { display: flex; align-items: end; gap: .7rem; flex-wrap: wrap; margin: .7rem 0; }
+.weekly-row label { display: grid; gap: .25rem; }
+.weekly-row input, select { min-width: 0; max-width: 100%; box-sizing: border-box; }
+select { padding: .5rem; color: inherit; background: white; border: 1px solid #7f9b90; border-radius: 5px; font: inherit; }
+.weekly-panel { border-top: 1px solid #d8e3da; padding: .5rem 0; margin-top: .5rem; }
+.weekly-panel p { margin: .3rem 0; }
+.weekly-panel button { margin: 0 .4rem .25rem 0; }
+#bulk { display: block; margin-bottom: .5rem; }
+#notice { overflow-wrap: anywhere; padding: .4rem .65rem; color: #144438; }
+#private-link, #account-key, #shared-results { overflow-wrap: anywhere; }
+#account-key input { width: min(100%, 350px); box-sizing: border-box; }
+#shelf-results .image-wrap { position: relative; max-width: 550px; }
+#shelf-results img { width: 100%; display: block; }
+.shelf-box { position: absolute; border: 2px solid #0b6554; display: grid; place-content: center; pointer-events: none; color: #11382d; }
+.shelf-box span { background: #e3f8ee; padding: .1rem .3rem; border-radius: .25rem; }

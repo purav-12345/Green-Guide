@@ -1,4 +1,5 @@
 """Measure ranking and hard constraints on reviewed public-record scenarios."""
+from math import ceil
 import json
 from time import perf_counter
 from green_guide.catalog import DATA, offers, product_view
@@ -32,7 +33,7 @@ def benchmark():
         "acceptable_top3": hits / len(positives), "price_only_acceptable_top3": baseline_hits / len(positives),
         "reviewed_candidate_recall_at_10": recovered / target_count,
         "out_of_policy_results": violations, "correct_empty_cases": empty,
-        "p95_ms_local_in_process": round(sorted(latencies)[int(0.95 * (len(latencies) - 1))], 2),
+        "p95_ms_local_in_process": round(sorted(latencies)[ceil(0.95 * len(latencies)) - 1], 2),
         "evaluation_scope": "Small project-authored policy suite on real records. It does not measure shopper acceptance.",
     }
 

@@ -1,0 +1,387 @@
+{
+  "tasks": 129,
+  "budget_minutes": 35,
+  "cutoff": "2026-11-01",
+  "methods": {
+    "fifo": {
+      "selected": [
+        {
+          "id": "5411188115366-alias",
+          "kind": "duplicate_listing",
+          "product_key": "5411188115366",
+          "minutes": 1,
+          "new_decisions": 6,
+          "fixability": 1.0
+        },
+        {
+          "id": "3287121175177-identity",
+          "kind": "missing_variant",
+          "product_key": "3287121175177",
+          "minutes": 4,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3564700419366-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3564700419366",
+          "minutes": 4,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3123349011227-identity",
+          "kind": "missing_variant",
+          "product_key": "3123349011227",
+          "minutes": 6,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3564700514368-identity",
+          "kind": "missing_variant",
+          "product_key": "3564700514368",
+          "minutes": 4,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3123349014495-identity",
+          "kind": "missing_variant",
+          "product_key": "3123349014495",
+          "minutes": 6,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "4104420224889-identity",
+          "kind": "missing_variant",
+          "product_key": "4104420224889",
+          "minutes": 2,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3564700027394-identity",
+          "kind": "missing_variant",
+          "product_key": "3564700027394",
+          "minutes": 5,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3564700419205-identity",
+          "kind": "missing_variant",
+          "product_key": "3564700419205",
+          "minutes": 3,
+          "new_decisions": 1,
+          "fixability": 1.0
+        }
+      ],
+      "distinct_blocked_decisions_covered": 14,
+      "unused_minutes": 0,
+      "future_observations_for_corrected_codes": 0,
+      "unique_codes_reviewed": 9,
+      "minutes_used": 35
+    },
+    "demand": {
+      "selected": [
+        {
+          "id": "5411188115366-alias",
+          "kind": "duplicate_listing",
+          "product_key": "5411188115366",
+          "minutes": 1,
+          "new_decisions": 6,
+          "fixability": 1.0
+        },
+        {
+          "id": "5411188115366-identity",
+          "kind": "missing_variant",
+          "product_key": "5411188115366",
+          "minutes": 2,
+          "new_decisions": 0,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820792132-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3229820792132",
+          "minutes": 1,
+          "new_decisions": 5,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820792132-identity",
+          "kind": "missing_variant",
+          "product_key": "3229820792132",
+          "minutes": 2,
+          "new_decisions": 0,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820801087-identity",
+          "kind": "missing_variant",
+          "product_key": "3229820801087",
+          "minutes": 3,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "7394376616709-identity",
+          "kind": "missing_variant",
+          "product_key": "7394376616709",
+          "minutes": 4,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820805900-identity",
+          "kind": "missing_variant",
+          "product_key": "3229820805900",
+          "minutes": 4,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "8019428000105-alias",
+          "kind": "duplicate_listing",
+          "product_key": "8019428000105",
+          "minutes": 4,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "7394376615979-identity",
+          "kind": "missing_variant",
+          "product_key": "7394376615979",
+          "minutes": 4,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "8019428000105-identity",
+          "kind": "missing_variant",
+          "product_key": "8019428000105",
+          "minutes": 5,
+          "new_decisions": 0,
+          "fixability": 1.0
+        },
+        {
+          "id": "5411188139348-alias",
+          "kind": "duplicate_listing",
+          "product_key": "5411188139348",
+          "minutes": 1,
+          "new_decisions": 2,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820806006-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3229820806006",
+          "minutes": 1,
+          "new_decisions": 2,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820804217-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3229820804217",
+          "minutes": 1,
+          "new_decisions": 2,
+          "fixability": 1.0
+        },
+        {
+          "id": "3256228265692-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3256228265692",
+          "minutes": 2,
+          "new_decisions": 2,
+          "fixability": 1.0
+        }
+      ],
+      "distinct_blocked_decisions_covered": 34,
+      "unused_minutes": 0,
+      "future_observations_for_corrected_codes": 8,
+      "unique_codes_reviewed": 11,
+      "minutes_used": 35
+    },
+    "marginal": {
+      "selected": [
+        {
+          "id": "5411188115366-alias",
+          "kind": "duplicate_listing",
+          "product_key": "5411188115366",
+          "minutes": 1,
+          "new_decisions": 6,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820792132-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3229820792132",
+          "minutes": 1,
+          "new_decisions": 5,
+          "fixability": 1.0
+        },
+        {
+          "id": "5411188139348-alias",
+          "kind": "duplicate_listing",
+          "product_key": "5411188139348",
+          "minutes": 1,
+          "new_decisions": 2,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820806006-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3229820806006",
+          "minutes": 1,
+          "new_decisions": 2,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820804217-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3229820804217",
+          "minutes": 1,
+          "new_decisions": 2,
+          "fixability": 1.0
+        },
+        {
+          "id": "4260122391998-alias",
+          "kind": "duplicate_listing",
+          "product_key": "4260122391998",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3564706580329-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3564706580329",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3256228265692-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3256228265692",
+          "minutes": 2,
+          "new_decisions": 2,
+          "fixability": 1.0
+        },
+        {
+          "id": "3760225494615-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3760225494615",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3551720022683-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3551720022683",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820801087-identity",
+          "kind": "missing_variant",
+          "product_key": "3229820801087",
+          "minutes": 3,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "3124480185624-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3124480185624",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3254691592116-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3254691592116",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "4104420224889-alias",
+          "kind": "duplicate_listing",
+          "product_key": "4104420224889",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "7394376621680-alias",
+          "kind": "duplicate_listing",
+          "product_key": "7394376621680",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "5411188124689-alias",
+          "kind": "duplicate_listing",
+          "product_key": "5411188124689",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "3564700868546-alias",
+          "kind": "duplicate_listing",
+          "product_key": "3564700868546",
+          "minutes": 1,
+          "new_decisions": 1,
+          "fixability": 1.0
+        },
+        {
+          "id": "7394376616709-identity",
+          "kind": "missing_variant",
+          "product_key": "7394376616709",
+          "minutes": 4,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "3229820805900-identity",
+          "kind": "missing_variant",
+          "product_key": "3229820805900",
+          "minutes": 4,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "8019428000105-alias",
+          "kind": "duplicate_listing",
+          "product_key": "8019428000105",
+          "minutes": 4,
+          "new_decisions": 3,
+          "fixability": 1.0
+        },
+        {
+          "id": "8019428007579-identity",
+          "kind": "missing_variant",
+          "product_key": "8019428007579",
+          "minutes": 3,
+          "new_decisions": 2,
+          "fixability": 1.0
+        }
+      ],
+      "distinct_blocked_decisions_covered": 43,
+      "unused_minutes": 0,
+      "future_observations_for_corrected_codes": 8,
+      "unique_codes_reviewed": 21,
+      "minutes_used": 35
+    }
+  },
+  "scope": "Public dated price rows with deliberately masked variants. Observations proxy demand; no actual shoppers or reviewer time were measured."
+}

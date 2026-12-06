@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: green-guide-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./platform/deploy/Render.Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: MONGO_URL
+        sync: false
+      - key: GREEN_GUIDE_PUBLIC_HOST
+        value: ""
+      - key: GREEN_GUIDE_DB
+        value: green_guide_demo

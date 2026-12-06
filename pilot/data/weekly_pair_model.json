@@ -1,0 +1,11 @@
+{
+  "weights": [
+    0.8985589919754158,
+    2.6116462435709495,
+    0.000908207182482002,
+    -0.010753145341513394,
+    0.1746923830253763
+  ],
+  "intercept": -1.1689253213509874,
+  "training_label": "Weak catalog label: compatible beverage families; reviewed oat and soy held out."
+}

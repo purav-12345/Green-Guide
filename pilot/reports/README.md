@@ -1,0 +1,15 @@
+# Green Guide benchmarks
+
+The public-data pilot uses 119 catalog variants and 167 historical observations from a French retail window. The version, date range, checksum and licenses are in [the catalog manifest](../data/catalog.json). Prices are dated observations. Environmental factors are category estimates, with product-level footprints unknown.
+
+| Feature | Recorded experiment | How to interpret it |
+|---|---|---|
+| [Substitutes](substitutes.json) | Acceptable top three on 6/6 eligible cases versus 2/6 for price-only sorting. Zero out-of-policy results across eight cases. | Tests a small policy suite over real public records. Shopper suitability and acceptance require a separate study. |
+| [Evidence](evidence.json) | 2/19 exact prices with explicit EUR evidence on 12 public price-tag images. Precision 100%, recall 10.5%, F1 19.0%. Allowing review candidates recovered 4/19. Five of 119 catalog records have a linked Agribalyse factor. | Conservative explicit-currency extraction has low recall. The train-split spot check is descriptive. Five category mappings are not five product-level footprints. |
+| [Photo identification](photo.json) | Top-three correct on 12/17 distinct public uploads using OCR plus images versus 8/17 with OCR alone. Generated known barcodes resolved 6/6, and one generated unknown was rejected. | The photo results measure shortlist retrieval in a six-variant gallery. Photo-only matches remain pending confirmation. |
+| [Basket optimization](optimizer.json) | 44/60 feasible plans versus 41/60 for line-order greedy, agreement with exhaustive search on 60/60, zero constraint violations and €5.09 total additional benchmark savings across mutually feasible cases. | Generated demand and historical prices. The report has p95 in-process solver time and scope for the cost calculation. |
+| [Green Genie](genie.json) | 14/14 authored cases met their expected filters and status. All 37 source URLs passed a source-host check. | Narrow supported-intent coverage. The URL check is not human review of citation entailment. |
+| [Receipts](receipt.json) | 3/11 exact receipt totals on public CORD photos. 54/54 expected synthetic entity matches and 18/18 unrelated synthetic lines rejected. | OCR and assignment are separate experiments. The synthetic assignment results do not predict real receipt performance. |
+| [Active learning](review.json) | 43 previously blocked observation IDs covered in 35 simulated minutes versus 34 for frequency and 14 for FIFO. Later observations reached were 8 versus 8 and 0, respectively. | Gaps and review times are simulated. Public price observations proxy future demand, rather than observed shopper outcomes. |
+
+Run the corresponding `tools/bench_*.py` scripts from `pilot/` as documented in [the setup](../README.md). The price-tag, product-photo and receipt scripts may download public images and cache them locally. Case files contain source references and checksums. The repo does not bundle those raw photos. Timings vary by machine. Metrics in the checked-in reports are from the development environment, without network latency included in local model/solver timings.

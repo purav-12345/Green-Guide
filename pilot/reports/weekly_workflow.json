@@ -1,0 +1,317 @@
+{
+  "guest_and_share": {
+    "typed_lines_added": 2,
+    "public_comparison_views_verified": 1,
+    "private_fields_leaked": 0,
+    "restore_on_second_browser_verified": true
+  },
+  "household": {
+    "valid_collaborative_approvals": 1,
+    "forbidden_self_approvals_rejected": 1,
+    "stale_edits_rejected": 1,
+    "invite_replays_rejected": 1,
+    "protected_role_and_cross_household_checks": 2
+  },
+  "pantry": {
+    "covered_items_skipped": 1,
+    "locked_product_preserved": 1,
+    "counterfactual_millilitres_of_duplicate_purchase_avoided": 1000
+  },
+  "planner": {
+    "scenario_budget_cents": 2000,
+    "scenario_cost_cents": 275,
+    "budget_violations": 0,
+    "covered_items_skipped": 1
+  },
+  "history": {
+    "purchase_records_after_retry": 1,
+    "unauthorized_reads_or_writes_succeeded": 0,
+    "distinct_purchased_variants_used_for_reorder": 1,
+    "successful_test_undos": 1,
+    "purchases_on_undone_plan_rejected": 1
+  },
+  "shelf": {
+    "generated_shelves": 1,
+    "visible_barcodes": 3,
+    "located_candidates": 3,
+    "correct_list_matches": 1,
+    "unknown_barcode_false_accepts": 0,
+    "ground_truth": "Two public catalog barcodes and one outside catalog rendered into a synthetic shelf."
+  },
+  "watch_api": {
+    "watch_persisted": 1
+  },
+  "planner_replay": {
+    "cases": 18,
+    "feasible": 13,
+    "budget_violations": 0,
+    "locked_violations": 0,
+    "total_skips": 8,
+    "shared_feasible_plan_count": 10,
+    "matches_exhaustive": 18,
+    "local_p95_plan_ms": 1.66,
+    "combined_historical_plan_cost_delta_cents": -875,
+    "records": [
+      {
+        "budget_cents": 200,
+        "result": "infeasible",
+        "cost_cents": null,
+        "matches_exhaustive": true,
+        "plan_ms": 1.127,
+        "without_pantry_cents": null,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 235,
+        "result": "infeasible",
+        "cost_cents": null,
+        "matches_exhaustive": true,
+        "plan_ms": 0.766,
+        "without_pantry_cents": null,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 270,
+        "result": "infeasible",
+        "cost_cents": null,
+        "matches_exhaustive": true,
+        "plan_ms": 1.004,
+        "without_pantry_cents": null,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 305,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 1.106,
+        "without_pantry_cents": null,
+        "skip": 1,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 340,
+        "result": "infeasible",
+        "cost_cents": null,
+        "matches_exhaustive": true,
+        "plan_ms": 0.95,
+        "without_pantry_cents": null,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 375,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 1.08,
+        "without_pantry_cents": null,
+        "skip": 1,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 410,
+        "result": "infeasible",
+        "cost_cents": null,
+        "matches_exhaustive": true,
+        "plan_ms": 0.828,
+        "without_pantry_cents": null,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 445,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 0.987,
+        "without_pantry_cents": null,
+        "skip": 1,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 480,
+        "result": "optimal",
+        "cost_cents": 450,
+        "matches_exhaustive": true,
+        "plan_ms": 1.088,
+        "without_pantry_cents": 450,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 515,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 1.082,
+        "without_pantry_cents": 450,
+        "skip": 1,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 550,
+        "result": "optimal",
+        "cost_cents": 450,
+        "matches_exhaustive": true,
+        "plan_ms": 1.168,
+        "without_pantry_cents": 450,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 585,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 1.072,
+        "without_pantry_cents": 450,
+        "skip": 1,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 620,
+        "result": "optimal",
+        "cost_cents": 450,
+        "matches_exhaustive": true,
+        "plan_ms": 1.404,
+        "without_pantry_cents": 450,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 655,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 1.66,
+        "without_pantry_cents": 450,
+        "skip": 1,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 690,
+        "result": "optimal",
+        "cost_cents": 450,
+        "matches_exhaustive": true,
+        "plan_ms": 1.093,
+        "without_pantry_cents": 450,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 725,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 1.462,
+        "without_pantry_cents": 450,
+        "skip": 1,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 760,
+        "result": "optimal",
+        "cost_cents": 450,
+        "matches_exhaustive": true,
+        "plan_ms": 1.135,
+        "without_pantry_cents": 450,
+        "skip": 0,
+        "locked_violation": false
+      },
+      {
+        "budget_cents": 795,
+        "result": "optimal",
+        "cost_cents": 275,
+        "matches_exhaustive": true,
+        "plan_ms": 1.127,
+        "without_pantry_cents": 450,
+        "skip": 1,
+        "locked_violation": false
+      }
+    ]
+  },
+  "intent": {
+    "cases": 12,
+    "action_and_arguments_exact": 12,
+    "expected_clarifications": 4,
+    "records": [
+      {
+        "query": "Make that two packs",
+        "expected": "edit",
+        "actual": "edit",
+        "exact": true
+      },
+      {
+        "query": "Passe à deux briques",
+        "expected": "edit",
+        "actual": "edit",
+        "exact": true
+      },
+      {
+        "query": "Set oat drink to 750 mL",
+        "expected": "edit",
+        "actual": "edit",
+        "exact": true
+      },
+      {
+        "query": "Set oat drink to 1.5 L",
+        "expected": "edit",
+        "actual": "edit",
+        "exact": true
+      },
+      {
+        "query": "Keep the original",
+        "expected": "edit",
+        "actual": "edit",
+        "exact": true
+      },
+      {
+        "query": "Déverrouille soy drink",
+        "expected": "edit",
+        "actual": "edit",
+        "exact": true
+      },
+      {
+        "query": "Show me a cheaper plan under €12",
+        "expected": "request_plan",
+        "actual": "request_plan",
+        "exact": true
+      },
+      {
+        "query": "Optimiser sous 9,50 EUR",
+        "expected": "request_plan",
+        "actual": "request_plan",
+        "exact": true
+      },
+      {
+        "query": "Make that two packs",
+        "expected": "clarify",
+        "actual": "clarify",
+        "exact": true
+      },
+      {
+        "query": "Optimize the plan",
+        "expected": "clarify",
+        "actual": "clarify",
+        "exact": true
+      },
+      {
+        "query": "Optimize between €5 and €15",
+        "expected": "clarify",
+        "actual": "clarify",
+        "exact": true
+      },
+      {
+        "query": "Set oat drink to zero packs",
+        "expected": "clarify",
+        "actual": "clarify",
+        "exact": true
+      }
+    ]
+  },
+  "scope": "Functional API scenarios and replay, not live shopper outcomes."
+}

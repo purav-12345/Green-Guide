@@ -1,0 +1,15 @@
+{
+  "series": 491,
+  "observations": 630,
+  "alert_replay_points": 46,
+  "alert_qualifying": 45,
+  "alert_replay_agreement": 46,
+  "alert_rule_precision": 1.0,
+  "alert_scope": "Rule replay over observed same-day prices; no future-price, stock or notification claims.",
+  "rolling_backtest_points": 29,
+  "observed_price_changes_in_backtest": 2,
+  "forecast_evaluation_only": true,
+  "last_price_mae_cents": 0.07,
+  "past_window_median_mae_cents": 0.03,
+  "past_window_minmax_empirical_coverage": 0.9655
+}
