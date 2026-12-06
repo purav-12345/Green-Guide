@@ -22,7 +22,9 @@ The hosted profile keeps jobs, baskets, and content-addressed model artifacts in
 
 ## 4. Vercel Hobby frontend
 
-Import the repository under a personal Hobby workspace. Set **Framework Preset** to **Next.js**, **Root Directory** to `platform`, and the **Production Branch** to `main`. Set `GREEN_GUIDE_API_URL` to the HTTPS origin assigned by Render, with no `/api` suffix. In Render's `GREEN_GUIDE_PUBLIC_HOST`, add the Vercel production hostname with no scheme. The browser calls `/api/v1` on its current storefront domain. Vercel rewrites those requests to Render, including its guest session cookie, without a cross-origin client API. Cloud dashboards may require linking GitHub with access to this repository.
+Import the repository under a personal Hobby workspace. Set **Framework Preset** to **Next.js**, **Root Directory** to `platform`, and the **Production Branch** to `main`. Set `GREEN_GUIDE_API_URL` in Vercel's Production environment to the HTTPS origin of the backend, with no `/api` suffix. The backend can use an on-demand Tailscale Funnel or a hosted service such as Render. Set this variable in Vercel's Preview environment as well if you want pull request builds. Use a separate demo backend for previews if they need to test writes.
+
+In the backend's `GREEN_GUIDE_PUBLIC_HOST`, add the Vercel production hostname with no scheme. If you use Clerk, add the full Vercel production origin to the backend's `CLERK_AUTHORIZED_PARTIES`. The browser calls `/api/v1` on its current storefront domain and Vercel forwards it to the backend, including the guest session cookie. For Tailscale, keep the Docker machine and Funnel running while visitors use the interactive demo.
 
 ## Verification after publication
 
