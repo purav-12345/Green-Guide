@@ -16,16 +16,16 @@ Green Guide helps shoppers explore the environmental implications of everyday pr
 
 ## Run the storefront with Docker
 
-The current storefront is on the [`green-guide/storefront-platform` branch](https://github.com/purav-12345/Green-Guide/tree/green-guide/storefront-platform). Install [Docker Desktop](https://docs.docker.com/get-docker/) on Windows or macOS, or Docker Engine with the [Compose plugin](https://docs.docker.com/compose/install/linux/) on Linux. Start Docker, then run these commands in PowerShell or a terminal:
+The current storefront is on the [`main` branch](https://github.com/purav-12345/Green-Guide/tree/main). Install [Docker Desktop](https://docs.docker.com/get-docker/) on Windows or macOS, or Docker Engine with the [Compose plugin](https://docs.docker.com/compose/install/linux/) on Linux. Start Docker, then run these commands in PowerShell or a terminal:
 
 ```sh
-git clone --branch green-guide/storefront-platform https://github.com/purav-12345/Green-Guide.git
+git clone --branch main https://github.com/purav-12345/Green-Guide.git
 cd Green-Guide
 docker compose -f platform/compose.yaml up -d --build
 docker compose -f platform/compose.yaml ps -a
 ```
 
-If you already have the repository, switch to `green-guide/storefront-platform` and pull the latest changes, then run the Compose commands from the repository root. Open [http://127.0.0.1:3000](http://127.0.0.1:3000) and check [API health](http://127.0.0.1:3000/api/v1/health) if the page is still loading. The one-time `mongo-init` container exits with code `0` once MongoDB is ready. The API seeds the bundled catalog automatically. Guest shopping works with Docker alone. Use the [Clerk setup guide](https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/deploy/README.md#clerk-sign-in) if you want to enable account sign-in.
+If you already have the repository, switch to `main` and pull the latest changes, then run the Compose commands from the repository root. Open [http://127.0.0.1:3000](http://127.0.0.1:3000) and check [API health](http://127.0.0.1:3000/api/v1/health) if the page is still loading. The one-time `mongo-init` container exits with code `0` once MongoDB is ready. The API seeds the bundled catalog automatically. Guest shopping works with Docker alone. Use the [Clerk setup guide](https://github.com/purav-12345/Green-Guide/blob/main/platform/deploy/README.md#clerk-sign-in) if you want to enable account sign-in.
 
 If port `3000` is in use or reserved, switch to `3001`. In PowerShell, run `$env:GREEN_GUIDE_HTTP_PORT = "3001"` before the `up` command. In Bash or Zsh, run `export GREEN_GUIDE_HTTP_PORT=3001`. Then open [http://127.0.0.1:3001](http://127.0.0.1:3001).
 
@@ -40,7 +40,7 @@ If port `3000` is in use or reserved, switch to `3001`. In PowerShell, run `$env
 | `mongo` and `mongo-init` | MongoDB 7 | Database and one-time replica set initialization |
 | Containerization | Docker and Docker Compose v2 | Image builds, service networking, startup dependencies, and persistent volumes |
 
-Compose publishes only the storefront port, bound to loopback by default. For startup issues, run `docker compose -f platform/compose.yaml logs --tail=100 web api worker`. Stop the stack with `docker compose -f platform/compose.yaml down`. This keeps the named volumes for MongoDB, weekly workspace data, and private objects. See the [Compose file](https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/compose.yaml) and [deployment guide](https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/deploy/README.md) for sharing the app.
+Compose publishes only the storefront port, bound to loopback by default. For startup issues, run `docker compose -f platform/compose.yaml logs --tail=100 web api worker`. Stop the stack with `docker compose -f platform/compose.yaml down`. This keeps the named volumes for MongoDB, weekly workspace data, and private objects. See the [Compose file](https://github.com/purav-12345/Green-Guide/blob/main/platform/compose.yaml) and [deployment guide](https://github.com/purav-12345/Green-Guide/blob/main/platform/deploy/README.md) for sharing the app.
 
 The sections below document the original hackathon prototype.
 

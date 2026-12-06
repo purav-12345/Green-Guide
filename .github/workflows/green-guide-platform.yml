@@ -1,7 +1,7 @@
 name: Green Guide platform
 on:
   push:
-    branches: ["green-guide/storefront-platform"]
+    branches: ["main"]
     paths: ["platform/**", "pilot/**", "render.yaml", ".github/workflows/green-guide-platform.yml"]
   pull_request:
     paths: ["platform/**", "pilot/**", ".github/workflows/green-guide-platform.yml"]
