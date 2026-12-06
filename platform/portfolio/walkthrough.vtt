@@ -1,19 +1,82 @@
 WEBVTT
 
-00:00:00.300 --> 00:00:05.700
-The storefront uses public product data and historical prices.
+00:00:00.000 --> 00:00:12.000
+Green Guide makes it easier to compare groceries by price, find substitutes, and plan a weekly shop. You can start as a guest or use Clerk sign-in.
 
-00:00:05.700 --> 00:00:11.100
-Filter for oat drinks and compare the original pack with eligible substitutes.
+00:00:12.000 --> 00:00:22.000
+The optional questionnaire lets you choose shopping goals and product categories. You can skip it and start comparing products right away.
 
-00:00:11.100 --> 00:00:17.500
-Add a pack to the basket. The worker finds a plan within the selected budget.
+00:00:22.000 --> 00:00:33.000
+Personalization is opt-in. When enabled, the app can use product views, basket selections, and favorites to recommend items. You can change that choice any time.
 
-00:00:17.500 --> 00:00:24.000
-Apply the plan, then prepare a retailer list linked to the observed offers.
+00:00:33.000 --> 00:00:43.000
+The recommendations worker uses collaborative filtering when there is enough shared shopping history. New shoppers get catalog picks based on their preferences.
 
-00:00:24.000 --> 00:00:27.100
-The system diagram shows the API, worker, MongoDB, and private artifacts.
+00:00:43.000 --> 00:00:55.000
+The pilot contains 119 product variants and 167 historical French price observations. Search by name or barcode, or narrow the catalog by category and demo impact.
 
-00:00:27.100 --> 00:00:31.100
-Service status shows catalog coverage and job counts.
+00:00:55.000 --> 00:01:06.000
+Open a product to see the original pack, the observed price per litre, and comparable alternatives. The app keeps the source attached to the offer.
+
+00:01:06.000 --> 00:01:17.000
+The climate view splits the simulated pack footprint into raw materials, manufacturing, transportation, use, and disposal. The stage values add up to the pack total.
+
+00:01:17.000 --> 00:01:28.000
+The water view uses the same five stages. These are illustrative product-level values. The app shows published category estimates separately when evidence is available.
+
+00:01:28.000 --> 00:01:40.000
+Add a product to My list, set a budget, and lock items you want to keep. The optimizer works with the dated offers available in the catalog.
+
+00:01:40.000 --> 00:01:52.000
+A Python worker uses OR-Tools to find a feasible plan under the basket constraints. The result explains what to keep or swap before you apply it.
+
+00:01:52.000 --> 00:02:04.000
+Once you apply a plan, the retailer list shows quantities and links to the observed offers. It is a handoff to the source, and purchases happen separately.
+
+00:02:04.000 --> 00:02:15.000
+The scan flow checks for an exact barcode first. When the pack can’t be identified exactly, text and visual matching can provide candidates for review.
+
+00:02:15.000 --> 00:02:26.000
+The barcode sample resolves to a catalog record. The product name, pack size, code, and observed offer provide context before the shopper acts.
+
+00:02:26.000 --> 00:02:35.000
+The document workflow accepts a label or PDF and keeps evidence attached to extracted fields. Uncertain values remain review candidates.
+
+00:02:35.000 --> 00:02:46.000
+The personal dashboard shows comparison and basket activity for the last seven days. The planned basket’s climate, water, and eco-score values are simulated.
+
+00:02:46.000 --> 00:02:57.000
+Signed-in shoppers can opt into the demo leaderboard under a generated alias. It ranks modeled basket scores without sharing names or basket contents.
+
+00:02:57.000 --> 00:03:06.000
+The reading room organizes guides and reports on food waste, packaging, and climate. Each article links to its publisher.
+
+00:03:06.000 --> 00:03:16.000
+The weekly workspace supports typed items, catalog variants, invitations, and approvals. You can suggest repeat items or share a product comparison.
+
+00:03:16.000 --> 00:03:26.000
+Track an item’s pantry quantity and use-by date. The keep, swap, or skip planner considers pantry stock and the household’s documented requirements.
+
+00:03:26.000 --> 00:03:36.000
+Preview conversational list edits in English or French, identify products from a shelf photo, or set a price threshold against observed prices.
+
+00:03:36.000 --> 00:03:47.000
+Private history records what the household marked as bought and which swaps were undone. Clerk sign-in lets you continue a linked workspace on another device.
+
+00:03:47.000 --> 00:03:56.000
+Green Genie extracts supported shopping constraints from a question and returns offers from the dated price snapshot with their sources.
+
+00:03:56.000 --> 00:04:05.000
+Receipt matching proposes which receipt lines correspond to planned products. Shoppers can review each suggested match before confirming it.
+
+00:04:05.000 --> 00:04:16.000
+The review queue ranks corrections under a reviewer time budget. This helps focus attention on missing or duplicated records that affect more comparisons.
+
+00:04:16.000 --> 00:04:27.000
+Next.js calls Express. MongoDB stores basket revisions and durable jobs. The Python worker processes OCR, optimization, and recommendations, while Flask serves the household workspace.
+
+00:04:27.000 --> 00:04:38.000
+The operations view reports catalog and worker status. Docker Compose runs the services together, and GitHub Actions checks the build and exercises the hosted configuration.
+
+00:04:38.000 --> 00:04:50.000
+Photo retrieval found a correct top-three match on twelve of seventeen images, versus eight with OCR alone. The basket optimizer matched exhaustive search on all sixty simulated cases.

@@ -21,19 +21,19 @@
         <p class="eyebrow">Engineering case study</p>
         <h1 id="hero-title">A better basket <em>starts here.</em></h1>
         <p>Green Guide turns dated grocery prices and product evidence into comparable options and a shopping list that fits a budget.</p>
-        <div class="actions"><a class="button primary" href="#walkthrough">Watch the walkthrough</a><a class="button" href="https://github.com/purav-12345/Green-Guide/tree/green-guide/storefront-platform">View source ↗</a></div>
+        <div class="actions"><a class="button primary" href="#walkthrough">Watch the walkthrough</a><a class="button" href="https://project-on9mt.vercel.app/">Open the live app ↗</a></div>
       </div>
       <img class="hero-photo" src="./market.webp" width="1480" height="1016" alt="Market bag filled with bread, leafy greens, radishes and a glass bottle">
     </section>
     <section id="walkthrough" class="section two-column">
       <div>
-        <h2>From shelf to shopping list</h2>
-        <p>The recording follows a shopper comparing oat drinks by pack and per-litre price, adding a pack to the basket, applying a worker-generated plan, and preparing the retailer list.</p>
-        <p>The pilot uses historical French price observations. The retailer handoff takes the shopper to the offer source. It does not place an order.</p>
+        <h2>From first visit to weekly shop</h2>
+        <p>Follow the shopper workflow from preferences and product comparison through lifecycle charts, basket optimization, scanning, and retailer handoff. The tour also covers the household workspace, personal analytics, recommendation tools, worker architecture, and benchmark results.</p>
+        <p>The recording has on-screen captions. Product-level carbon and water scenarios are simulated, and prices are historical observations.</p>
+        <p><a href="./walkthrough.mp4">Download the MP4</a> · <a href="./walkthrough-transcript.html">Read the timed transcript</a></p>
       </div>
       <video controls preload="metadata" playsinline poster="./storefront.webp" aria-label="Green Guide recorded walkthrough">
         <source src="./walkthrough.mp4" type="video/mp4">
-        <track kind="captions" srclang="en" label="English" src="./walkthrough.vtt" default>
         <a href="./walkthrough.mp4">Download the walkthrough</a>
       </video>
     </section>
@@ -52,14 +52,14 @@
       <h2>What the evaluations showed</h2>
       <div class="details metrics">
         <article><strong>44 / 60</strong><h3>Feasible budget plans</h3><p>CP-SAT compared with 41 / 60 for greedy, across simulated baskets priced from historical observations.</p></article>
-        <article><strong>6 / 6</strong><h3>Acceptable top-three swaps</h3><p>Both the candidate ranker and category baseline found at least one acceptable option on six authored cases.</p></article>
-        <article><strong>0.19</strong><h3>Price-tag field F1</h3><p>The extraction benchmark informed the review-only workflow for unverified fields.</p></article>
+        <article><strong>12 / 17</strong><h3>Correct top-three photo results</h3><p>Combining OCR and image features improved on 8 / 17 for OCR alone in a six-variant gallery.</p></article>
+        <article><strong>51.97%</strong><h3>Repeat-item Recall@10</h3><p>Gradient boosting reached 51.97% versus 50.75% for purchase frequency across 193 eligible held-out Instacart households.</p></article>
       </div>
-      <p class="note">These are offline fixture and replay results. <a href="https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/README.md#interpreting-the-measurements">Review datasets and evaluation methods ↗</a></p>
+      <p class="note">These are offline fixture and replay results. <a href="https://github.com/purav-12345/Green-Guide/blob/main/platform/README.md#interpreting-the-measurements">Review datasets and evaluation methods ↗</a></p>
     </section>
     <section id="running" class="section get-started">
       <div><h2>Run the complete stack</h2><p>Start the Docker Compose demo with its bundled public data, then open port 3000 on your machine.</p></div>
-      <div><pre><code>docker compose -f platform/compose.yaml up --build</code></pre><a href="https://github.com/purav-12345/Green-Guide/blob/green-guide/storefront-platform/platform/deploy/README.md">Deployment guide ↗</a></div>
+      <div><pre><code>docker compose -f platform/compose.yaml up --build</code></pre><a href="https://github.com/purav-12345/Green-Guide/blob/main/platform/deploy/README.md">Deployment guide ↗</a></div>
     </section>
   </main>
   <footer class="wrap"><span>Green Guide</span><a href="https://github.com/purav-12345/Green-Guide">GitHub repository ↗</a></footer>
