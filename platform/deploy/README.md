@@ -1,6 +1,6 @@
 # Free Green Guide portfolio deployments
 
-These profiles use GitHub Pages, Tailscale Personal, Render Free, MongoDB Atlas M0, and Vercel Hobby. The source repository is `purav-12345/Green-Guide`. Use `green-guide/storefront-platform` as the application branch. Keep the portfolio project personal and non-commercial for Vercel Hobby.
+These profiles use GitHub Pages, Tailscale Personal, Render Free, MongoDB Atlas M0, and Vercel Hobby. The source repository is `purav-12345/Green-Guide`. Use `main` as the application branch. Keep the portfolio project personal and non-commercial for Vercel Hobby.
 
 ## 1. GitHub Pages portfolio
 
@@ -22,7 +22,7 @@ The hosted profile keeps jobs, baskets, and content-addressed model artifacts in
 
 ## 4. Vercel Hobby frontend
 
-Import the repository under a personal Hobby workspace. Set **Framework Preset** to **Next.js**, **Root Directory** to `platform`, and the **Production Branch** to `green-guide/storefront-platform`. Set `GREEN_GUIDE_API_URL` to the HTTPS origin assigned by Render, with no `/api` suffix. In Render's `GREEN_GUIDE_PUBLIC_HOST`, add the Vercel production hostname with no scheme. The browser calls `/api/v1` on its current storefront domain. Vercel rewrites those requests to Render, including its guest session cookie, without a cross-origin client API. Cloud dashboards may require linking GitHub with access to this repository.
+Import the repository under a personal Hobby workspace. Set **Framework Preset** to **Next.js**, **Root Directory** to `platform`, and the **Production Branch** to `main`. Set `GREEN_GUIDE_API_URL` to the HTTPS origin assigned by Render, with no `/api` suffix. In Render's `GREEN_GUIDE_PUBLIC_HOST`, add the Vercel production hostname with no scheme. The browser calls `/api/v1` on its current storefront domain. Vercel rewrites those requests to Render, including its guest session cookie, without a cross-origin client API. Cloud dashboards may require linking GitHub with access to this repository.
 
 ## Verification after publication
 
